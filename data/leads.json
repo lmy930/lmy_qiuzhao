@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-06T21:54:29.520918+00:00",
+  "scanned_at": "2026-12-07T10:53:04.676417+00:00",
   "companies_total": 657,
   "registered_sources": 41,
   "search_methods": [
@@ -14,8 +14,39 @@
   "note": "搜索成功指至少一个搜索服务返回结果，未必找到招聘公告；未发现不代表未开启。",
   "searches_failed": 0,
   "provider_requests_attempted": 1971,
-  "provider_requests_failed": 0,
-  "partial_provider_errors": [],
+  "provider_requests_failed": 5,
+  "partial_provider_errors": [
+    {
+      "name": "中国航天科技集团有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "中国雅江集团有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "通威集团有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "万通海欣控股集团股份有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "齐鲁银行股份有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    }
+  ],
   "errors": [],
   "disclaimer": "RSS搜索发现属于未核验线索，不能据此宣称开放网申。来源可能包含转发、旧消息、伪相关。请以官方招聘公告为准。",
   "leads": [
@@ -4447,9 +4478,9 @@
         {
           "title": "国家电力投资集团2027届校园招聘",
           "url": "https://spic2027.iguopin.com/job1",
-          "snippet": "国家电力投资集团2027届校园招聘 科技培优（研发类）-先进核能技术研究所五级工程师（核聚变模拟仿真研究方向） 国家电投集团科学技术研究院有限公司 申请职位",
+          "snippet": "国家电力投资集团2027届校园招聘 科技培优（研发类）-先进核能技术研究所五级工程师（钍基熔盐堆方向） 国家电投集团科学技术研究院有限公司 申请职位",
           "published_at": null,
-          "discovered_via": "西南财经大学就业信息"
+          "discovered_via": "搜狐新闻"
         },
         {
           "title": "国家电投2027届秋招入口:https://spic2027.iguopin.com",
@@ -4801,7 +4832,7 @@
           "published_at": null
         },
         {
-          "title": "全球抢顶尖AI人才！腾讯青云计划2027校招启动 薪资无上限 - 搜狐网",
+          "title": "全球抢顶尖AI人才！腾讯青云计划2027校招启动 薪资无上限 - Sohu",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAxOEpWMnBVY1Z6cEU5VDFRRVFHd29Zd3NkczJsU3dkY2pab1lwVG13Q2NyczlVcFJKVUNKVTZoY0l4SVJpODBTSXV0V0hTSEJmU3c?oc=5",
           "snippet": "",
           "published_at": null
@@ -6799,14 +6830,14 @@
           "url": "https://cnbmjob.iguopin.com/notice",
           "snippet": "一、集团简介 1.简介 中国建材集团有限公司（简称中国建材集团）是国务院国有资产监督管理委员会直接管理的中央企业，是非金属材料制造商和资本投资公司、世界领先的新材料开发商和综合服务商，连续16年荣登《财富》世界500强企业榜单， 2026年排名392位。",
           "published_at": null,
-          "discovered_via": "上海国资委国企招聘"
+          "discovered_via": "国聘"
         },
         {
           "title": "中国建材集团有限公司2027届校园招聘",
           "url": "https://cnbmjob.iguopin.com/",
           "snippet": "中国建材集团有限公司招聘官网，提供最新的校园招聘信息和公司简介，助力求职者了解企业文化与发展机会。",
           "published_at": null,
-          "discovered_via": "上海国资委国企招聘"
+          "discovered_via": "国聘"
         },
         {
           "title": "中国建材集团2027届校园招聘 - QQ News",
@@ -11116,6 +11147,12 @@
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qNUNlQ1AyQ1V6M3piTGFBWkZQODBWQS1EcUNnQ0R5Z0Q3Z3JJYVNIX3I1c3k2a1dxai1ya0JicWZrZU1yMXM1c2xjWEc0T2o5eEM5NDNR?oc=5",
           "snippet": "",
           "published_at": null
+        },
+        {
+          "title": "砺稀土之志 成强国之材——中国稀土集团启动2027届秋季校园招聘 - 财富号",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CZ0d1Qm80Z2E0bjI0TEZSQjZ0cktqQlU1SWlmSVR2SXdaYTlUb01RSkZrUUpkcUlpZkJNcm8zeE9iQmpIVTktMHJIdldpNDI3QVJLRDdmak9jdjB3R3VzYk5KYnFUd2o4TEIw?oc=5",
+          "snippet": "",
+          "published_at": null
         }
       ],
       "last_found": "2026-12-07"
@@ -13031,11 +13068,11 @@
     },
     {
       "site": "https://www.51job.com/",
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      "matched": 0
     },
     {
       "site": "https://www.yingjiesheng.com/",
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      "matched": 0
     },
     {
       "site": "https://www.yinhangzhaopin.com/yhks/",
@@ -13059,6 +13096,6 @@
     }
   ],
   "university_scan_at": "2026-12-07",
-  "university_pages_ok": 44,
+  "university_pages_ok": 37,
   "university_new_hits": 0
 }
