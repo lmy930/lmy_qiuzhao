@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-11T00:13:05.420145+08:00",
+  "scanned_at": "2026-12-11T14:54:38.602344+08:00",
   "mode": "daily_recent",
   "companies_total": 657,
   "official_company_entries_attempted": 94,
@@ -568,23 +568,23 @@
     "龙信建设集团有限公司",
     "龙湖集团控股有限公司"
   ],
-  "pages_attempted": 390,
-  "pages_read": 353,
+  "pages_attempted": 387,
+  "pages_read": 346,
   "source_failures": {
     "HTTPError": 14,
-    "URLError": 22,
-    "ValueError": 1
+    "URLError": 25,
+    "ValueError": 2
   },
-  "new_lead_urls": 0,
+  "new_lead_urls": 3,
   "candidate_employers": [
     "OPPO (重庆)智能科技有限公司",
-    "TCL 实业控股股份有限公司",
     "三一集团有限公司",
     "东风汽车集团有限公司",
     "中信银行股份有限公司",
     "中国五矿集团有限公司",
     "中国光大银行股份有限公司",
     "中国农业发展银行",
+    "中国建筑集团有限公司",
     "中国民生银行股份有限公司",
     "中国电信集团有限公司",
     "中国电子科技集团有限公司",
@@ -598,11 +598,12 @@
     "九州通医药集团股份有限公司",
     "华友控股集团有限公司",
     "厦门银行股份有限公司",
-    "国轩高科股份有限公司",
     "天津银行股份有限公司",
+    "广东小鹏汽车科技集团有限公司",
     "招商银行股份有限公司",
     "歌尔股份有限公司",
     "立讯精密工业股份有限公司",
+    "腾讯控股有限公司",
     "青岛银行股份有限公司"
   ],
   "note": "页面读取与列表匹配只是发现线索；只有招聘正文核验后才能更新状态。未找到官网入口或来源失败仍是覆盖缺口。",
@@ -640,8 +641,8 @@
       ],
       "url": "https://www.avic.com/",
       "final_url": "https://www.avic.com/",
-      "sha256": "36d7dc66c7121abb48cfb7e70369bf0745a85ecbe8a04e55bcb659043c869269",
-      "bytes": 106523
+      "sha256": "2b8fa987902600a048989867af0df39145975e7c59543a0782b87bb3b208589c",
+      "bytes": 106524
     },
     {
       "phase": "official",
@@ -650,8 +651,8 @@
       ],
       "url": "https://www.cetc.com.cn/",
       "final_url": "https://www.cetc.com.cn/",
-      "sha256": "c1cd26340c91deef5a285132242fc6ce2a5d49787a3c3185fbe8f0689f557f56",
-      "bytes": 149648
+      "sha256": "93fd1d7b5aeb828f4564f18554919b414128ceb1ff364bef6e9bf7415e2b5ca1",
+      "bytes": 149349
     },
     {
       "phase": "official",
@@ -696,7 +697,7 @@
       ],
       "url": "https://www.cnooc.com.cn/",
       "final_url": "https://www.cnooc.com.cn/",
-      "sha256": "d4a184c128f9888ba7f520a9dd58028f6d4c347106107b66b58b667168119a54",
+      "sha256": "47353ed0962ec1c98ebfc4198038df64a69705df7eedceea86fc0d3edbe5d5ad",
       "bytes": 345
     },
     {
@@ -713,9 +714,7 @@
         "中国华能集团有限公司"
       ],
       "url": "https://www.chng.com.cn/",
-      "final_url": "https://www.chng.com.cn/",
-      "sha256": "b4b03291f5bdfaacf07b7ac3a6f791a732d1effcac1e63069a1d27ede14ea4fe",
-      "bytes": 84947
+      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "phase": "official",
@@ -724,8 +723,8 @@
       ],
       "url": "https://www.china-cdt.com/",
       "final_url": "https://www.china-cdt.com/",
-      "sha256": "d8b6086b00ca0d4e2ee24372d3fb61fd503f9f6d76797a39ac7ed2ff98abeeb3",
-      "bytes": 72118
+      "sha256": "7ab48725bc2b55e421b5d02ab921a677f8c2632ac19e4fad03c54d99c15c7d3f",
+      "bytes": 72169
     },
     {
       "phase": "official",
@@ -734,8 +733,8 @@
       ],
       "url": "https://www.chd.com.cn/",
       "final_url": "https://www.chd.com.cn/site/2/index.html",
-      "sha256": "a18b74cd465dddc5b0b852cb6d09667fcb3cc953a3a6cbb8b7f9a6430f78c914",
-      "bytes": 42710
+      "sha256": "8cedf77abe803fbd9e5fd588f9dc7488122619b194b63df52280e7b0209f6c43",
+      "bytes": 42680
     },
     {
       "phase": "official",
@@ -744,8 +743,8 @@
       ],
       "url": "https://www.spic.com.cn/",
       "final_url": "https://www.spic.com.cn/",
-      "sha256": "3e6e81ddc6eb2adfd8008e244541225226e7dc696d7acafab2cca1003029a215",
-      "bytes": 60587
+      "sha256": "147137edbfb7962aa70796d646b91cdbebd04f005289513a7cf92c6efffc1fc1",
+      "bytes": 60665
     },
     {
       "phase": "official",
@@ -762,7 +761,7 @@
       ],
       "url": "https://www.faw.com.cn/",
       "final_url": "https://www.faw.com.cn/",
-      "sha256": "2e761602473ed80e8771907f2e8d36f1b04df6a03f536876cc35451ff04d396a",
+      "sha256": "ac8acfe6d3841fae3a704f087fc1487550801b9b396a90ad3208d91df9f8847d",
       "bytes": 47142
     },
     {
@@ -788,7 +787,7 @@
       ],
       "url": "https://www.chinalco.com.cn/",
       "final_url": "https://www.chinalco.com.cn/",
-      "sha256": "236608a13cdc1e9fdb2606253ee4f4eede1bdcf9ee3b2af1f2b8cdca1e47f9c8",
+      "sha256": "eabc17f1ca0a0fb99ac766d518ac346748ba05f4f07d4d29ff9ca877dcee5a57",
       "bytes": 23670
     },
     {
@@ -798,8 +797,8 @@
       ],
       "url": "https://www.coscoshipping.com/",
       "final_url": "https://www.coscoshipping.com/",
-      "sha256": "634e04eded3c21633bd0252523b46d0aa2702c7a53f23708ed40adafe15f9c83",
-      "bytes": 30953
+      "sha256": "409806a07fad10e3ab473b48d0acd8e7f07ca68b588422c0397ed3c43a0b6382",
+      "bytes": 30813
     },
     {
       "phase": "official",
@@ -828,7 +827,7 @@
       ],
       "url": "https://www.sinochem.com/",
       "final_url": "https://www.sinochem.com/",
-      "sha256": "966ddfa28e19e84ee33182acfcd35414743744f492ecac8ddd92f5cc86948b85",
+      "sha256": "418dcbda34a2846672f0527ed882bc5df782b07ec82af1ec979263d7f22f18eb",
       "bytes": 149340
     },
     {
@@ -838,8 +837,8 @@
       ],
       "url": "https://www.cscec.com/",
       "final_url": "https://www.cscec.com/",
-      "sha256": "590330e82772e8e30610c0de35486791b84efc113ead4971260592ef5fbbe943",
-      "bytes": 114944
+      "sha256": "169b0d7f181a0b2f88387ae3f039b751fd1bc9f2613d4f121c999a351c03cc85",
+      "bytes": 115031
     },
     {
       "phase": "official",
@@ -858,8 +857,8 @@
       ],
       "url": "https://www.crc.com.cn/",
       "final_url": "https://www.crc.com.cn/",
-      "sha256": "ac667fd8b3f498b4c8e7d5861196ae85c15d88bbf4b90c717831e5c0481dd9f0",
-      "bytes": 24814
+      "sha256": "f769768915761aa65435f9127fe6a2b5d155a60c93d4595b84b9a2eda34b91b8",
+      "bytes": 24993
     },
     {
       "phase": "official",
@@ -876,8 +875,8 @@
       ],
       "url": "https://www.chinacoal.com/",
       "final_url": "https://www.chinacoal.com/",
-      "sha256": "1cd5eeb282f30894d8fe559a9d7c6ff7f60085825d037208d724112fa8de7420",
-      "bytes": 50042
+      "sha256": "32e0ff5f73ea8c90d897c5a6319de4584d701cadc22ca41ae64d3c0602fe9454",
+      "bytes": 50062
     },
     {
       "phase": "official",
@@ -906,8 +905,8 @@
       ],
       "url": "https://www.powerchina.cn/",
       "final_url": "https://www.powerchina.cn/",
-      "sha256": "3d5ad3e6e335656d64f295ef7feb1ad32a5d99ef85c3fa5f671514386a1b19b4",
-      "bytes": 65632
+      "sha256": "1d9acdf6de6227346d50ef592530ef08179fc2bf1dfabb7b8b6474135bc7826c",
+      "bytes": 65715
     },
     {
       "phase": "official",
@@ -956,8 +955,8 @@
       ],
       "url": "https://www.adbc.com.cn/",
       "final_url": "https://www.adbc.com.cn/",
-      "sha256": "ffa866e57a9b048725cef03a7f981a8c531bf1541fdd68a94548d6c8da4b5884",
-      "bytes": 84097
+      "sha256": "ed0f66e24838d3a6815220ee9445fe83cf9cba684b5be85ff4c03944c3d8b111",
+      "bytes": 84107
     },
     {
       "phase": "official",
@@ -966,7 +965,7 @@
       ],
       "url": "https://campus.chinahr.com/pages/adbc2027",
       "final_url": "https://campus.chinahr.com/pages/adbc2027/",
-      "sha256": "e7deb48936571fbaff5e8bbf981f5abeada5340ffe18c27afb412d8022f8e86c",
+      "sha256": "9e279bf018c1d73cf1b45351f28a5ac47c6731ed6edd675775ffcef74e02ed81",
       "bytes": 12943
     },
     {
@@ -976,8 +975,8 @@
       ],
       "url": "https://www.icbc.com.cn/",
       "final_url": "https://www.icbc.com.cn/",
-      "sha256": "cd6a8b46bde7289d10ec9844b28c21d1ac3e4490d0798227907ad7cfe354e073",
-      "bytes": 506401
+      "sha256": "9b4d08fdf013d543d0500ef217df3a9488bf617cd9430949a5d790fd6cc5439f",
+      "bytes": 506631
     },
     {
       "phase": "official",
@@ -1016,7 +1015,7 @@
       ],
       "url": "https://campus.chinahr.com/pages/2026-boc",
       "final_url": "https://campus.chinahr.com/pages/2026-boc/",
-      "sha256": "2a8d4391e3ff73741e2bdcae3de83c1c3d5cb4f6553c93a8b28516c6eb8f452b",
+      "sha256": "2d05b142e0f23b40fa2ed8b6376bec7b26ac7b208aefb821f9ef036b879c0c5b",
       "bytes": 52507
     },
     {
@@ -1026,7 +1025,7 @@
       ],
       "url": "https://campus.chinahr.com/pages/2027-boc",
       "final_url": "https://campus.chinahr.com/pages/2027-boc/",
-      "sha256": "53603bc793bceaf47cd7161f9cb9b30cb5bc05a0dbda03633a27c2a9124af467",
+      "sha256": "ca09fa7b2468125bafd828f1bcbff5545caa35bc1730334a78a24074a542aff3",
       "bytes": 55362
     },
     {
@@ -1035,9 +1034,7 @@
         "中国建设银行股份有限公司"
       ],
       "url": "https://www.ccb.com/",
-      "final_url": "https://www.ccb.com/",
-      "sha256": "883b11069b8ac8a22b4a871a870b21f3075a071b315d5468c724a29d964f320f",
-      "bytes": 439
+      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "phase": "official",
@@ -1064,7 +1061,7 @@
       ],
       "url": "https://www.cmbchina.com/",
       "final_url": "https://www.cmbchina.com/",
-      "sha256": "4a183156c184aea9cf428e8f285288750da8b3d634e8cd186bb266fea748c989",
+      "sha256": "2262a796e5ceb7de835d2ae8bbf30e1eaf18eefa7a2a23019d031e0b53830f81",
       "bytes": 175420
     },
     {
@@ -1092,8 +1089,8 @@
       ],
       "url": "https://www.xyyh.com.cn/",
       "final_url": "https://www.cib.com.cn/cn/index.html",
-      "sha256": "1676d31c39bc1414789cf54b5b753a7c67c2d327dc7f47ffd7a99ff9fa0af4fb",
-      "bytes": 29632
+      "sha256": "141247e37a0b423e75143e3b360d52bf4cda4235d55b448313ccfc757daaf232",
+      "bytes": 29668
     },
     {
       "phase": "official",
@@ -1148,7 +1145,7 @@
       ],
       "url": "https://www.cbhb.com.cn/",
       "final_url": "https://www.cbhb.com.cn/",
-      "sha256": "c9aa071bb0fe564d788623c7d12990fa14d90ad26322485ee23d2563d3320466",
+      "sha256": "8e053db39a9ed3494147cff56720843fcbfb77abc2d674056a85d45b3e241aa1",
       "bytes": 192524
     },
     {
@@ -1168,8 +1165,8 @@
       ],
       "url": "https://www.hengli.com/",
       "final_url": "https://www.hengli.com/global/",
-      "sha256": "94f4f913562451c9d8c1f30a582fb4f5991840bd21dd255b21171afcb77ceca9",
-      "bytes": 40473
+      "sha256": "764f755e24de06ad829d50a17340077f95c8c9d45cebd33fead3b85d893e951c",
+      "bytes": 40478
     },
     {
       "phase": "official",
@@ -1178,8 +1175,8 @@
       ],
       "url": "https://www.huawei.com/",
       "final_url": "https://www.huawei.com/en/",
-      "sha256": "f5b7a02077f2d04aba8c058e9dff642422af1e21e5b911c0a1648a5615944508",
-      "bytes": 124253
+      "sha256": "d2b5bf512913d4cfa27781d6762e95a679e5bcc149d83749e7223cbf8251e6f0",
+      "bytes": 124402
     },
     {
       "phase": "official",
@@ -1188,8 +1185,8 @@
       ],
       "url": "https://www.tencent.com/",
       "final_url": "https://www.tencent.com/",
-      "sha256": "2467c98f5b59212ac640cd5c8b1388c2037537b8eda36aa33450fb272411099c",
-      "bytes": 180180
+      "sha256": "1e4005eb0a65ffe91eab6ef6bf4b8cb210df1d43930f1cc44b10c8a433de2a8e",
+      "bytes": 180119
     },
     {
       "phase": "official",
@@ -1236,8 +1233,8 @@
       ],
       "url": "https://www.tongwei.com/",
       "final_url": "https://www.tongwei.com/",
-      "sha256": "85d1a267fc256f1413f5fc1ca10d180db2f4b9d09663a3549d9497f37bd66d38",
-      "bytes": 45446
+      "sha256": "954ef71411fdd085244e5501d92d5299af51cbe5211399c6120614de16934076",
+      "bytes": 45460
     },
     {
       "phase": "official",
@@ -1304,8 +1301,8 @@
       ],
       "url": "https://www.sanygroup.com/",
       "final_url": "https://www.sanygroup.com/",
-      "sha256": "9dca563fa04085eb80fce4f1a8c3e91edb08b38ebae13b5c9a6c5f388c52f5b4",
-      "bytes": 371452
+      "sha256": "d9182d9c0186634cce38d4797283d74d1443c5dc1b4a3cf730e2824c91f42661",
+      "bytes": 370832
     },
     {
       "phase": "official",
@@ -1323,7 +1320,7 @@
         "北京快手科技有限公司"
       ],
       "url": "https://www.kuaishou.com/",
-      "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+      "error": "ValueError: not_html"
     },
     {
       "phase": "official",
@@ -1332,8 +1329,8 @@
       ],
       "url": "https://www.baidu.com/",
       "final_url": "https://www.baidu.com/",
-      "sha256": "19880b3e704e268adb00ddeae7fae2e98f0e1d3bde6e99459ebd894ee88d5eea",
-      "bytes": 724811
+      "sha256": "5dca0ce5aca245ff7a91699d4c51e36652716c6f025b23284b17ac20180b3aa3",
+      "bytes": 726060
     },
     {
       "phase": "official",
@@ -1388,7 +1385,7 @@
       ],
       "url": "https://www.goertek.com/",
       "final_url": "https://www.goertek.com/",
-      "sha256": "081e370909efdf3b30c5cf88e7171c7a5213e6c4623061c603225521af7ca2fe",
+      "sha256": "b01cb2b8d8aa2a6aebb10bd5c03807671cbd6058de515bcf954679c609d2c8f4",
       "bytes": 345
     },
     {
@@ -1436,7 +1433,7 @@
       ],
       "url": "https://www.longi.com/",
       "final_url": "https://www.longi.com/us/",
-      "sha256": "10bb1356baa5caa12d955d7c33a2fee0a3c2f6af463b2747ac6abdccc11fe2e7",
+      "sha256": "dddc8f15fef1870461bae5713c32bdce41186ba36106fbbf6ca29688c0f5822e",
       "bytes": 174185
     },
     {
@@ -1446,8 +1443,8 @@
       ],
       "url": "https://www.trinasolar.com/",
       "final_url": "https://www.trinasolar.com/en-glb/",
-      "sha256": "3468c7286cd0b01d176b6e68221e3864bd3398ac09bafdc1a258ba7113ec306f",
-      "bytes": 130872
+      "sha256": "a7a7152bb2ae2a476d736266021f7f9e581bf671f9d1064f77a261ac3f76f364",
+      "bytes": 131367
     },
     {
       "phase": "official",
@@ -1550,8 +1547,8 @@
       ],
       "url": "https://www.dahuatech.com/",
       "final_url": "https://www.dahuatech.com/global",
-      "sha256": "eee65f6404d4ee0b5be59bb06c4fa8841d6c524e6f91b2907ac1e1e6a2af8404",
-      "bytes": 449275
+      "sha256": "1c17aedf287b7c989badec914fa9858158f930958fdd165d231891573e841270",
+      "bytes": 449277
     },
     {
       "phase": "official",
@@ -1620,7 +1617,7 @@
       ],
       "url": "https://cscb.zhiye.com/",
       "final_url": "https://cscb.zhiye.com/",
-      "sha256": "f6f0012f362ee0861cb5010f28b8daaa4e66624ff4ac88901a0049814cc7d013",
+      "sha256": "1bdc48d6401bd13e907616ed9c32ee7b6336713ac1c9ef70004a3367ca1ffcdc",
       "bytes": 42248
     },
     {
@@ -1678,8 +1675,8 @@
       ],
       "url": "https://www.avic.com/sycd/rczp/rcln/",
       "final_url": "https://www.avic.com/sycd/rczp/rcln/",
-      "sha256": "79acfb0463116c69c295d42a6ec345a721167517fc54c1ba17921ac0a5c759b7",
-      "bytes": 91415
+      "sha256": "4fe706dda7e18c86524f59576d920c758dff9b2830120ca3b949fd27f24a6afe",
+      "bytes": 91491
     },
     {
       "phase": "official_recruitment",
@@ -1748,8 +1745,8 @@
       ],
       "url": "https://www.aecc.cn/aecc/jtgk/ljrc/index.html",
       "final_url": "https://www.aecc.cn/aecc/jtgk/ljrc/index.html",
-      "sha256": "6bb5ef1b097b397f36b5ec3d4209571320f93f5380709c2eb04e27199c5f4442",
-      "bytes": 27059
+      "sha256": "f56dba1d7be1e4fdf6caba3cb1513e005c2e11a3b9f11e1a86b0996a212ba2f3",
+      "bytes": 27080
     },
     {
       "phase": "official_recruitment",
@@ -1774,52 +1771,12 @@
     {
       "phase": "official_recruitment",
       "companies": [
-        "中国华能集团有限公司"
-      ],
-      "url": "https://www.chng.com.cn/list_rczc/-/article/e7QXJDO2ekps/list/23519/",
-      "final_url": "https://www.chng.com.cn/list_rczc/-/article/e7QXJDO2ekps/list/23519.html",
-      "sha256": "11ccb51049beb80e9bddbe894d64837a4d03ceb41da38729f712156ad09012ff",
-      "bytes": 36027
-    },
-    {
-      "phase": "official_recruitment",
-      "companies": [
-        "中国华能集团有限公司"
-      ],
-      "url": "https://www.chng.com.cn/list_zpxx/-/article/cQQKaBtwslFy/list/23524/",
-      "final_url": "https://www.chng.com.cn/list_zpxx/-/article/cQQKaBtwslFy/list/23524.html",
-      "sha256": "870909433ba9d1fb603cf7d1041d05f6ba2759dabd3c5265869049b032e5343d",
-      "bytes": 46168
-    },
-    {
-      "phase": "official_recruitment",
-      "companies": [
-        "中国华能集团有限公司"
-      ],
-      "url": "https://www.chng.com.cn/list_zpjg/-/article/BfIVelVARKdi/list/23529/",
-      "final_url": "https://www.chng.com.cn/list_zpjg/-/article/BfIVelVARKdi/list/23529.html",
-      "sha256": "550a128420d13895ce21ca075dc7eadf093667dd5616f56a41f0d0541d06e6d7",
-      "bytes": 35861
-    },
-    {
-      "phase": "official_recruitment",
-      "companies": [
-        "中国华能集团有限公司"
-      ],
-      "url": "https://www.chng.com.cn/list_zpxt/-/article/nIRkxmKOSFaS/list/23534/",
-      "final_url": "https://www.chng.com.cn/list_zpxt/-/article/nIRkxmKOSFaS/list/23534.html",
-      "sha256": "1367f5fff491360a727070bfec14c8201e44361c45de6f7e59e3045efb50cdc7",
-      "bytes": 23214
-    },
-    {
-      "phase": "official_recruitment",
-      "companies": [
         "中国大唐集团有限公司"
       ],
       "url": "https://www.china-cdt.com/dtwz/xwzx/sdbd/2026/12/I1577623115914018816.html",
       "final_url": "https://www.china-cdt.com/dtwz/xwzx/sdbd/2026/12/I1577623115914018816.html",
-      "sha256": "233a0a825d5668eb54a95040c0736d0dab25a500143783fed1cf28b7230e5974",
-      "bytes": 39531
+      "sha256": "72a34b7f0586783bb48d09d7e555e8b9514d67ad7b581a087a5f178cb43c922d",
+      "bytes": 39650
     },
     {
       "phase": "official_recruitment",
@@ -1838,8 +1795,8 @@
       ],
       "url": "https://www.chd.com.cn/webfront/webpage/web/contentList/channelId/50da77ddba204b85821fecccb3abc804/pageNo/1",
       "final_url": "https://www.chd.com.cn/site/2/list/50da77ddba204b85821fecccb3abc804_1.html",
-      "sha256": "6d3e77bf8af40294f6beb66c6e9d58f7cebba389f4419df8f990c69cf01e8611",
-      "bytes": 26781
+      "sha256": "588e9a0f80095a9ed37fa80ab7c1be5579e98822a9fad1ccbec44abe5a83c896",
+      "bytes": 26804
     },
     {
       "phase": "official_recruitment",
@@ -1848,8 +1805,8 @@
       ],
       "url": "https://www.chd.com.cn/webfront/webpage/web/contentList/channelId/c802da7172754e8f8a3fc3bc02d7bfd7/pageNo/1",
       "final_url": "https://www.chd.com.cn/site/2/list/c802da7172754e8f8a3fc3bc02d7bfd7_1.html",
-      "sha256": "4a5bc908c8a7f1852291730f05cf014d7aac9ad1fba98591650ed8eca19a2776",
-      "bytes": 25923
+      "sha256": "df6ced24db5abc374522f67a8ad63e7ac4c56737d65407a0adee6d3608e16788",
+      "bytes": 25964
     },
     {
       "phase": "official_recruitment",
@@ -1908,7 +1865,7 @@
       ],
       "url": "https://recruit.cscec.com/recruit#/",
       "final_url": "https://recruit.cscec.com/recruit#/",
-      "sha256": "9d93a9896abf827c1d57930e69ce71a29c3b2c1e2e571851850452adcaf9e83d",
+      "sha256": "302deaad60369e5483ce70765e6a50ddad75015db6ceb612eea56bd3afcae376",
       "bytes": 29573
     },
     {
@@ -1920,6 +1877,16 @@
       "final_url": "https://www.cscec.com/rlzy_new/rczp/",
       "sha256": "7dfc746acf43fe4ac5d6c10d841b313ef1c25e18e60e8d82fb719eff911ca500",
       "bytes": 87685
+    },
+    {
+      "phase": "official_recruitment",
+      "companies": [
+        "中国中煤能源集团有限公司"
+      ],
+      "url": "https://www.chinacoal.com/col/col37/art/2026/art_a7d4c8f0c270a8415e31dd122b0870ec.html",
+      "final_url": "https://www.chinacoal.com/col/col37/art/2026/art_a7d4c8f0c270a8415e31dd122b0870ec.html",
+      "sha256": "9efed814f2ed4395f8ea8cbd6b38e2c0d4901ae2970ef5438c96a56aff5d4b40",
+      "bytes": 12790
     },
     {
       "phase": "official_recruitment",
@@ -1954,16 +1921,6 @@
     {
       "phase": "official_recruitment",
       "companies": [
-        "中国中煤能源集团有限公司"
-      ],
-      "url": "https://www.chinacoal.com/col/col37/art/2026/art_391efcc45b20410395fa07856d1d0934.html",
-      "final_url": "https://www.chinacoal.com/col/col37/art/2026/art_391efcc45b20410395fa07856d1d0934.html",
-      "sha256": "021d8d368612408cbb78060425d0a161b9cd7df192c383d10abe78cf34bec299",
-      "bytes": 13572
-    },
-    {
-      "phase": "official_recruitment",
-      "companies": [
         "中国中车集团有限公司"
       ],
       "url": "https://www.crrcgc.cc/crrcgc/71_4837/m_71_9405/index.html",
@@ -1987,7 +1944,9 @@
         "中国电力建设集团有限公司"
       ],
       "url": "https://www.powerchina.cn/djwq/rczp/index.html",
-      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
+      "final_url": "https://www.powerchina.cn/djwq/rczp/index.html",
+      "sha256": "cf3eb609e4389947e28703c588a2b940d9455e4da215f970ade1b33cbb4ec807",
+      "bytes": 96
     },
     {
       "phase": "official_recruitment",
@@ -2094,7 +2053,7 @@
       ],
       "url": "https://www.midea.com/us/careers",
       "final_url": "https://www.midea.com/us/careers",
-      "sha256": "a483a90dee2e499c692f5f7e53da297f69622ee8c39279caa7229e2174fa40c2",
+      "sha256": "7bbb4a9c5316d078e6c414549d88dfbab93123b475276cce5be73d27bde3b972",
       "bytes": 178390
     },
     {
@@ -2204,8 +2163,8 @@
       ],
       "url": "https://www.sanygroup.com/join/",
       "final_url": "https://www.sanygroup.com/join/",
-      "sha256": "b04e69294b151ca63ecd640901bcb2439441a7ed2cd4fd82c117da63e67b7c0c",
-      "bytes": 373993
+      "sha256": "e5b0d8f4cb3ed0d123fec383e611a5895b2d973c7c82c2e473b9d7e368d46478",
+      "bytes": 373367
     },
     {
       "phase": "official_recruitment",
@@ -2234,7 +2193,7 @@
       ],
       "url": "https://www.longi.com/us/career/",
       "final_url": "https://www.longi.com/us/career/",
-      "sha256": "0d57066aacedbb0a6c163583e5c10202624233530c242297ba9b7044cdaa2010",
+      "sha256": "d60f2e76a35b8caf709058057977d417bd66ed25cf134d6ecf732a9c097a3441",
       "bytes": 112961
     },
     {
@@ -2254,8 +2213,8 @@
       ],
       "url": "https://job.fuyaogroup.com/fuyao/position/index?recruitmentType=SOCIALRECRUITMENT",
       "final_url": "https://job.fuyaogroup.com/fuyao/position/index?recruitmentType=SOCIALRECRUITMENT",
-      "sha256": "63d6f5ecb27a18db003f9b0f2f266fe0675452aa1dfe95dede90676685edcd7e",
-      "bytes": 93885
+      "sha256": "67a937b164a333a2f45e0d6388d2304866abd0f231edd2e9ff902d0d88afb5ad",
+      "bytes": 93704
     },
     {
       "phase": "official_recruitment",
@@ -2264,8 +2223,8 @@
       ],
       "url": "https://job.fuyaogroup.com/fuyao/position/index?projectId=6a752162d3d9c2792c84e535&recruitmentType=CAMPUSRECRUITMENT",
       "final_url": "https://job.fuyaogroup.com/fuyao/position/index?projectId=6a752162d3d9c2792c84e535&recruitmentType=CAMPUSRECRUITMENT",
-      "sha256": "2c8317c8d63ceebb68a27e3ba07a623e73affdf0fbe6bc54523445d352a4650e",
-      "bytes": 69516
+      "sha256": "0efe31d66d94455c9600cdfaea829b46815b18955b741cf35128bfe556070e9c",
+      "bytes": 69335
     },
     {
       "phase": "official_recruitment",
@@ -2301,11 +2260,11 @@
       "phase": "university_archive",
       "source": "南开大学",
       "candidate_employers": [],
-      "recruitment_articles": 6,
+      "recruitment_articles": 7,
       "url": "https://career.nankai.edu.cn/correcruit/index.html",
       "final_url": "https://career.nankai.edu.cn/correcruit/index.html",
-      "sha256": "359773997e1ff94205d91af4845dee954221c56c589fe0046bbe90a102798b9c",
-      "bytes": 35544
+      "sha256": "9b83fce869172ff3d9bdddd5df63fd6380ed72587edde821af427b84a3f983d8",
+      "bytes": 35591
     },
     {
       "phase": "university_archive",
@@ -2322,18 +2281,18 @@
       "recruitment_articles": 2,
       "url": "https://jobs.tiangong.edu.cn/correcruit/index.html",
       "final_url": "https://jobs.tiangong.edu.cn/correcruit/index.html",
-      "sha256": "e78677b7235508f8616449f79fd9b7f60786cae06f28bbf94eb33940112573ae",
-      "bytes": 33202
+      "sha256": "a0a061e639465da975215daca6aa0bfef3dd0722014edc8579985d568277c674",
+      "bytes": 33203
     },
     {
       "phase": "university_archive",
       "source": "华中科技大学",
       "candidate_employers": [],
-      "recruitment_articles": 6,
+      "recruitment_articles": 5,
       "url": "https://job.hust.edu.cn/searchJob.do?type=2",
       "final_url": "https://job.hust.edu.cn/searchJob.do?type=2",
-      "sha256": "06b3e5f4c81f436508551ce5d0642fb71244aa2d6b78af7e791d98ea9f851cff",
-      "bytes": 31779
+      "sha256": "885628392ef4ba6cf86330d7f130ae5fe7f9ddf129a4528dbe0412353bab9bef",
+      "bytes": 31783
     },
     {
       "phase": "university_archive",
@@ -2344,8 +2303,8 @@
       "recruitment_articles": 15,
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-list",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-list",
-      "sha256": "0c560b7e0c9ddd247deed0b68e91e1e743f0a0500f14cc08f83cec4a63895246",
-      "bytes": 58451
+      "sha256": "749e3ff090a2e342b84f4bae80b2ef99b53655fb9eea5ec9de3c39baeeaf51a2",
+      "bytes": 58452
     },
     {
       "phase": "university_archive",
@@ -2354,8 +2313,8 @@
       "recruitment_articles": 0,
       "url": "https://career.tsinghua.edu.cn/",
       "final_url": "https://career.tsinghua.edu.cn/",
-      "sha256": "ead96cd21fc764b321376162ab2ba7228020ddbc6e993216951e643562126abb",
-      "bytes": 38649
+      "sha256": "58b27c41e6375e5a7e3d5572713a29354f3dce06e2b6cf16295255a464013c3f",
+      "bytes": 38664
     },
     {
       "phase": "university_archive",
@@ -2446,8 +2405,8 @@
       "recruitment_articles": 0,
       "url": "https://jiuye.uestc.edu.cn/",
       "final_url": "https://jiuye.uestc.edu.cn/career/",
-      "sha256": "39dd6613ca4a43701bf330e22eb208ce55f9fa236ab7ed786809513bdedeb45f",
-      "bytes": 235743
+      "sha256": "2de76775cb7c3dfac877e2ab302acbba62cf7817ba3cb3d5f5af387ec3e95434",
+      "bytes": 239206
     },
     {
       "phase": "university_archive",
@@ -2471,7 +2430,7 @@
       "candidate_employers": [],
       "recruitment_articles": 0,
       "url": "https://jiuye.swjtu.edu.cn/career/index",
-      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+      "error": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
     },
     {
       "phase": "university_archive",
@@ -2493,16 +2452,17 @@
       "phase": "university_archive",
       "source": "中国石油大学",
       "candidate_employers": [
-        "TCL 实业控股股份有限公司",
         "中信银行股份有限公司",
+        "中国建筑集团有限公司",
         "中国石油天然气集团有限公司",
-        "中国移动通信集团有限公司"
+        "中国移动通信集团有限公司",
+        "广东小鹏汽车科技集团有限公司"
       ],
-      "recruitment_articles": 15,
+      "recruitment_articles": 18,
       "url": "https://career.cup.edu.cn/",
       "final_url": "https://career.cup.edu.cn/",
-      "sha256": "2c4f56f029a7ca1f98a46cd5b88087fb6a9adcc4f6edb560e2d630f53bedc735",
-      "bytes": 69946
+      "sha256": "4189580346fa57413913d24c2fd2edef378452b2ee861e2d217ecff9406339f6",
+      "bytes": 69875
     },
     {
       "phase": "university_archive",
@@ -2511,58 +2471,68 @@
       "recruitment_articles": 0,
       "url": "https://career.xujc.com/2026/0928/c3959a173096/page.htm",
       "final_url": "https://career.xujc.com/2026/0928/c3959a173096/page.htm",
-      "sha256": "761977d97ee719545246704e2ae3995eebbd21ee255702758fdc0f99c898d42b",
-      "bytes": 74515
+      "sha256": "74ade3905e6b9d81a1b1e7ec554a6bbcc8a6fb31188f4820e93d6043ff517332",
+      "bytes": 74496
+    },
+    {
+      "phase": "university_archive",
+      "source": "南开大学",
+      "candidate_employers": [],
+      "recruitment_articles": 4,
+      "url": "https://career.nankai.edu.cn/correcruit/index/p/2.html",
+      "final_url": "https://career.nankai.edu.cn/correcruit/index/p/2.html",
+      "sha256": "ecf7c37a9282c12d1c3d6f42e01d4873e7a170a9507cea5ec064141b2a21220f",
+      "bytes": 35446
     },
     {
       "phase": "university_archive",
       "source": "南开大学",
       "candidate_employers": [],
       "recruitment_articles": 6,
-      "url": "https://career.nankai.edu.cn/correcruit/index/p/2.html",
-      "final_url": "https://career.nankai.edu.cn/correcruit/index/p/2.html",
-      "sha256": "d52d5da796350bc3babdc93cf2d9f687c0297c4eb0d2689cfef3819a905a5773",
-      "bytes": 35555
+      "url": "https://career.nankai.edu.cn/correcruit/index/p/3.html",
+      "final_url": "https://career.nankai.edu.cn/correcruit/index/p/3.html",
+      "sha256": "055ccb4857ca445bf1ca5950b1704c8285cf6cc12cfa5d0e502726bf42f0e043",
+      "bytes": 35637
     },
     {
       "phase": "university_archive",
       "source": "南开大学",
       "candidate_employers": [],
-      "recruitment_articles": 4,
-      "url": "https://career.nankai.edu.cn/correcruit/index/p/3.html",
-      "final_url": "https://career.nankai.edu.cn/correcruit/index/p/3.html",
-      "sha256": "8b57035e69cd5ba828bd9c709151e20403bb2b109b5322ddaf5436932ee9231d",
-      "bytes": 35807
+      "recruitment_articles": 3,
+      "url": "https://career.nankai.edu.cn/correcruit/index/p/4.html",
+      "final_url": "https://career.nankai.edu.cn/correcruit/index/p/4.html",
+      "sha256": "c854d1ad760422dbe3c61e247e35557121679393bd59c066e26d2e0c93d4f524",
+      "bytes": 35942
     },
     {
       "phase": "university_archive",
       "source": "南开大学",
       "candidate_employers": [],
       "recruitment_articles": 1,
-      "url": "https://career.nankai.edu.cn/correcruit/index/p/4.html",
-      "final_url": "https://career.nankai.edu.cn/correcruit/index/p/4.html",
-      "sha256": "2bebd08994b021aff9d8713734a93723d24bcf96187dc3c721066d4e7fc0e2e6",
-      "bytes": 35675
+      "url": "https://career.nankai.edu.cn/correcruit/index/p/5.html",
+      "final_url": "https://career.nankai.edu.cn/correcruit/index/p/5.html",
+      "sha256": "6157b36a00bc49eb3c73ada3d967c2f44970fe64b671c234b7137bcf0298115b",
+      "bytes": 35321
     },
     {
       "phase": "university_archive",
       "source": "南开大学",
       "candidate_employers": [],
       "recruitment_articles": 5,
-      "url": "https://career.nankai.edu.cn/correcruit/index/p/5.html",
-      "final_url": "https://career.nankai.edu.cn/correcruit/index/p/5.html",
-      "sha256": "e6f1441a8f7056bbbf868ddbb2334a076d85a51ac2d2ce78e69a79ec98417366",
-      "bytes": 35296
+      "url": "https://career.nankai.edu.cn/correcruit/index/p/6.html",
+      "final_url": "https://career.nankai.edu.cn/correcruit/index/p/6.html",
+      "sha256": "f6175e7d772ab3dfabf00b91a125313caef77899f883340ac249577c53cd7240",
+      "bytes": 35585
     },
     {
       "phase": "university_archive",
       "source": "南开大学",
       "candidate_employers": [],
-      "recruitment_articles": 4,
-      "url": "https://career.nankai.edu.cn/correcruit/index/p/6.html",
-      "final_url": "https://career.nankai.edu.cn/correcruit/index/p/6.html",
-      "sha256": "2b08195918ecb3f6af84554725024409f440c74520c10f6efdb01a5095de1acd",
-      "bytes": 35692
+      "recruitment_articles": 5,
+      "url": "https://career.nankai.edu.cn/correcruit/index/p/7.html",
+      "final_url": "https://career.nankai.edu.cn/correcruit/index/p/7.html",
+      "sha256": "3989b0eccc606de79ef209fd4cd35745ea9330f6a50b8b766a7c2ddf1463bb1a",
+      "bytes": 35592
     },
     {
       "phase": "university_archive",
@@ -2570,21 +2540,11 @@
       "candidate_employers": [
         "天津银行股份有限公司"
       ],
-      "recruitment_articles": 7,
-      "url": "https://career.nankai.edu.cn/correcruit/index/p/7.html",
-      "final_url": "https://career.nankai.edu.cn/correcruit/index/p/7.html",
-      "sha256": "877c4e5d4c6314480ab161c0f66087c44887766348daac07b77a975c643d4c90",
-      "bytes": 35617
-    },
-    {
-      "phase": "university_archive",
-      "source": "南开大学",
-      "candidate_employers": [],
-      "recruitment_articles": 3,
+      "recruitment_articles": 6,
       "url": "https://career.nankai.edu.cn/correcruit/index/p/8.html",
       "final_url": "https://career.nankai.edu.cn/correcruit/index/p/8.html",
-      "sha256": "457c540cec7b39b01c8dfcef798feb4a87ab5d2f64e3c0961dd3c58defb1baff",
-      "bytes": 35457
+      "sha256": "148e7ee9ffb4a8d5ba915dbebe81b44df4806a3d015cb913be063fb0bd7b1de1",
+      "bytes": 35484
     },
     {
       "phase": "university_archive",
@@ -2593,8 +2553,18 @@
       "recruitment_articles": 6,
       "url": "https://career.nankai.edu.cn/correcruit/index/p/9.html",
       "final_url": "https://career.nankai.edu.cn/correcruit/index/p/9.html",
-      "sha256": "f617146fe9e801375970509cd60f68783a7a596e4af37fa24d43813dcf5974f2",
-      "bytes": 35596
+      "sha256": "a009840ff8d3dcc3c7c3da6790f1f1271be352c3c5dde6ed140ac64ba259d1e8",
+      "bytes": 35840
+    },
+    {
+      "phase": "university_archive",
+      "source": "南开大学",
+      "candidate_employers": [],
+      "recruitment_articles": 3,
+      "url": "https://career.nankai.edu.cn/correcruit/index/p/10.html",
+      "final_url": "https://career.nankai.edu.cn/correcruit/index/p/10.html",
+      "sha256": "9b7557a2a1f991e95d8cd133004abcf22f98b32a1a3e1598581a70d183099486",
+      "bytes": 35264
     },
     {
       "phase": "university_archive",
@@ -2602,34 +2572,21 @@
       "candidate_employers": [
         "中国第一汽车集团有限公司"
       ],
-      "recruitment_articles": 6,
-      "url": "https://career.nankai.edu.cn/correcruit/index/p/10.html",
-      "final_url": "https://career.nankai.edu.cn/correcruit/index/p/10.html",
-      "sha256": "12a567cd2adbbc6ff6c039b047fe11f58ad0dd05f91e4c06fe3bce474a59c522",
-      "bytes": 35773
+      "recruitment_articles": 8,
+      "url": "https://career.nankai.edu.cn/correcruit/index/p/11.html",
+      "final_url": "https://career.nankai.edu.cn/correcruit/index/p/11.html",
+      "sha256": "08c48cda813976c4b3026c44c2619a376cc5ae7a3e99d9453dbb7a86e821d9ba",
+      "bytes": 36066
     },
     {
       "phase": "university_archive",
       "source": "南开大学",
       "candidate_employers": [],
-      "recruitment_articles": 8,
-      "url": "https://career.nankai.edu.cn/correcruit/index/p/11.html",
-      "final_url": "https://career.nankai.edu.cn/correcruit/index/p/11.html",
-      "sha256": "80525079f93af0b3bf54d417d2d7b84bf88f89ce6833e49f3a715d087743104f",
-      "bytes": 35740
-    },
-    {
-      "phase": "university_archive",
-      "source": "南开大学",
-      "candidate_employers": [
-        "中国第一汽车集团有限公司",
-        "国轩高科股份有限公司"
-      ],
-      "recruitment_articles": 11,
+      "recruitment_articles": 7,
       "url": "https://career.nankai.edu.cn/correcruit/index/p/12.html",
       "final_url": "https://career.nankai.edu.cn/correcruit/index/p/12.html",
-      "sha256": "95aaa9bc3d29c6f06200e8e692cc37584384ef638507441022a7d1a515c89007",
-      "bytes": 35518
+      "sha256": "4078f11f164f415bd34dfae2ef8c49e5f4f2abb6255e6e434a6528a8dd142010",
+      "bytes": 35490
     },
     {
       "phase": "university_archive",
@@ -2638,8 +2595,8 @@
       "recruitment_articles": 3,
       "url": "https://jobs.tiangong.edu.cn/correcruit/index/p/2.html",
       "final_url": "https://jobs.tiangong.edu.cn/correcruit/index/p/2.html",
-      "sha256": "c1c1827a31a61fea578266d448c1df5198e2cb0d9aed4ee1c7a7ca11056bd35b",
-      "bytes": 33240
+      "sha256": "da40a374cf2532a5ab5c1b5703bfd66e89e0642ab6210fb69b420bfea5867e5c",
+      "bytes": 33238
     },
     {
       "phase": "university_archive",
@@ -2650,8 +2607,8 @@
       "recruitment_articles": 4,
       "url": "https://jobs.tiangong.edu.cn/correcruit/index/p/3.html",
       "final_url": "https://jobs.tiangong.edu.cn/correcruit/index/p/3.html",
-      "sha256": "0972f9f04a47e1ca34ca794652b927b9b8431118a736515ca5408b1baaf217dd",
-      "bytes": 33250
+      "sha256": "01f8adc1877f2569e89591b906ab8e1467a8f34be471926acc9e6580b4f5cbf2",
+      "bytes": 33251
     },
     {
       "phase": "university_archive",
@@ -2660,8 +2617,8 @@
       "recruitment_articles": 0,
       "url": "https://jobs.tiangong.edu.cn/correcruit/index/p/4.html",
       "final_url": "https://jobs.tiangong.edu.cn/correcruit/index/p/4.html",
-      "sha256": "593726514469af4f57a22e861e38d79e11e1ccf20f14d33962931e2001372ef9",
-      "bytes": 33443
+      "sha256": "604cbe6416ca305f1229a3fd7181b964eadd81d5850a19546c3fe6bd3e205ea0",
+      "bytes": 33442
     },
     {
       "phase": "university_archive",
@@ -2670,8 +2627,8 @@
       "recruitment_articles": 2,
       "url": "https://jobs.tiangong.edu.cn/correcruit/index/p/5.html",
       "final_url": "https://jobs.tiangong.edu.cn/correcruit/index/p/5.html",
-      "sha256": "2dd8f543532d0d4f1d548707d5afaa316ffd6054afebe755f62bbc64ff19727f",
-      "bytes": 33312
+      "sha256": "65301400763b0a76b1b4c4df27d031ce4095419c3167ae4249db143267a9590e",
+      "bytes": 33311
     },
     {
       "phase": "university_archive",
@@ -2680,8 +2637,8 @@
       "recruitment_articles": 0,
       "url": "https://jobs.tiangong.edu.cn/correcruit/index/p/6.html",
       "final_url": "https://jobs.tiangong.edu.cn/correcruit/index/p/6.html",
-      "sha256": "bd1a652cd610fe526366da1fdaa75375d2680c9161823851a32680b263d780f4",
-      "bytes": 33360
+      "sha256": "1ffa04bfaffa37ef8d84088017c5a3b09322be1c3d0f7e34d1ca16d58f6b5551",
+      "bytes": 33359
     },
     {
       "phase": "university_archive",
@@ -2690,8 +2647,8 @@
       "recruitment_articles": 4,
       "url": "https://jobs.tiangong.edu.cn/correcruit/index/p/7.html",
       "final_url": "https://jobs.tiangong.edu.cn/correcruit/index/p/7.html",
-      "sha256": "b820443bbd96ca3333cfe95a44c5dea581728f03e232d67f39d27edad9f19c5e",
-      "bytes": 33212
+      "sha256": "23b4e3e1eb238535255ec84115c8aad94eb594a8836a639d3fa548da16a34119",
+      "bytes": 33210
     },
     {
       "phase": "university_archive",
@@ -2702,8 +2659,8 @@
       "recruitment_articles": 5,
       "url": "https://jobs.tiangong.edu.cn/correcruit/index/p/8.html",
       "final_url": "https://jobs.tiangong.edu.cn/correcruit/index/p/8.html",
-      "sha256": "d597b51f9048e07fc69f21fbbf604cafd726f639e83a3cd6d24f098a54d63305",
-      "bytes": 33075
+      "sha256": "de2590361cbd9012aea34a3c4ae7ce89eec768639506bdcc4b04c161db4644e9",
+      "bytes": 33076
     },
     {
       "phase": "university_archive",
@@ -2712,8 +2669,8 @@
       "recruitment_articles": 1,
       "url": "https://jobs.tiangong.edu.cn/correcruit/index/p/9.html",
       "final_url": "https://jobs.tiangong.edu.cn/correcruit/index/p/9.html",
-      "sha256": "83d369336e647eea2eec33b596f0651cf5dc3efd921ed36b1094f7e42b6e1b2f",
-      "bytes": 32651
+      "sha256": "766bab3f606315ab49e1a305d0ff43a0b62412242c290dd665d5071372164beb",
+      "bytes": 32652
     },
     {
       "phase": "university_archive",
@@ -2722,8 +2679,8 @@
       "recruitment_articles": 0,
       "url": "https://jobs.tiangong.edu.cn/correcruit/index/p/10.html",
       "final_url": "https://jobs.tiangong.edu.cn/correcruit/index/p/10.html",
-      "sha256": "e09fd078e0b1146bd8a664cc25fc567f56ad29364799ff39f288e52687012167",
-      "bytes": 33082
+      "sha256": "c982fd43bbd6b171c66d7b4e3cf1f00ead62be06f08f50395757c52f5ab78678",
+      "bytes": 33081
     },
     {
       "phase": "university_archive",
@@ -2732,8 +2689,8 @@
       "recruitment_articles": 3,
       "url": "https://jobs.tiangong.edu.cn/correcruit/index/p/11.html",
       "final_url": "https://jobs.tiangong.edu.cn/correcruit/index/p/11.html",
-      "sha256": "a7bc430dd9b1a1b337411412d62fa14e3ce9d5016a00cd1140aa76bfd8b20cb2",
-      "bytes": 32974
+      "sha256": "e5855551b44679be9dbd06876bdaeb163a86fb1c27c41318948dbb1d77fa1541",
+      "bytes": 32973
     },
     {
       "phase": "university_archive",
@@ -2745,7 +2702,7 @@
       "recruitment_articles": 6,
       "url": "https://jobs.tiangong.edu.cn/correcruit/index/p/12.html",
       "final_url": "https://jobs.tiangong.edu.cn/correcruit/index/p/12.html",
-      "sha256": "1ce8661ec386238218defe5af25d00b2cff13d1318711bd60e60bca0c9a8da9b",
+      "sha256": "675860d2f66e7d3ebca971a72015390a11a5040134c425120103e502e98e6a11",
       "bytes": 33092
     },
     {
@@ -2754,21 +2711,21 @@
       "candidate_employers": [
         "厦门银行股份有限公司"
       ],
-      "recruitment_articles": 6,
+      "recruitment_articles": 8,
       "url": "https://job.hust.edu.cn/searchJob_2.do?type=2",
       "final_url": "https://job.hust.edu.cn/searchJob_2.do?type=2",
-      "sha256": "2df5996f99a1be4778d88d8677b0a3f0e537cdbbc7250c8b66801f30bb7f38d7",
-      "bytes": 32083
+      "sha256": "953ae05d5e70bb49fc6719106fc54fbc9c0c7d01ba47ddf86fb53619d47a066f",
+      "bytes": 31861
     },
     {
       "phase": "university_archive",
       "source": "华中科技大学",
       "candidate_employers": [],
-      "recruitment_articles": 4,
+      "recruitment_articles": 3,
       "url": "https://job.hust.edu.cn/searchJob_3.do?type=2",
       "final_url": "https://job.hust.edu.cn/searchJob_3.do?type=2",
-      "sha256": "f7eccbdef0795334a64841252d3c757bc8725410817f569ae8fb729278eb8b39",
-      "bytes": 31939
+      "sha256": "5b420a180efe01315d82850ff19891faa5e9e84998c1082845e44aa126c8f45b",
+      "bytes": 31947
     },
     {
       "phase": "university_archive",
@@ -2777,8 +2734,8 @@
       "recruitment_articles": 7,
       "url": "https://job.hust.edu.cn/searchJob_4.do?type=2",
       "final_url": "https://job.hust.edu.cn/searchJob_4.do?type=2",
-      "sha256": "a2b296f8c7283d35058283d32c3cf1932c7ebe3c9b9912e900037b4c1557784d",
-      "bytes": 81992
+      "sha256": "e27081fdfe634eb66376c93ac3f1b31c92f1dfb507bb27a0e402b762c39868b6",
+      "bytes": 82189
     },
     {
       "phase": "university_archive",
@@ -2786,11 +2743,11 @@
       "candidate_employers": [
         "中国电信集团有限公司"
       ],
-      "recruitment_articles": 8,
+      "recruitment_articles": 6,
       "url": "https://job.hust.edu.cn/searchJob_5.do?type=2",
       "final_url": "https://job.hust.edu.cn/searchJob_5.do?type=2",
-      "sha256": "192c0f5073468a58bb508c9e6ef089ae55f4f0e248bb2226ee79982d5342931b",
-      "bytes": 82235
+      "sha256": "b3d97a9b5173d5d9228f74053763ef46ea265765758263974da351f504e0ecd8",
+      "bytes": 82262
     },
     {
       "phase": "university_archive",
@@ -2799,8 +2756,8 @@
       "recruitment_articles": 5,
       "url": "https://job.hust.edu.cn/searchJob_6.do?type=2",
       "final_url": "https://job.hust.edu.cn/searchJob_6.do?type=2",
-      "sha256": "7425d79aa2cd5194ff1bcef4a52d7606123683a7f6cf620e2a49094855256e0f",
-      "bytes": 82256
+      "sha256": "90294116a85a6ac2cd8809930cbd5c1bc772ca0bce487762092e58ba248fef20",
+      "bytes": 82084
     },
     {
       "phase": "university_archive",
@@ -2809,32 +2766,33 @@
       "recruitment_articles": 7,
       "url": "https://job.hust.edu.cn/searchJob_7.do?type=2",
       "final_url": "https://job.hust.edu.cn/searchJob_7.do?type=2",
-      "sha256": "eee399e18b9a39d291abf45510732e63e0cf32056fdfeb089e225da1b9ab8d58",
-      "bytes": 82298
+      "sha256": "c4a82c920b3ce9c4e0fd380c2fc7bb769458b9a093fe24573fbf10e5e3099632",
+      "bytes": 82418
     },
     {
       "phase": "university_archive",
       "source": "华中科技大学",
       "candidate_employers": [
         "OPPO (重庆)智能科技有限公司",
-        "天津银行股份有限公司",
-        "招商银行股份有限公司"
+        "天津银行股份有限公司"
       ],
-      "recruitment_articles": 8,
+      "recruitment_articles": 9,
       "url": "https://job.hust.edu.cn/searchJob_8.do?type=2",
       "final_url": "https://job.hust.edu.cn/searchJob_8.do?type=2",
-      "sha256": "92ab5ab4afce60a1f15e0db25e62b495143890bbbeb84450318c7c48f30b35cb",
-      "bytes": 82115
+      "sha256": "683992cf84db3547b4ee6a5bcb95fcf5aeef8eddf70f11fd2071ee71e4195d01",
+      "bytes": 82163
     },
     {
       "phase": "university_archive",
       "source": "华中科技大学",
-      "candidate_employers": [],
+      "candidate_employers": [
+        "招商银行股份有限公司"
+      ],
       "recruitment_articles": 3,
       "url": "https://job.hust.edu.cn/searchJob_9.do?type=2",
       "final_url": "https://job.hust.edu.cn/searchJob_9.do?type=2",
-      "sha256": "3e9b962f966d630598b66158c5f4c27c2e242b1cf358fa29d1425696e9b3c67a",
-      "bytes": 81995
+      "sha256": "3065a6a97d612d42500fe8adbc44d9ef1b02bf66591349ccfabd4ee859327cb7",
+      "bytes": 81881
     },
     {
       "phase": "university_archive",
@@ -2843,28 +2801,28 @@
       "recruitment_articles": 6,
       "url": "https://job.hust.edu.cn/searchJob_10.do?type=2",
       "final_url": "https://job.hust.edu.cn/searchJob_10.do?type=2",
-      "sha256": "079ac1aa1ae8f1a92c6a43073066c238847253c463cfaca844a240f8c1eed71a",
-      "bytes": 82091
+      "sha256": "62e61017c338a7a70fd3f94d44c75905ad9f6d44a1d9ec7ef5b5bdd310aaf3ce",
+      "bytes": 82089
     },
     {
       "phase": "university_archive",
       "source": "华中科技大学",
       "candidate_employers": [],
-      "recruitment_articles": 7,
+      "recruitment_articles": 6,
       "url": "https://job.hust.edu.cn/searchJob_11.do?type=2",
       "final_url": "https://job.hust.edu.cn/searchJob_11.do?type=2",
-      "sha256": "704062bba516203175b6a0a54146446e380716562591f4262b909d52b044dc37",
-      "bytes": 82107
+      "sha256": "1142ca6adfd7fcc2bb82fc5274413181712c85da1f8e46a83c789542cbaa9b95",
+      "bytes": 82193
     },
     {
       "phase": "university_archive",
       "source": "华中科技大学",
       "candidate_employers": [],
-      "recruitment_articles": 4,
+      "recruitment_articles": 5,
       "url": "https://job.hust.edu.cn/searchJob_12.do?type=2",
       "final_url": "https://job.hust.edu.cn/searchJob_12.do?type=2",
-      "sha256": "c7638ada15d9ace25bd3a47bc0958744423cd8e721ff12017c07a3f2174f328e",
-      "bytes": 82203
+      "sha256": "f2166531fee1e51b8111920703b0292886cb834da1d37cf9f677049796024883",
+      "bytes": 82169
     },
     {
       "phase": "university_archive",
@@ -2875,7 +2833,7 @@
       "recruitment_articles": 16,
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-list?p=2",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-list?p=2",
-      "sha256": "ad2695b21407986b31d16d186d278a127049971f46dce88130f8701353330335",
+      "sha256": "8112e7301d5af95520b4ce5cd69c6d45472bbcf9fb87a2994712a8130ad24c4a",
       "bytes": 58602
     },
     {
@@ -2888,7 +2846,7 @@
       "recruitment_articles": 17,
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-list?p=3",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-list?p=3",
-      "sha256": "d6b5ab592b376f9a0f7724d5f7d0f21df16b4d0528feb36546033ba784e87c5d",
+      "sha256": "08f2578d26d4b39bc0db03576315b2ed54bc9c49709a9112942a63ecaf562301",
       "bytes": 59112
     },
     {
@@ -2901,7 +2859,7 @@
       "recruitment_articles": 18,
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-list?p=4",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-list?p=4",
-      "sha256": "ec2d181858490760366dcf60a1295262688eb787f76ba0a47bd23599962e3349",
+      "sha256": "580aa44b5af0c731a4194d9c63464f90ae1c36b4982d4630a48cc7a1b2e5bac9",
       "bytes": 58856
     },
     {
@@ -2913,7 +2871,7 @@
       "recruitment_articles": 18,
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-list?p=5",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-list?p=5",
-      "sha256": "c01c1b51b9c77faab3cc65e095a84c7f97dd8c6c589ba2bd893fc367d23669e0",
+      "sha256": "b937d88bcfc28a30d6f1ea3e664b6f8a908f80ff1f58720bfa43a9208de4dfd1",
       "bytes": 59103
     },
     {
@@ -2925,7 +2883,7 @@
       "recruitment_articles": 14,
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-list?p=6",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-list?p=6",
-      "sha256": "a7da69a164d2bc2854ea06097e54ab4346dbdf2f2aa95b847fe6b82ad704b23f",
+      "sha256": "dcf5e453e421d40897e07b90b445b74e02552b7406f51d11f6ce4cf5f62d1bae",
       "bytes": 58775
     },
     {
@@ -2941,7 +2899,7 @@
       "recruitment_articles": 17,
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-list?p=7",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-list?p=7",
-      "sha256": "a3e1b410b06e605ae6cecbfc12f2cee5244d0bc1865c9238e607132898e6401a",
+      "sha256": "1733784e545b44cc21f18998b502f2be06e9ca133a09c46115740fb47f259104",
       "bytes": 59370
     },
     {
@@ -2954,7 +2912,7 @@
       "recruitment_articles": 16,
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-list?p=8",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-list?p=8",
-      "sha256": "1127181189ade450250fa43b165eaa4ead2f534a5caf23986bbf852542188785",
+      "sha256": "ec0707bec035b2ec839abc83c803be60be75227a3f6b8ffb798b98ee1a702fde",
       "bytes": 59198
     },
     {
@@ -2966,7 +2924,7 @@
       "recruitment_articles": 15,
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-list?p=9",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-list?p=9",
-      "sha256": "a1a5ceda0988d03ff7f9404c0e59d720e927b5a6d113b69c7199d2b03ce2a8e4",
+      "sha256": "e9b92f78eaa5d4e10a193dc0566a96b35833bc069a0b215b891133283902d1c1",
       "bytes": 59438
     },
     {
@@ -2978,7 +2936,7 @@
       "recruitment_articles": 17,
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-list?p=10",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-list?p=10",
-      "sha256": "b3dd7b9307435a7d406c9efa187811cf4813b2122ae8129ab3c4b43b2ccdfc48",
+      "sha256": "46377e45d358ead755ee8b6f51e9144e5c56e7f1218238d947add4b56ebe73af",
       "bytes": 59459
     },
     {
@@ -2991,7 +2949,7 @@
       "recruitment_articles": 17,
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-list?p=11",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-list?p=11",
-      "sha256": "98c5318e51cf3f741e79a8365c01e0a8d3f94e0fb6a9441c4240b20b14a007ff",
+      "sha256": "f83547ec9af927f639119a1caf480c87fe49f12f656f199998bec3c5c53d9c76",
       "bytes": 59219
     },
     {
@@ -3006,7 +2964,7 @@
       "recruitment_articles": 16,
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-list?p=12",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-list?p=12",
-      "sha256": "d2aef6856ba712608816c3d58c9ecc354ba9acd36b6e84edd7ba660e9ec017fb",
+      "sha256": "8eb9a95560c05121d9ca24c0936898ea95f3d8bc1d3950d8c10a41afff291edd",
       "bytes": 59139
     },
     {
@@ -3045,9 +3003,9 @@
       "candidate_employers": [],
       "recruitment_articles": 0,
       "url": "https://career.cup.edu.cn/campus",
-      "final_url": "https://career.cup.edu.cn/user/login?referer=/campus",
-      "sha256": "c5cec4a5f52ed488c91e166ed24922953ecc634d2c5a11778268e98784fedf43",
-      "bytes": 39378
+      "final_url": "https://career.cup.edu.cn/campus",
+      "sha256": "0bc518a3defecd560890c6f9afde27d270a7be01311c2e48ab71bad9d12b309d",
+      "bytes": 33256
     },
     {
       "phase": "university_archive",
@@ -3056,7 +3014,7 @@
       "recruitment_articles": 0,
       "url": "https://career.cup.edu.cn/news/view/aid/95892/tag/tzgg",
       "final_url": "https://career.cup.edu.cn/news/view/aid/95892/tag/tzgg",
-      "sha256": "fd370cd1ac0b67767ea37300989dc72879c8f81b0f84495ac5a4929102e418f2",
+      "sha256": "577a7a3794108174c77264613a48413a1243a205b15091d115794821ae055236",
       "bytes": 35136
     },
     {
@@ -3065,29 +3023,19 @@
       "candidate_employers": [],
       "recruitment_articles": 0,
       "url": "https://career.cup.edu.cn/campus/view/id/461125",
-      "final_url": "https://career.cup.edu.cn/user/login?referer=/campus/view/id/461125",
-      "sha256": "1e15afbc99de684f64d937c004f54ac9dafdd2fdf5ee323eb8dfda49654cbe17",
-      "bytes": 39378
+      "final_url": "https://career.cup.edu.cn/campus/view/id/461125",
+      "sha256": "18c0c7c9042f2951ac7baa2094c82b7b7e352879b10499cab092040add96332b",
+      "bytes": 45230
     },
     {
       "phase": "university_archive",
       "source": "中国石油大学",
       "candidate_employers": [],
-      "recruitment_articles": 0,
+      "recruitment_articles": 1,
       "url": "https://career.cup.edu.cn/campus/view/id/461124",
-      "final_url": "https://career.cup.edu.cn/user/login?referer=/campus/view/id/461124",
-      "sha256": "badb3bc86e2c280724e570a91848b28493ccf80c2fb4949ca92f014360bd88ea",
-      "bytes": 39378
-    },
-    {
-      "phase": "university_archive",
-      "source": "中国石油大学",
-      "candidate_employers": [],
-      "recruitment_articles": 0,
-      "url": "https://career.cup.edu.cn/jobfair/view/id/32458",
-      "final_url": "https://career.cup.edu.cn/user/login?referer=/jobfair/view/id/32458",
-      "sha256": "7984ef39423bb6690bfdcb76a0423db994ed4a33074f5466f8e0c2b990ebaa1e",
-      "bytes": 39378
+      "final_url": "https://career.cup.edu.cn/campus/view/id/461124",
+      "sha256": "dd9bd19ff19313be3748f1ce1a8a78f4e3cbb47887ede08f399cd1afbd3b902d",
+      "bytes": 37904
     },
     {
       "phase": "university_archive",
@@ -3096,28 +3044,64 @@
       "recruitment_articles": 0,
       "url": "https://career.cup.edu.cn/news/view/aid/96533/tag/xwzp",
       "final_url": "https://career.cup.edu.cn/news/view/aid/96533/tag/xwzp",
-      "sha256": "faa1c14823054a63043c5b00b22f833c1b4b66acd402cdba742512cef607698e",
-      "bytes": 31674
+      "sha256": "135572a4eb385d69e7939884d8709922ad9fa03a8fc0d622e5df7b29b69e1753",
+      "bytes": 31666
     },
     {
       "phase": "university_archive",
       "source": "中国石油大学",
       "candidate_employers": [],
-      "recruitment_articles": 0,
+      "recruitment_articles": 1,
+      "url": "https://career.cup.edu.cn/job/view/id/622280",
+      "final_url": "https://career.cup.edu.cn/job/view/id/622280",
+      "sha256": "eef23bc8800f9fa35a03ba981222027fd51716622ff00bfc89416d3e0131324a",
+      "bytes": 40478
+    },
+    {
+      "phase": "university_archive",
+      "source": "中国石油大学",
+      "candidate_employers": [],
+      "recruitment_articles": 4,
       "url": "https://career.cup.edu.cn/job/view/id/623255",
-      "final_url": "https://career.cup.edu.cn/user/login?referer=/job/view/id/623255",
-      "sha256": "593f9baf27ff8fe304b489d7826efa3f7c6a46756267e8b90b1ab869fd459b48",
-      "bytes": 39378
+      "final_url": "https://career.cup.edu.cn/job/view/id/623255",
+      "sha256": "912b17e5e3c57e7995eb0689795345b7872241f3690c8d08186c36b3433ac3c2",
+      "bytes": 49424
     },
     {
       "phase": "university_archive",
       "source": "中国石油大学",
-      "candidate_employers": [],
-      "recruitment_articles": 0,
+      "candidate_employers": [
+        "腾讯控股有限公司"
+      ],
+      "recruitment_articles": 5,
       "url": "https://career.cup.edu.cn/job/view/id/623254",
-      "final_url": "https://career.cup.edu.cn/user/login?referer=/job/view/id/623254",
-      "sha256": "ddaf3c1b43a940397a89ea57b264721f1f56bdbfe416fece89f5bf5f8cd35879",
-      "bytes": 39378
+      "final_url": "https://career.cup.edu.cn/job/view/id/623254",
+      "sha256": "898cb97f8fd0371b697b7714338f176a9aa0c4712091def44478852f2330c734",
+      "bytes": 40031
+    },
+    {
+      "phase": "unregistered_brand_backfill",
+      "candidate_employers": [
+        "广西南丹南方金属有限公司"
+      ],
+      "body_matched_employers": [],
+      "url": "https://career.nankai.edu.cn/correcruit/content/id/120986.html",
+      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+      "phase": "unregistered_brand_backfill",
+      "candidate_employers": [
+        "中国储备粮管理集团有限公司",
+        "中国融通资产管理集团有限公司",
+        "中基宁波集团股份有限公司",
+        "宁波海天企业管理有限公司",
+        "珠海万达商业管理集团股份有限公司"
+      ],
+      "body_matched_employers": [],
+      "url": "https://career.nankai.edu.cn/correcruit/content/id/120974.html",
+      "final_url": "https://career.nankai.edu.cn/correcruit/content/id/120974.html",
+      "sha256": "8b135db3ba7cb21677037eb5a84c078ad7af02bccb0747da8aecaec6ef8f5dfc",
+      "bytes": 25910
     },
     {
       "phase": "unregistered_brand_backfill",
@@ -3128,20 +3112,8 @@
       "body_matched_employers": [],
       "url": "https://career.nankai.edu.cn/correcruit/content/id/120967.html",
       "final_url": "https://career.nankai.edu.cn/correcruit/content/id/120967.html",
-      "sha256": "fc08ea4168b36e3fb65070f6c5e48c56530bee080778b6fbbd124613c5985f10",
-      "bytes": 85262
-    },
-    {
-      "phase": "unregistered_brand_backfill",
-      "candidate_employers": [
-        "众安在线财产保险股份有限公司",
-        "泰康保险集团股份有限公司"
-      ],
-      "body_matched_employers": [],
-      "url": "https://career.nankai.edu.cn/correcruit/content/id/120964.html",
-      "final_url": "https://career.nankai.edu.cn/correcruit/content/id/120964.html",
-      "sha256": "caa8318f847a7f6bb348dfb1c27a3bfddb8b2edb82402ada7bf7ad54e18fca94",
-      "bytes": 52356
+      "sha256": "7863438a5650861b12cae9905408d372c80e90690924815c2399bb0b36a61934",
+      "bytes": 85263
     },
     {
       "phase": "unregistered_brand_backfill",
@@ -3155,8 +3127,8 @@
       "body_matched_employers": [],
       "url": "https://jobs.tiangong.edu.cn/correcruit/content/id/57193.html",
       "final_url": "https://jobs.tiangong.edu.cn/correcruit/content/id/57193.html",
-      "sha256": "019eda234e22e0a15ca8684edfa90852ae27d5ef247d3dc695b35076c33d008d",
-      "bytes": 19947
+      "sha256": "4032e5f28bd1e7dcebb876bc32e418b5f39159e317b9b91f693e19fcdf81c85b",
+      "bytes": 19948
     },
     {
       "phase": "unregistered_brand_backfill",
@@ -3199,18 +3171,6 @@
     {
       "phase": "unregistered_brand_backfill",
       "candidate_employers": [
-        "唐山东华钢铁企业集团有限公司",
-        "齐成 (山东)石化集团有限公司"
-      ],
-      "body_matched_employers": [],
-      "url": "https://job.hust.edu.cn/zpinfo1/2473962.htm",
-      "final_url": "https://job.hust.edu.cn/zpinfo1/2473962.htm",
-      "sha256": "11c40ae6799935e7e3c2542fcb5f6b9367aa30df4f84fe71a2e55783b555054e",
-      "bytes": 48884
-    },
-    {
-      "phase": "unregistered_brand_backfill",
-      "candidate_employers": [
         "中国国际技术智力合作集团有限公司",
         "江苏满运软件科技有限公司",
         "河北新华联合冶金控股集团有限公司",
@@ -3219,7 +3179,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SRUXSWQ",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SRUXSWQ",
-      "sha256": "361e0c3b9b94c15d467ae1b96698459fdd200a16a65fd3945b21809f83756031",
+      "sha256": "8514cde7d198ec6456ee4b6ddb640d4bc07ca931bee5af3e7137d40bf1a5cd54",
       "bytes": 62507
     },
     {
@@ -3234,7 +3194,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SNUXSWQ",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SNUXSWQ",
-      "sha256": "7d3856324ac2dd795c4ac78be77fdec06c6a7b30ed0089c0bbdeb93624bc02fb",
+      "sha256": "de72bcd01d6671a71beab3d630ba7cc4b1cc5e49b6ac1755f66e3e1b003b2022",
       "bytes": 95556
     },
     {
@@ -3250,7 +3210,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SXUXSWN",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SXUXSWN",
-      "sha256": "ea63d6139dd3fa15aeef253bf08fdea113e348193952b1ee569accb03f0902d7",
+      "sha256": "5f4fdfb02c5aaa77b931bcb44c169b1131a3de627971c2dc2aa1c4402c1d96a7",
       "bytes": 54229
     },
     {
@@ -3264,7 +3224,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SWUXSWN",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SWUXSWN",
-      "sha256": "17a73ebe315edf0d1c1f5b14bc5af2659b025eb463a9b58295dca2377ce8f2d8",
+      "sha256": "5ba3c8ae537a14dddbe84537b4dca045291973175251c15b853b6287370ea4f2",
       "bytes": 48813
     },
     {
@@ -3277,7 +3237,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SXUXSW6",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SXUXSW6",
-      "sha256": "2a7562a8c79109a039ca27ee9c95e3caf7d962cbe12b7591aa5175b4fc040c46",
+      "sha256": "d8a1d6f4d2beb0dc7a3f932103ff3b7568b745b9188ed8928ee3258380abb482",
       "bytes": 53272
     },
     {
@@ -3292,7 +3252,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SSUXSWB",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SSUXSWB",
-      "sha256": "e105715cda5f831dea3df271f8b0f3f76fa90a451b2ff6b6c8f9a939d66e5771",
+      "sha256": "56376eb189a484ddf9dba1b42383639ae1d6bcc240287d45dc8e1cbe027c7ecc",
       "bytes": 86877
     },
     {
@@ -3315,7 +3275,7 @@
       "body_matched_employers": [],
       "url": "https://career.cup.edu.cn/news/view/aid/95892/tag/tzgg",
       "final_url": "https://career.cup.edu.cn/news/view/aid/95892/tag/tzgg",
-      "sha256": "802894cfb7ca841cb559558412cf84c93cc108c5a3296784a510fa4580890f87",
+      "sha256": "8184c3b784f88e993efe034541a90a0fc5e9b8f9a9fda5e636fc50f6f61686f9",
       "bytes": 35140
     },
     {
@@ -3326,9 +3286,9 @@
       ],
       "body_matched_employers": [],
       "url": "https://career.cup.edu.cn/teachin/view/id/69276",
-      "final_url": "https://career.cup.edu.cn/user/login?referer=/teachin/view/id/69276",
-      "sha256": "4bfd5ca85c9566dcc21676e002d8785efc380d0e108ab861336edb9745a1119c",
-      "bytes": 39378
+      "final_url": "https://career.cup.edu.cn/teachin/view/id/69276",
+      "sha256": "1876f63d26f10eaa42bd8807b29f6872f32fc4bb1bca0c596befd81cc67a5911",
+      "bytes": 41544
     },
     {
       "phase": "unregistered_brand_backfill",
@@ -3336,10 +3296,10 @@
         "众安在线财产保险股份有限公司"
       ],
       "body_matched_employers": [],
-      "url": "https://career.cup.edu.cn/jobfair/view/id/32482",
-      "final_url": "https://career.cup.edu.cn/user/login?referer=/jobfair/view/id/32482",
-      "sha256": "38958dcf4cd04799080489633f53c8a8baeb4b9335728e8f6063bdffa6dd443d",
-      "bytes": 39378
+      "url": "https://career.cup.edu.cn/jobfair/view/id/32489",
+      "final_url": "https://career.cup.edu.cn/jobfair/view/id/32489",
+      "sha256": "24f21337d0e9032ab4274f223cfc1e9423e11b0834e875c66c5f42cb8f45445c",
+      "bytes": 30364
     },
     {
       "phase": "unregistered_brand_backfill",
@@ -3347,10 +3307,10 @@
         "众安在线财产保险股份有限公司"
       ],
       "body_matched_employers": [],
-      "url": "https://career.cup.edu.cn/jobfair/view/id/32483",
-      "final_url": "https://career.cup.edu.cn/user/login?referer=/jobfair/view/id/32483",
-      "sha256": "270fb136300ed61bba42f68bc9c829f06485e0e367ce022fd8a007dacc83edc7",
-      "bytes": 39378
+      "url": "https://career.cup.edu.cn/jobfair/view/id/32490",
+      "final_url": "https://career.cup.edu.cn/jobfair/view/id/32490",
+      "sha256": "040fb46472e372f431d744c69f94aa3067409005b4a730889712cf533eefc509",
+      "bytes": 29461
     },
     {
       "phase": "unregistered_brand_backfill",
@@ -3358,10 +3318,10 @@
         "众安在线财产保险股份有限公司"
       ],
       "body_matched_employers": [],
-      "url": "https://career.cup.edu.cn/jobfair/view/id/32484",
-      "final_url": "https://career.cup.edu.cn/user/login?referer=/jobfair/view/id/32484",
-      "sha256": "0790eb6c9d1d897f1bd7c609b6503a17d2a59223bd63e982062d20927f43aa67",
-      "bytes": 39378
+      "url": "https://career.cup.edu.cn/jobfair/view/id/32491",
+      "final_url": "https://career.cup.edu.cn/jobfair/view/id/32491",
+      "sha256": "1f0edfc8529c9b81e2b1439d1eed4fe7270cb4478d1dcb2c1ff6aef7d35afce1",
+      "bytes": 29383
     },
     {
       "phase": "unregistered_brand_backfill",
@@ -3369,10 +3329,25 @@
         "众安在线财产保险股份有限公司"
       ],
       "body_matched_employers": [],
-      "url": "https://career.cup.edu.cn/jobfair/view/id/32485",
-      "final_url": "https://career.cup.edu.cn/user/login?referer=/jobfair/view/id/32485",
-      "sha256": "53c7e28975deb80b5e7143458a1ac21fa0c97fb34b3fb2b669c0404bae9b22ea",
-      "bytes": 39378
+      "url": "https://career.cup.edu.cn/jobfair/view/id/32493",
+      "final_url": "https://career.cup.edu.cn/jobfair/view/id/32493",
+      "sha256": "092f263ac30ece9e8ccce2fb0ba6f8d03b415ebaea032273c86455aee08c314e",
+      "bytes": 30570
+    },
+    {
+      "phase": "unregistered_brand_backfill",
+      "candidate_employers": [
+        "中国信息通信科技集团有限公司",
+        "中国铁路通信信号集团有限公司",
+        "众安在线财产保险股份有限公司",
+        "合肥维天运通信息科技股份有限公司",
+        "浙江富春江通信集团有限公司"
+      ],
+      "body_matched_employers": [],
+      "url": "https://career.cup.edu.cn/jobfair/view/id/32494",
+      "final_url": "https://career.cup.edu.cn/jobfair/view/id/32494",
+      "sha256": "5f190ae77977f999771858d5a151ba5f9b9adfbc50a9cde560fb36fec3f541a3",
+      "bytes": 29589
     },
     {
       "phase": "unregistered_brand_backfill",
@@ -3380,10 +3355,10 @@
         "众安在线财产保险股份有限公司"
       ],
       "body_matched_employers": [],
-      "url": "https://career.cup.edu.cn/jobfair/view/id/32487",
-      "final_url": "https://career.cup.edu.cn/user/login?referer=/jobfair/view/id/32487",
-      "sha256": "0d0196928ba2a8d8dc02749d9596922603ab40888a23d1fe69f81d4ef5221b72",
-      "bytes": 39378
+      "url": "https://career.cup.edu.cn/jobfair/view/id/32495",
+      "final_url": "https://career.cup.edu.cn/jobfair/view/id/32495",
+      "sha256": "820f66502cee5e72aa064657512720cd91798a698a754b661047c53e49d0d8b4",
+      "bytes": 31176
     },
     {
       "phase": "unregistered_brand_backfill",
@@ -3391,31 +3366,32 @@
         "众安在线财产保险股份有限公司"
       ],
       "body_matched_employers": [],
-      "url": "https://career.cup.edu.cn/jobfair/view/id/32488",
-      "final_url": "https://career.cup.edu.cn/user/login?referer=/jobfair/view/id/32488",
-      "sha256": "f7cdde442efc1530e1889e5851ca30f3ddaa7460756d2ded24d2ee069997b8b3",
-      "bytes": 39378
+      "url": "https://career.cup.edu.cn/jobfair/view/id/32496",
+      "final_url": "https://career.cup.edu.cn/jobfair/view/id/32496",
+      "sha256": "9d4db00218a7b012da48f491e692e2475fec5551a88c18b80f7d2ff34ea8eebc",
+      "bytes": 29415
     },
     {
       "phase": "unregistered_brand_backfill",
       "candidate_employers": [
-        "东营市亚通石化有限公司",
-        "中景石化集团有限公司",
-        "宁波中金石化有限公司",
-        "山东东明石化集团有限公司",
-        "山东垦利石化集团有限公司",
-        "山东寿光鲁清石化有限公司",
-        "弘润石化 (潍坊)有限责任公司",
-        "河南丰利石化有限公司",
-        "淄博鑫泰石化有限公司",
-        "盛虹控股集团有限公司",
-        "齐成 (山东)石化集团有限公司"
+        "众安在线财产保险股份有限公司"
       ],
       "body_matched_employers": [],
-      "url": "https://career.cup.edu.cn/jobfair/view/id/32458",
-      "final_url": "https://career.cup.edu.cn/user/login?referer=/jobfair/view/id/32458",
-      "sha256": "5f0664ab2cf085ee15d0230596012a0c9b3bf949300ceae96d816794c00d03b5",
-      "bytes": 39378
+      "url": "https://career.cup.edu.cn/jobfair/view/id/32497",
+      "final_url": "https://career.cup.edu.cn/jobfair/view/id/32497",
+      "sha256": "8a0cc9757ccf48a8228134885111856d620f823492a5e5d3f3c8d6669049f062",
+      "bytes": 29715
+    },
+    {
+      "phase": "unregistered_brand_backfill",
+      "candidate_employers": [
+        "众安在线财产保险股份有限公司"
+      ],
+      "body_matched_employers": [],
+      "url": "https://career.cup.edu.cn/jobfair/view/id/32498",
+      "final_url": "https://career.cup.edu.cn/jobfair/view/id/32498",
+      "sha256": "21578b3f06164c1e6ca1858cb2ccbc85042a40cafbfd810a15bc1cfafccf2dc0",
+      "bytes": 29555
     },
     {
       "phase": "unregistered_brand_backfill",
@@ -3425,8 +3401,18 @@
       "body_matched_employers": [],
       "url": "https://career.cup.edu.cn/news/view/aid/96622/tag/xwkd",
       "final_url": "https://career.cup.edu.cn/news/view/aid/96622/tag/xwkd",
-      "sha256": "cbdddd2e05d9009c953f4fd77ba0c539460241718f6c43c5bba847367b22722c",
-      "bytes": 32812
+      "sha256": "c35eacef505d5cf084c2c7214074968d3d6b59a34a87c3f0a3c53f279e7548c3",
+      "bytes": 32788
+    },
+    {
+      "phase": "unregistered_brand_backfill",
+      "candidate_employers": [
+        "众安在线财产保险股份有限公司",
+        "泰康保险集团股份有限公司"
+      ],
+      "body_matched_employers": [],
+      "url": "https://career.nankai.edu.cn/correcruit/content/id/120964.html",
+      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "phase": "unregistered_brand_backfill",
@@ -3438,8 +3424,8 @@
       "body_matched_employers": [],
       "url": "https://career.nankai.edu.cn/correcruit/content/id/120951.html",
       "final_url": "https://career.nankai.edu.cn/correcruit/content/id/120951.html",
-      "sha256": "846fb435bee1649d12f1c97ea551871e5809efd7074324439b0c1c49bff161c0",
-      "bytes": 64919
+      "sha256": "50f4f3b4a2dc8ecc877d19bc3e7273ad8156609979324f8e1157d0bf3f3f9a73",
+      "bytes": 64920
     },
     {
       "phase": "unregistered_brand_backfill",
@@ -3453,8 +3439,8 @@
       "body_matched_employers": [],
       "url": "https://career.nankai.edu.cn/correcruit/content/id/120943.html",
       "final_url": "https://career.nankai.edu.cn/correcruit/content/id/120943.html",
-      "sha256": "3c7555ae006570da8f46358081511b28ecb24226797bd32ffc8834656c67a89b",
-      "bytes": 39750
+      "sha256": "ade193725caafda51bc90b71c72c13c4ab12649e5489307d17dffcdcce62859b",
+      "bytes": 39751
     },
     {
       "phase": "unregistered_brand_backfill",
@@ -3466,8 +3452,8 @@
       "body_matched_employers": [],
       "url": "https://career.nankai.edu.cn/correcruit/content/id/120940.html",
       "final_url": "https://career.nankai.edu.cn/correcruit/content/id/120940.html",
-      "sha256": "6fe86af1d16d56d8253344b01c5f44dc61e430a4325ce6c90afda3961db43058",
-      "bytes": 37210
+      "sha256": "8e6fb80f79c28f6d6bbfd703244c62b27c0017c44d1e4bbb0227e10b77b3db52",
+      "bytes": 37209
     },
     {
       "phase": "unregistered_brand_backfill",
@@ -3476,9 +3462,7 @@
       ],
       "body_matched_employers": [],
       "url": "https://career.nankai.edu.cn/correcruit/content/id/120931.html",
-      "final_url": "https://career.nankai.edu.cn/correcruit/content/id/120931.html",
-      "sha256": "de6e6849847c3b89a2d132d743c4c71da2c802fc1e8a85abc03ad3ddb64f422c",
-      "bytes": 44918
+      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "phase": "unregistered_brand_backfill",
@@ -3493,8 +3477,8 @@
       "body_matched_employers": [],
       "url": "https://career.nankai.edu.cn/correcruit/content/id/120930.html",
       "final_url": "https://career.nankai.edu.cn/correcruit/content/id/120930.html",
-      "sha256": "4b013139a7398628bcd0d7a1847cc2dbf086d0dad7c61dcb68e9b770d49c86c7",
-      "bytes": 26420
+      "sha256": "7ba3df3f340213c913a431b2fc5c33ed7c941dbce1c1e795fd8f9cf2091e2688",
+      "bytes": 26419
     },
     {
       "phase": "unregistered_brand_backfill",
@@ -3506,8 +3490,8 @@
       "body_matched_employers": [],
       "url": "https://career.nankai.edu.cn/correcruit/content/id/120923.html",
       "final_url": "https://career.nankai.edu.cn/correcruit/content/id/120923.html",
-      "sha256": "304711dfeeea24e406ef3f6163c081542a1bc2b6b8e55df72260c85c6e12fcd9",
-      "bytes": 27792
+      "sha256": "5cbe35eb6ccf7c0e6018426c4a9bdf9b28ce1985adf285b184130133f620fe76",
+      "bytes": 27790
     },
     {
       "phase": "unregistered_brand_backfill",
@@ -3517,9 +3501,7 @@
       ],
       "body_matched_employers": [],
       "url": "https://career.nankai.edu.cn/correcruit/content/id/114670.html",
-      "final_url": "https://career.nankai.edu.cn/correcruit/content/id/114670.html",
-      "sha256": "61ba1ed19e5b6b06612fa6ff5a51ab694c6994824912eca7cf1c028ab6135505",
-      "bytes": 42984
+      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "phase": "unregistered_brand_backfill",
@@ -3529,7 +3511,7 @@
       "body_matched_employers": [],
       "url": "https://career.nankai.edu.cn/correcruit/content/id/120903.html",
       "final_url": "https://career.nankai.edu.cn/correcruit/content/id/120903.html",
-      "sha256": "befd153f8bddb731ad81c3de0cd3a6629243f80e36a2aabeec68e8eae8ff698f",
+      "sha256": "d7a221f71084f228f88be64b61c37769a2839de019b8adfec18ea60b41c34ffd",
       "bytes": 47929
     },
     {
@@ -3541,8 +3523,8 @@
       "body_matched_employers": [],
       "url": "https://career.nankai.edu.cn/correcruit/content/id/120884.html",
       "final_url": "https://career.nankai.edu.cn/correcruit/content/id/120884.html",
-      "sha256": "8a72ce2b05760e33bcdd3645035b1d97562992d46dbaff3aea93be882f4ce838",
-      "bytes": 31825
+      "sha256": "563110ff150dcca4573c3448265f9be70530045647d71f8d935bd2c4413d0c0e",
+      "bytes": 31826
     },
     {
       "phase": "unregistered_brand_backfill",
@@ -3553,7 +3535,7 @@
       "body_matched_employers": [],
       "url": "https://career.nankai.edu.cn/correcruit/content/id/120873.html",
       "final_url": "https://career.nankai.edu.cn/correcruit/content/id/120873.html",
-      "sha256": "08822ab7fd6cbfb7a05671b0caf2d8d4f8b7a5171c2061c2f62e33ee87364552",
+      "sha256": "0ae3c0e07c5b0ce6ae8b25cfd49a1fedf8c989db11586717630c73254c7e29bf",
       "bytes": 96998
     },
     {
@@ -3565,9 +3547,7 @@
       ],
       "body_matched_employers": [],
       "url": "https://career.nankai.edu.cn/correcruit/content/id/120865.html",
-      "final_url": "https://career.nankai.edu.cn/correcruit/content/id/120865.html",
-      "sha256": "2ac043363177f68975701de0302ed99b71fc711ed71acb446b4e334c4e050c45",
-      "bytes": 64919
+      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "phase": "unregistered_brand_backfill",
@@ -3580,7 +3560,9 @@
       ],
       "body_matched_employers": [],
       "url": "https://career.nankai.edu.cn/correcruit/content/id/120859.html",
-      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+      "final_url": "https://career.nankai.edu.cn/correcruit/content/id/120859.html",
+      "sha256": "a47e39d673221a5a3048ffe0da41c23a179e1502f29a62294f3a56a583d30a40",
+      "bytes": 28900
     },
     {
       "phase": "unregistered_brand_backfill",
@@ -3591,8 +3573,8 @@
       "body_matched_employers": [],
       "url": "https://career.nankai.edu.cn/correcruit/content/id/120856.html",
       "final_url": "https://career.nankai.edu.cn/correcruit/content/id/120856.html",
-      "sha256": "682a67c29026ffb5bf92cdf9c135c83861e8f2ee3c0c60365908a8bc5434d2f9",
-      "bytes": 28450
+      "sha256": "279da6200a4f97062770175ad1a4ef313d52947431eb3c2fb79c5daa5a831de7",
+      "bytes": 28449
     },
     {
       "phase": "unregistered_brand_backfill",
@@ -3602,7 +3584,7 @@
       "body_matched_employers": [],
       "url": "https://career.nankai.edu.cn/correcruit/content/id/120842.html",
       "final_url": "https://career.nankai.edu.cn/correcruit/content/id/120842.html",
-      "sha256": "f654b777abd5b2137230697de57952c761a87ba94721bf6f8497f44eb51c3391",
+      "sha256": "772457b5dfd44ba5a98acd4f655434042857eca6eb49ffdfa1b72ee3ac606f43",
       "bytes": 28581
     },
     {
@@ -3613,7 +3595,7 @@
       "body_matched_employers": [],
       "url": "https://career.nankai.edu.cn/correcruit/content/id/120840.html",
       "final_url": "https://career.nankai.edu.cn/correcruit/content/id/120840.html",
-      "sha256": "414d8747d8487f8e8503c446e9ab847ca0c99b85b72d896d32a1669686ea30a1",
+      "sha256": "a4db7cc11e60377e9bd4094040247e3e5ec97dded49ad4ce0143982132e4eb8c",
       "bytes": 33758
     },
     {
@@ -3625,7 +3607,7 @@
       "body_matched_employers": [],
       "url": "https://career.nankai.edu.cn/correcruit/content/id/120799.html",
       "final_url": "https://career.nankai.edu.cn/correcruit/content/id/120799.html",
-      "sha256": "6def48de75020af26ece41fb6c78293d0f7e8ceb47b2d03faa9bf980ba5232b7",
+      "sha256": "221e2b1a056b682525e3c2c6e3699edada9cfc0addbff8d0e6b1628aac7e0ea8",
       "bytes": 35994
     },
     {
@@ -3636,8 +3618,8 @@
       "body_matched_employers": [],
       "url": "https://career.nankai.edu.cn/correcruit/content/id/120752.html",
       "final_url": "https://career.nankai.edu.cn/correcruit/content/id/120752.html",
-      "sha256": "392cfa293a89641d0838936f58b49323051775d89485bb8c4cadb91e4d2977e6",
-      "bytes": 28461
+      "sha256": "423aa3911b9dfc3d63b305daaeb59bba5a208faa6db074bb4da23bdea2d6b9f3",
+      "bytes": 28462
     },
     {
       "phase": "unregistered_brand_backfill",
@@ -3647,8 +3629,8 @@
       "body_matched_employers": [],
       "url": "https://career.nankai.edu.cn/correcruit/content/id/120745.html",
       "final_url": "https://career.nankai.edu.cn/correcruit/content/id/120745.html",
-      "sha256": "853a2dc2bee7d6547fedc822bf5288179de2af891b66038c6d40b2f3e0c726c8",
-      "bytes": 28745
+      "sha256": "5e25024f6084cf6d05def08ff2108e21005014cfa6f5b24745e85a90d6c77e99",
+      "bytes": 28746
     },
     {
       "phase": "unregistered_brand_backfill",
@@ -3661,7 +3643,7 @@
       "body_matched_employers": [],
       "url": "https://career.nankai.edu.cn/correcruit/content/id/120744.html",
       "final_url": "https://career.nankai.edu.cn/correcruit/content/id/120744.html",
-      "sha256": "d46b96ef812140a6c9ca308cfeb7b661201bb8783f7f2855037219c6ce3762a2",
+      "sha256": "dea338c0623e9a3d274e4f5bd17f7e2192d06dd597c506b96fe3ffe7f69a8b65",
       "bytes": 28195
     },
     {
@@ -3673,7 +3655,7 @@
       "body_matched_employers": [],
       "url": "https://career.nankai.edu.cn/correcruit/content/id/101643.html",
       "final_url": "https://career.nankai.edu.cn/correcruit/content/id/101643.html",
-      "sha256": "c5768cf6cdb0e08e99f5020e7fe6a988586ff7b7cda1698d48e03df967e628dd",
+      "sha256": "72bab73c5930889e4c50138cb388543f859d881d179f64a6297f59c493958cfe",
       "bytes": 32422
     },
     {
@@ -3685,7 +3667,7 @@
       "body_matched_employers": [],
       "url": "https://career.nankai.edu.cn/correcruit/content/id/120736.html",
       "final_url": "https://career.nankai.edu.cn/correcruit/content/id/120736.html",
-      "sha256": "296a47f9aab22f83b5861eee1d0342e2c96667e66c2ceaa9ba362d72323e0e1a",
+      "sha256": "b1cb27af29b92d45b5dbf4883a1e978117dc241674a0745da5f8313f5c561636",
       "bytes": 38545
     },
     {
@@ -3700,40 +3682,8 @@
       "body_matched_employers": [],
       "url": "https://career.nankai.edu.cn/correcruit/content/id/120713.html",
       "final_url": "https://career.nankai.edu.cn/correcruit/content/id/120713.html",
-      "sha256": "b979ead30ed94973307c137b47f5c98f5328d91c0dcb0736a1c7f36091d0bfaf",
-      "bytes": 35298
-    },
-    {
-      "phase": "unregistered_brand_backfill",
-      "candidate_employers": [
-        "中国一重集团有限公司"
-      ],
-      "body_matched_employers": [],
-      "url": "https://career.nankai.edu.cn/correcruit/content/id/120706.html",
-      "final_url": "https://career.nankai.edu.cn/correcruit/content/id/120706.html",
-      "sha256": "25f306184f2b38b4fdd45eabd882168b9d08a3fee2ebc4936edde175572332e3",
-      "bytes": 28340
-    },
-    {
-      "phase": "unregistered_brand_backfill",
-      "candidate_employers": [
-        "宁夏天元锰业集团有限公司",
-        "宁夏宝丰集团有限公司"
-      ],
-      "body_matched_employers": [],
-      "url": "https://career.nankai.edu.cn/correcruit/content/id/120704.html",
-      "final_url": "https://career.nankai.edu.cn/correcruit/content/id/120704.html",
-      "sha256": "e27bdabec85edba4d6b15593c7d5ddf07050eb4bcf99c50ca7ec8e29b0bb7c64",
-      "bytes": 28521
-    },
-    {
-      "phase": "unregistered_brand_backfill",
-      "candidate_employers": [
-        "阿特斯阳光电力集团股份有限公司"
-      ],
-      "body_matched_employers": [],
-      "url": "https://career.nankai.edu.cn/correcruit/content/id/120694.html",
-      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+      "sha256": "b6328162a058b8377d7abc06e6e542c2f39c82085818550126d44a9b3bb26356",
+      "bytes": 35299
     },
     {
       "phase": "unregistered_brand_backfill",
@@ -3743,8 +3693,8 @@
       "body_matched_employers": [],
       "url": "https://jobs.tiangong.edu.cn/correcruit/content/id/57154.html",
       "final_url": "https://jobs.tiangong.edu.cn/correcruit/content/id/57154.html",
-      "sha256": "b9a68e4ba594f4a34669624c0ee6a41ec334caf2b488380b4aff4386511b676d",
-      "bytes": 71300
+      "sha256": "cc7c2ca9ecbad6f3d797493e84f7984b9ed21527d95adf57241d2bb374807d91",
+      "bytes": 71298
     },
     {
       "phase": "unregistered_brand_backfill",
@@ -3755,7 +3705,7 @@
       "body_matched_employers": [],
       "url": "https://jobs.tiangong.edu.cn/correcruit/content/id/57149.html",
       "final_url": "https://jobs.tiangong.edu.cn/correcruit/content/id/57149.html",
-      "sha256": "637180acbb096cfd6068713c6548c47bdc94cda41453ac3441c33c0d23e104b2",
+      "sha256": "9228f686b6e6628cb5fc84ed8fdfa8eff86364741810874ff3d9e54d88f4c407",
       "bytes": 93363
     },
     {
@@ -3766,8 +3716,8 @@
       "body_matched_employers": [],
       "url": "https://jobs.tiangong.edu.cn/correcruit/content/id/57143.html",
       "final_url": "https://jobs.tiangong.edu.cn/correcruit/content/id/57143.html",
-      "sha256": "e1faa9f69fb2ac32aace1f923b0b4646e62b567cd8e8f59d66228eaa035658af",
-      "bytes": 32497
+      "sha256": "17e17aeb93f47dcece1d0895add780c064abe3aef0d2b24c4b32d7203ab881fc",
+      "bytes": 32498
     },
     {
       "phase": "unregistered_brand_backfill",
@@ -3781,8 +3731,8 @@
       "body_matched_employers": [],
       "url": "https://jobs.tiangong.edu.cn/correcruit/content/id/57108.html",
       "final_url": "https://jobs.tiangong.edu.cn/correcruit/content/id/57108.html",
-      "sha256": "cfe11b460ddc7fc636ae7ccc9f6ef6d73f886115e63e82e9ccbc9d8fb3b481d2",
-      "bytes": 25146
+      "sha256": "2076d8117b75127d6f3cf1a424faf76212a5aeb36184a7841bc7121444bd767a",
+      "bytes": 25145
     },
     {
       "phase": "unregistered_brand_backfill",
@@ -3792,7 +3742,7 @@
       "body_matched_employers": [],
       "url": "https://jobs.tiangong.edu.cn/correcruit/content/id/57055.html",
       "final_url": "https://jobs.tiangong.edu.cn/correcruit/content/id/57055.html",
-      "sha256": "34d490cd1bb60b905b06777236c1b01c1c59cdaa7be6e4df53d933d37b24dca2",
+      "sha256": "29a27d89f50b4025e34dc719124e5b84efa17b8e843e352564f8c33749015b24",
       "bytes": 24079
     },
     {
@@ -3804,8 +3754,8 @@
       "body_matched_employers": [],
       "url": "https://jobs.tiangong.edu.cn/correcruit/content/id/57053.html",
       "final_url": "https://jobs.tiangong.edu.cn/correcruit/content/id/57053.html",
-      "sha256": "c53eccb68af0651103359b941ca9edfe47a71da49fa08da526edef62df90d7e0",
-      "bytes": 37797
+      "sha256": "12664982d7c9d5ccf512fc21145a9f83a086fd890d19a3ee81a33b8755425633",
+      "bytes": 37795
     },
     {
       "phase": "unregistered_brand_backfill",
@@ -3815,8 +3765,8 @@
       "body_matched_employers": [],
       "url": "https://jobs.tiangong.edu.cn/correcruit/content/id/57049.html",
       "final_url": "https://jobs.tiangong.edu.cn/correcruit/content/id/57049.html",
-      "sha256": "9556932056786605d97b48038e529f215857bd11047f77d07d652d8cde552de0",
-      "bytes": 34337
+      "sha256": "40a1348745f126f2552cc596585bfff0443b058e0bcbf278a71ad5ecb55cb33f",
+      "bytes": 34339
     },
     {
       "phase": "unregistered_brand_backfill",
@@ -3827,7 +3777,7 @@
       "body_matched_employers": [],
       "url": "https://jobs.tiangong.edu.cn/correcruit/content/id/57033.html",
       "final_url": "https://jobs.tiangong.edu.cn/correcruit/content/id/57033.html",
-      "sha256": "90b5fb5a5b46ab41ee969b65c8a41a7287372668805748685c6d5e412b7721a1",
+      "sha256": "6dc2b18b93d2a2387c80d5bcaa6280b18f6d0374ce6d1fac86c8be14b8cfcd2f",
       "bytes": 28424
     },
     {
@@ -3839,8 +3789,20 @@
       "body_matched_employers": [],
       "url": "https://jobs.tiangong.edu.cn/correcruit/content/id/56980.html",
       "final_url": "https://jobs.tiangong.edu.cn/correcruit/content/id/56980.html",
-      "sha256": "d4c79c438abbfe438d65cca7f5804edae78da40ae6b2617f1dccef2a37c2fa74",
-      "bytes": 48608
+      "sha256": "ace178d8e7f54ba3969072291ae94fd9f93ddb5999f8b843504f15b79348f5ab",
+      "bytes": 48610
+    },
+    {
+      "phase": "unregistered_brand_backfill",
+      "candidate_employers": [
+        "唐山东华钢铁企业集团有限公司",
+        "齐成 (山东)石化集团有限公司"
+      ],
+      "body_matched_employers": [],
+      "url": "https://job.hust.edu.cn/zpinfo1/2473962.htm",
+      "final_url": "https://job.hust.edu.cn/zpinfo1/2473962.htm",
+      "sha256": "11c40ae6799935e7e3c2542fcb5f6b9367aa30df4f84fe71a2e55783b555054e",
+      "bytes": 48884
     },
     {
       "phase": "unregistered_brand_backfill",
@@ -3997,6 +3959,19 @@
     {
       "phase": "unregistered_brand_backfill",
       "candidate_employers": [
+        "名创优品 (广州)有限责任公司",
+        "广州立白凯晟控股有限公司",
+        "广西南丹南方金属有限公司"
+      ],
+      "body_matched_employers": [],
+      "url": "https://job.hust.edu.cn/zpinfo1/2472060.htm",
+      "final_url": "https://job.hust.edu.cn/zpinfo1/2472060.htm",
+      "sha256": "53e018cd53cba3e454524d7061c7214a5f03d42530c706a45462223a1c2aead9",
+      "bytes": 106050
+    },
+    {
+      "phase": "unregistered_brand_backfill",
+      "candidate_employers": [
         "中国有色矿业集团有限公司",
         "宜兴市紫金铜业有限公司",
         "盛屯矿业集团股份有限公司",
@@ -4007,19 +3982,6 @@
       "final_url": "https://job.hust.edu.cn/zpinfo1/2472058.htm",
       "sha256": "ec5c5bef9b5798d1d91be9888c22674ebaee4d45584e18d49ca39bd1f12d6432",
       "bytes": 23941
-    },
-    {
-      "phase": "unregistered_brand_backfill",
-      "candidate_employers": [
-        "名创优品 (广州)有限责任公司",
-        "广州立白凯晟控股有限公司",
-        "广西南丹南方金属有限公司"
-      ],
-      "body_matched_employers": [],
-      "url": "https://job.hust.edu.cn/zpinfo1/2472060.htm",
-      "final_url": "https://job.hust.edu.cn/zpinfo1/2472060.htm",
-      "sha256": "53e018cd53cba3e454524d7061c7214a5f03d42530c706a45462223a1c2aead9",
-      "bytes": 106050
     },
     {
       "phase": "unregistered_brand_backfill",
@@ -4200,24 +4162,12 @@
     {
       "phase": "unregistered_brand_backfill",
       "candidate_employers": [
-        "众安在线财产保险股份有限公司",
-        "泰康保险集团股份有限公司"
-      ],
-      "body_matched_employers": [],
-      "url": "https://job.hust.edu.cn/zpinfo1/2469299.htm",
-      "final_url": "https://job.hust.edu.cn/zpinfo1/2469299.htm",
-      "sha256": "bec71cc5d6b219010949849651469bfd474892e3fbff6bbe5ece69d3ef54d153",
-      "bytes": 63977
-    },
-    {
-      "phase": "unregistered_brand_backfill",
-      "candidate_employers": [
         "申通快递有限公司"
       ],
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SSUXSWN",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SSUXSWN",
-      "sha256": "164811116a429131f8c3f696e662721f53dcd08663556cc5ef16a48343695cc8",
+      "sha256": "028eb2846ba7130896be0484363d2eb8f37de5b6b6d79c5a0e5407adaa1ae9bd",
       "bytes": 75997
     },
     {
@@ -4229,7 +4179,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SXUXSWM",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SXUXSWM",
-      "sha256": "7d4611c6f33be0afdc40555e740755a72706278538bbd89d02711b5f0a9224ad",
+      "sha256": "196e4448096927a02f56be3e0fea590573b25aa1a5f6caf9f8532db92115d67c",
       "bytes": 63019
     },
     {
@@ -4240,7 +4190,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SVUXSWM",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SVUXSWM",
-      "sha256": "d62d53fe4471e923ae6c0d812977e33af96ec2e10c9c608c85d46018e9cd4910",
+      "sha256": "9c244e50f55606464439d64705c2784895d2142ff13218054a792a3dfd3edbf2",
       "bytes": 44705
     },
     {
@@ -4256,7 +4206,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SNUXSWM",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SNUXSWM",
-      "sha256": "b0415e628cac515f9327b468adf09b39e759b9fd246da29f44b918704a795427",
+      "sha256": "345c1f257ce5e7ae23e7c29e96ddb790e0a398d67fcdbd10c1d350cf85835d2d",
       "bytes": 76585
     },
     {
@@ -4268,7 +4218,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SWUXSWK",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SWUXSWK",
-      "sha256": "6b43e0a2e5eb994967b09b819ff5140cfae4d6b21bb975b931c45d1f26a7efbb",
+      "sha256": "0c35961ef56a2c2086feb1f017b06a305e17e3147c3648f75a2fb8f1361deda7",
       "bytes": 103210
     },
     {
@@ -4279,7 +4229,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=STUXSWK",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=STUXSWK",
-      "sha256": "a01a2bc7aa4be80feb34e606872c2ff084dc10be240406bbc5496395a8b3cf9c",
+      "sha256": "421180253c06a8aca23798afb67fca93bff97f43af09d4f4cd610afc287f041d",
       "bytes": 59112
     },
     {
@@ -4292,7 +4242,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SPUXSWK",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SPUXSWK",
-      "sha256": "1e2907da12f40d9c0c24361d8f995ab93a34fb3631641a4662bff9ff56c02744",
+      "sha256": "9651bd624650d6a79ba9ffd0e650575e93fcd5b28045089c7085433c842ab614",
       "bytes": 58998
     },
     {
@@ -4304,7 +4254,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=STUXSWJ",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=STUXSWJ",
-      "sha256": "a8281157e477f4229926b242e075153ae434153ffb4d2852194dc23876e0df03",
+      "sha256": "5bccf5652c5853f4808b093ee6e2fd91f2643c15803a339b8f0de46582e125c0",
       "bytes": 53405
     },
     {
@@ -4319,7 +4269,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SQUXSWJ",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SQUXSWJ",
-      "sha256": "eebc57dcd341840360ff0cf101ea126cbda58f27c480dd2531e8532dd6b34bd6",
+      "sha256": "d869a99fab5324f4dbb6a712dba2600d1e21c5624f4072cc1ffb7d8236047942",
       "bytes": 58326
     },
     {
@@ -4334,7 +4284,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SPUXSWJ",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SPUXSWJ",
-      "sha256": "52f3258beb7c27f5c7022b9153d67ba4b94dd0acd70b6418b1eba309eed4e3ff",
+      "sha256": "965f6a8da252f8ce0dedc2c1d4096ab3320da5b36ec141d095b73ec4b2d92a56",
       "bytes": 65317
     },
     {
@@ -4350,7 +4300,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=STUXSWH",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=STUXSWH",
-      "sha256": "bbf8cbdff8f69504f53d65251107fd0684ed77a7b34906ac591b07a969d49135",
+      "sha256": "424c0805594c73a0460f56d0f47ee3e148d89bb0c23cf75315a0edae03bd802c",
       "bytes": 75728
     },
     {
@@ -4361,7 +4311,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SRUXSWH",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SRUXSWH",
-      "sha256": "a997a573c710e9ea8e97b7af3cca4c8ef3a73cb1870c705dcb9bd69b9cd71cf0",
+      "sha256": "e4d72db7517eeef61e2094f1851eb1ba93cd2739775af3323e728f581d2f2fd1",
       "bytes": 49319
     },
     {
@@ -4373,7 +4323,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SNUXSWH",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SNUXSWH",
-      "sha256": "37ab33015a5dc6f9d095d38622a95771345c2ad337bcdfebe56168f1fc55b201",
+      "sha256": "11ffdf6b4300f72b1c76f71b39bbc7bad5bf0cdeda8352dbc19c090821cf2543",
       "bytes": 57835
     },
     {
@@ -4384,7 +4334,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SNUXSWG",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SNUXSWG",
-      "sha256": "97c8a203c06c960a5d30b382e35cbd82c4324b92e68cf53a0c0893a9f15c4d69",
+      "sha256": "98257837d7413f478d603e0f0f80c1d45ea4ce98345b6693d310b0e9a7990101",
       "bytes": 38502
     },
     {
@@ -4399,7 +4349,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SXUXSWF",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SXUXSWF",
-      "sha256": "28895c5a7c6d930efdc8d7d4a2f9b8836dadb53fb7974c1d196cf793b2c569ac",
+      "sha256": "ffe67ed78de269ad261baa69a50c284c265de246255026e1f9994c40c24bfff4",
       "bytes": 74071
     },
     {
@@ -4414,7 +4364,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SWUXSWF",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SWUXSWF",
-      "sha256": "1e82853ff54715f2f2421926da8e0c7648da39f68e0d1a5ad7092255908d706b",
+      "sha256": "cc4b76ab5419fa0354f26a5d78d193cabbe1be223ed3778765cf8c6ba7a4c6dd",
       "bytes": 87986
     },
     {
@@ -4431,7 +4381,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SQUXSWF",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SQUXSWF",
-      "sha256": "b153426d2a22488cec529d40715407c6aff9eced57168b86babf11760dc224c1",
+      "sha256": "e5d39ea983271fa82a24f4bb1b390cbdcca8f4a3974b42b565198c1ee28e325f",
       "bytes": 58633
     },
     {
@@ -4443,7 +4393,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SMUXSWF",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SMUXSWF",
-      "sha256": "52c0e6d0809054ce6bf1b585574c61ca38a02fb40ca7a470a8931c83cd79fe38",
+      "sha256": "bf3aeb4221d5a40432e1b7762a57613283bf5ef85ebce8b1ac6d54790f83494f",
       "bytes": 76117
     },
     {
@@ -4455,7 +4405,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=STUXSWE",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=STUXSWE",
-      "sha256": "5b1ed685e50b424e88731353d3df62819b91cef11b727042747c83216725f1f0",
+      "sha256": "079cba495bb37caee0645d7ca2098d8327fb4a8a6664fd10065e85e35dbcbd0c",
       "bytes": 110991
     },
     {
@@ -4470,7 +4420,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SSUXSWE",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SSUXSWE",
-      "sha256": "6e9753afa66012149a6d4797fe4ed0b1901359b5a2aad7b85f131829c10f3d04",
+      "sha256": "ca080b5dc42aec0e70c44341a8e30ba9acf9d567c9d1edd771226451d5f97efe",
       "bytes": 61243
     },
     {
@@ -4483,7 +4433,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SPUXSWE",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SPUXSWE",
-      "sha256": "df084f633130b6fda2574dd12443ef271510dba04e652a6f79797a901bb43aec",
+      "sha256": "8f2f9e8e460b28743d67bd229f0c09b3668f3b01c726979795cc2fabe9090887",
       "bytes": 71097
     },
     {
@@ -4499,7 +4449,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SPUXSWD",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SPUXSWD",
-      "sha256": "ce3a9974676be23063080395f2a6b1b9cff2572a6a78d555235f381bd1b28610",
+      "sha256": "ae268df801788c9c370f10c7ae6638cb95846e9485dfad503ad175b8f92dcf8a",
       "bytes": 63094
     },
     {
@@ -4514,7 +4464,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SRUXSWC",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SRUXSWC",
-      "sha256": "64f8150005933f2d8a4235cb3a36abd6e19bc5dea45a75ce6952b4373c3e29c6",
+      "sha256": "097aa0a39c415a63ed0602c46895b5966269edca969e30e79f302d7484ff601e",
       "bytes": 95304
     },
     {
@@ -4530,7 +4480,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SQUXSWC",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SQUXSWC",
-      "sha256": "aac578daf17fa6d876496e8cb73b678d795c509ff9c3552c79609904f224f718",
+      "sha256": "446198a35b3ccbc860a01c352c3f4ae6346ac9a9a2f5beab92d8bbe87f7041f0",
       "bytes": 105696
     },
     {
@@ -4541,7 +4491,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SPUXSWC",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SPUXSWC",
-      "sha256": "9219c63ebebbce8df9a9a1c4513374f392901c28cba4b31e94e83314cb26da41",
+      "sha256": "c505116af5f5f717a435bd0df62cc7fa567a1b39a532e52e7703e2eea29c97b2",
       "bytes": 53425
     },
     {
@@ -4553,7 +4503,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SNUXSWC",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SNUXSWC",
-      "sha256": "51c8d3ac61780023fbd0e78e885cc187f89997f99dd4475789423b6d417fa22e",
+      "sha256": "565012620450215819bcc5791d3fca2bf29f507d8f8ff8ce4bc6b95629394f4b",
       "bytes": 74994
     },
     {
@@ -4564,7 +4514,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=STUXSWB",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=STUXSWB",
-      "sha256": "69b0889c003697580f269ecf6e7fbfea75d1a6a3f0adab0543ab65ba74ae3221",
+      "sha256": "2b2a87130cd9b94ae5f79a947b646a04beec70660e0cf825443b8caeb2db32a2",
       "bytes": 103983
     },
     {
@@ -4575,7 +4525,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SRUXSWB",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SRUXSWB",
-      "sha256": "db8988df9a67d81358f69d0013956c1a3b8d644f20d6f21590f0f6cfb7d9a13e",
+      "sha256": "72678c7b19fb9a65e224da270f8de384bd5f25e44dcd7a5160b8501dfe9df0f4",
       "bytes": 50984
     },
     {
@@ -4593,7 +4543,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SPUXSWB",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SPUXSWB",
-      "sha256": "3f430db4e52c4ff9033742abcc47deecde2056965e8bcf62c7a52f32fbea3fef",
+      "sha256": "3ccf02870e5c8e49fa85c4678d4c898e09b0b84e98bd78361b692f6c1b0a8a4a",
       "bytes": 66448
     },
     {
@@ -4604,7 +4554,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SXUXSWA",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SXUXSWA",
-      "sha256": "6aebe81b1106bde75ecc6371539ba9bbc66d8c7214f9f50331665faebc905eeb",
+      "sha256": "16368f6113bd86eb7b310c92f1ddbc6f5ddba4b500642fb01e7d7e200fd4adbe",
       "bytes": 101269
     },
     {
@@ -4618,7 +4568,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SSUXSW8",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SSUXSW8",
-      "sha256": "b62c994c666ac08e9caaca73055752be7ade3c9a19249e87a7c8477dead6489b",
+      "sha256": "99c44d3797c1c3863c99612388eb525561d621ebb06a32a958a5fda05d9b79ff",
       "bytes": 69117
     },
     {
@@ -4636,7 +4586,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SMUXSW8",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SMUXSW8",
-      "sha256": "0463bfa35c6d24fe8b413ea36cbebcbaf11ca2238a1ea2039b6f7c14868d907f",
+      "sha256": "16627d391abd51763aea43070de95a50a2576a544b3fa5d1a8b498d3fa18dfa0",
       "bytes": 72696
     },
     {
@@ -4654,7 +4604,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SWUXSW7",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SWUXSW7",
-      "sha256": "91f9d3eef65eb127f2e985611554522b22fa1a0dcfe73291cafa343cf543fec2",
+      "sha256": "5d4fa0f3eb1837c3944282fab893e999c0c506571b23eb4da7996a02916cc794",
       "bytes": 85887
     },
     {
@@ -4669,7 +4619,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SSUXSW7",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SSUXSW7",
-      "sha256": "33fc9704b45f03fa01e6a12a4771e540bcf50bac985ba29f96ab437f5b16aa81",
+      "sha256": "cbb186ddd809935fb1820ed3c0f1aad9dc8fbed86a4ed215bfee9b8682a1b0b9",
       "bytes": 61082
     },
     {
@@ -4681,7 +4631,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SNUXSW7",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SNUXSW7",
-      "sha256": "619dddddeb7694a3968d4e718b1dfe6d7da4175d0f93d7f1d9797bbe10e6c7b3",
+      "sha256": "e8849dc78d7882493e0b3a1467e4f3990074038b15968b5fc9e140087cdd3fd4",
       "bytes": 83703
     },
     {
@@ -4692,7 +4642,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=STUXSW6",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=STUXSW6",
-      "sha256": "be088916aa99b42feeefd2924ea7d1b37c4723a312160a70f95ced6f2a6e2723",
+      "sha256": "2b4bdd652d23cc954df29d5f0aaef6c77893b86a71f29db5c0e951927dc7a31b",
       "bytes": 88430
     },
     {
@@ -4706,7 +4656,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SMUXSW6",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SMUXSW6",
-      "sha256": "99c34479f5bcfcc9be5f9ab4df1777e0215483d20e94491fd7a777719f06860f",
+      "sha256": "673e3699b98748410a8d40e33b68ea1f8ca17f5f6df9d1775a1691c410ebc22b",
       "bytes": 56427
     },
     {
@@ -4719,7 +4669,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SWUXSW5",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SWUXSW5",
-      "sha256": "0af3b9c77e1643cf089e96322ee7d6289d8a56986eb7d723e0111a886f865ed6",
+      "sha256": "0a3cab97a671ac7ab72a2a2e93656980b7c2e52495d5b9d512def6158b577edb",
       "bytes": 105740
     },
     {
@@ -4733,7 +4683,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=STUXSW5",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=STUXSW5",
-      "sha256": "3cccf72df791a3b4b38501d6ae31cee955b3ba8bbe71cc9943aa7c2b21bdcba5",
+      "sha256": "489f3af594435ef266bb6401c8056cc60c316edd2e0bc7e6a32392e6c1d2deee",
       "bytes": 89094
     },
     {
@@ -4746,7 +4696,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SQUXSW5",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SQUXSW5",
-      "sha256": "504e7959714eb32a71f53e2475abc0be2393b67bbb5683f6147a0aad6c40e8b5",
+      "sha256": "e8faef6ab65f7756900d3155c484fb029b6406f7b49255d996e2f563e0049cd5",
       "bytes": 99014
     },
     {
@@ -4757,7 +4707,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SMUXSW5",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SMUXSW5",
-      "sha256": "4dd084e78391944597ddf1cc245a841af17be11b918809b77681f6a7f7987b73",
+      "sha256": "18c5d5de20f1b0737858b98f29a3805558ee4d086542a9ea064f68bb297ba4ac",
       "bytes": 51890
     },
     {
@@ -4772,7 +4722,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SRUXSW4",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SRUXSW4",
-      "sha256": "f821b2c39cae89284c974dba1027342ebab08bc839e56f009dbbcdf8c39d51f9",
+      "sha256": "7f967d91b3ef23b9ec42dc6eeba13d81a2fe20fbca16e8a0fbce48af815c5278",
       "bytes": 45044
     },
     {
@@ -4788,7 +4738,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SPUXSW4",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SPUXSW4",
-      "sha256": "34037b636ca3820c3270a497f6b38fd9d6798fea9c732581b1a929d977fa23dd",
+      "sha256": "9e672b1720020544f55b877ce76ad9e1714d07af1e7418dd0345ad363ac3e276",
       "bytes": 51516
     },
     {
@@ -4804,7 +4754,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SXUXSW3",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SXUXSW3",
-      "sha256": "958cf1fecc362bf89ed6fe00260c7e433d32cd50159c705cb1b93740a15daacb",
+      "sha256": "9d2374c547f22365fd2311097acdf5be80665be64136b5b99237670c8c3aa4d1",
       "bytes": 77683
     },
     {
@@ -4820,7 +4770,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SRUXSW3",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SRUXSW3",
-      "sha256": "59b5406793f558f8e7eddc7c5b26c1070812e5e444f64cc887e543e4edfcb277",
+      "sha256": "77be3799169e7bac6181f2dfbe883204506efa1861f57de545a7ae69113108f8",
       "bytes": 52922
     },
     {
@@ -4837,7 +4787,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SQUXSW2",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SQUXSW2",
-      "sha256": "c5bc6a105fa17a9ddaafd2c0d118eac47bda32f7bb49192be5ecfa873c5351f8",
+      "sha256": "07c120f6be5da1b59b9fbdcd3adcf28ac200201561554e49358df26330a61ae0",
       "bytes": 65526
     },
     {
@@ -4852,7 +4802,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SMUXSW1",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SMUXSW1",
-      "sha256": "a3f04615abba192c12de2fbb6413dcc30f2b7d9248f1d02cd650a1a7a0cbc362",
+      "sha256": "2575b57ebfdc952601a4080ac663d5fd8a4070662e450d148f53a18a0c8241ff",
       "bytes": 63524
     },
     {
@@ -4864,7 +4814,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SMUXSW0",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SMUXSW0",
-      "sha256": "b20c6b2860a0480841c33376a168287497efee6f1c890d8190f0f1e768363c9f",
+      "sha256": "a35de26d52a568e7e916fa8f13d2369feb38a56122325de82aad53e3027be0f0",
       "bytes": 98465
     },
     {
@@ -4879,7 +4829,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SXUXSVZ",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SXUXSVZ",
-      "sha256": "eda2269449babd9312d5316c082fe05f4cb08565ca75edf777d1cfcf2452080c",
+      "sha256": "d94414e3c5e445ad00a397a5eddf831f612091645162852214f69f48966394ed",
       "bytes": 62140
     },
     {
@@ -4891,7 +4841,7 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SRUXSVZ",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SRUXSVZ",
-      "sha256": "d6c079b6f2e01e00f46cce0232d78b7e7e1f264e3837b3828c65078a6ea2f3de",
+      "sha256": "7832eeb6317ba9081492e36b9ee725984be346edb1cb6fa8d6905e47226882c7",
       "bytes": 60229
     },
     {
@@ -4906,8 +4856,19 @@
       "body_matched_employers": [],
       "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SMUXSVZ",
       "final_url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SMUXSVZ",
-      "sha256": "35658fa1771367cd6a736930c3929c424f4901cf6899d5860d116e097c697ad9",
+      "sha256": "2362656b0b46b52ee7514bbb88c9c0d221dd89a4387dfff22bd843c71df935fa",
       "bytes": 78108
+    },
+    {
+      "phase": "unregistered_brand_backfill",
+      "candidate_employers": [
+        "中国国际工程咨询有限公司"
+      ],
+      "body_matched_employers": [],
+      "url": "https://career.cup.edu.cn/job/view/id/623051",
+      "final_url": "https://career.cup.edu.cn/job/view/id/623051",
+      "sha256": "4df38a71dd755b6938dcc27c5f2d4a5b342ee6bd5ba822133d3fc9765e8d6701",
+      "bytes": 38768
     }
   ]
 }
