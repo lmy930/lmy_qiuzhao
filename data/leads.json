@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-19T18:03:13.186617+00:00",
+  "scanned_at": "2026-12-20T07:30:26.768282+00:00",
   "companies_total": 657,
   "registered_sources": 41,
   "search_methods": [
@@ -9,35 +9,491 @@
   ],
   "searches_attempted": 657,
   "searches_succeeded": 657,
-  "companies_with_new_hits": 57,
+  "companies_with_new_hits": 44,
   "companies_with_any_leads": 224,
   "note": "搜索成功指至少一个搜索服务返回结果，未必找到招聘公告；未发现不代表未开启。",
   "searches_failed": 0,
   "provider_requests_attempted": 1971,
-  "provider_requests_failed": 4,
+  "provider_requests_failed": 80,
   "partial_provider_errors": [
     {
-      "name": "中国中化控股有限责任公司",
+      "name": "中国核工业集团有限公司",
       "errors": [
-        "HTTP Error 503: Service Unavailable"
+        "HTTP Error 429: Too Many Requests"
       ]
     },
     {
-      "name": "珠海格力电器股份有限公司",
+      "name": "中国石油天然气集团有限公司",
       "errors": [
-        "HTTP Error 503: Service Unavailable"
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "中国石油化工集团有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "中国华能集团有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "中国大唐集团有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "国家能源投资集团有限责任公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "中国电信集团有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "中国电子信息产业集团有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "中国第一汽车集团有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "中国远洋海运集团有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "中国通用技术（集团）控股有限责任公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "中国建筑集团有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "中国诚通控股集团有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "中国建材集团有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "中国资源循环集团有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "中国建筑科学研究院有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "中国铁道建筑集团有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "中国交通建设集团有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "中国银行股份有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "华夏银行股份有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "广发银行股份有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "浙江吉利控股集团有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "长城汽车股份有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "河北新华联合冶金控股集团有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "九州通医药集团股份有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "牧原实业集团有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "神州数码集团股份有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "齐成 (山东)石化集团有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "内蒙古伊利实业集团股份有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "远景能源有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "歌尔股份有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "阳光保险集团股份有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "阳光电源股份有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "广东小鹏汽车科技集团有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "福建省金纶高纤股份有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "创维集团有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "浙江东南网架集团有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "金发科技股份有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "零跑汽车有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "华峰集团有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "金澳科技 (湖北)化工有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "龙信建设集团有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "道恩集团有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "韵达控股集团股份有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "泰地控股集团有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "辛集市澳森特钢集团有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "舜宇集团有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "甬金科技集团股份有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "雅鹿集团股份有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "上海龙旗科技股份有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "福建纵腾网络有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "苏州东山精密制造股份有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "长治市南烨实业集团有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "碧桂园生活服务集团股份有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "深圳市东阳光实业发展有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "苏州旭创科技有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "瑞钢联集团有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "香农芯创科技股份有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "湖南裕能新能源电池材料股份有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "浙江龙盛控股有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "纳爱斯集团有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "深圳迈瑞生物医疗电子股份有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "溧阳中联金电子商务有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "联峰钢铁 (张家港)有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "金浦投资控股集团有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "金东投资集团有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "盛屯矿业集团股份有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "西子联合控股有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "珠海万达商业管理集团股份有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "赤峰远联钢铁有限责任公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "龙佰集团股份有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "江苏银行股份有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "宁波银行股份有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "贵阳银行股份有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "徽商银行股份有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "天津银行股份有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
       ]
     },
     {
       "name": "青岛银行股份有限公司",
       "errors": [
-        "HTTP Error 503: Service Unavailable"
+        "HTTP Error 429: Too Many Requests"
       ]
     },
     {
-      "name": "哈尔滨银行股份有限公司",
+      "name": "厦门银行股份有限公司",
       "errors": [
-        "HTTP Error 503: Service Unavailable"
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "吉林银行股份有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
+      ]
+    },
+    {
+      "name": "广西北部湾银行股份有限公司",
+      "errors": [
+        "HTTP Error 429: Too Many Requests"
       ]
     }
   ],
@@ -4242,7 +4698,7 @@
           "published_at": null
         },
         {
-          "title": "航空工业集团下属企业招聘2027届校园招聘启动 - 国务院国有资产监督管理委员会",
+          "title": "航空工业集团下属企业招聘2027届校园招聘启动 - 国有资产监督管理委员会",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tQW5PeTNXcG1BYmhmNHE4NTJORFRXb3VZdzdCWEI4M0dQLUNWV0VpblEzNXZpc2lucTM2Qk15UDh0ZllWbjRkc2M2eU5vSlpNMWZwTHJRQ3ctd0QxNGlHc3RmYmpaTVc3OUpRelBWR2Z6YTc2RTBNUEhIX0FQdw?oc=5",
           "snippet": "",
           "published_at": null
@@ -7655,6 +8111,82 @@
       "last_found": "2026-12-20"
     },
     {
+      "name": "中国中化控股有限责任公司",
+      "hits": [
+        {
+          "title": "中国中化2027年校园招聘正式启动 - 京报网",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1BWFpIbExfOHBndzdMelBsT1Q4YklMYUZSRmFSX2d5STVldFhuV2tFMEp2ZG1RM2tUV2tVMC0tZy1reHJCVFJrck42MXY2RXlYZk9TUmlYYTZ6cnZDMEE?oc=5",
+          "snippet": "",
+          "published_at": null
+        },
+        {
+          "title": "中国中化2027年校园招聘正式启动 - 搜狐",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYnBJQTFkZzRPSTFZWHkxZG4tUTRMY1pDdjcxanNrcThVYmt0U3RRem1wbl9kRGJYVGROQ0ZJODJzV3hiNV9tMXloclNLYzVWYWZhclZNOXdwZGJHYUxNa1VkRkVEZXJiTGJ2UUlYSFhYTjRObnVCRUNPajNISGpVVzRnSHY4cTJz?oc=5",
+          "snippet": "",
+          "published_at": null
+        },
+        {
+          "title": "中国中化2027年校园招聘正式启动 - 京报网",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE95bHNNVnhOZG5Ydmo3eWg2XzREaEJwaHV6djl0WFVKTEpKaU5Cd1RiWGtBcFhtRWU1MHBhZVdYSU1lM2VHMUZFX19NMjFrSHVfSE5pWlZPcHdVZG5yUE5QY2h2Qy00cGVLMk1vdDBOeXhUQQ?oc=5",
+          "snippet": "",
+          "published_at": null
+        },
+        {
+          "title": "中国中化2027年校园招聘正式启动 - 南开大学就业网",
+          "url": "https://career.nankai.edu.cn/correcruit/content/id/119061.html",
+          "snippet": "南开大学就业信息网2027届招聘信息",
+          "published_at": null,
+          "evidence_level": "university_listing",
+          "discovered_via": "南开大学就业信息网"
+        },
+        {
+          "title": "中国中化控股有限责任公司 2027校园招聘公告-中国中化控股有限责任公司",
+          "url": "https://career.nankai.edu.cn/correcruit/content/id/118971.html",
+          "snippet": "在机械装备领域，中国中化拥有塑料机械、化工装备、橡胶机械等业务，向客户提供全生命周期服务及数字化解决方案，致力于成为世界一流的橡塑设备和化工装备整体解决方案提供商。",
+          "published_at": null,
+          "discovered_via": "牛客27届秋招日程"
+        },
+        {
+          "title": "中国中化启动2027年校园招聘 - 中国能源新闻网",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV0RQUmJrS2prQ25YRFdmSkYxWFpJMGk4TkpyME9VNzNvS0NuVFlzOXlVMm83X2k0UTZhWHBPd2FBWW5jLW5fRGJvRDJCaGxWbVFzNmp3UGpQdzJYSEtyUlRSbkRKMDhBNmgwaUFzXzM0RDFZQVpkeXUxM2N1ZmR5Ng?oc=5",
+          "snippet": "",
+          "published_at": null
+        },
+        {
+          "title": "雄安有岗！中国中化2027年度校园招聘正在进行中 - 凤凰网",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE14NlE1bXBESk5jOW1rYlpMVmI0eW9Yc0Etdk1XU0E5eW9ncEFkMk1rbDRhRVNST3pkemFoRDR5d19LUktIdW5KTQ?oc=5",
+          "snippet": "",
+          "published_at": null
+        },
+        {
+          "title": "中国中化2027年校园招聘正式启动 - QQ News",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kMTk0MFFrRmQyZGprRDBfQU90emdVb2VYaUphQURlaVVycGtZbnFZLXExN0lmdGtQUzFkUlU1UVFZSE91d1J5MllhYW54cW43VWViaDhB?oc=5",
+          "snippet": "",
+          "published_at": null
+        },
+        {
+          "title": "中国中化招聘官网",
+          "url": "https://sinochem.hotjob.cn/SU610b91ee0dcad4106ff11c21/pb/school.html?orgCode=0%2F4%2F14",
+          "snippet": "更新日期：2026-09-09 招聘项目：2027秋季校招",
+          "published_at": null,
+          "discovered_via": "BOSS直聘"
+        },
+        {
+          "title": "中国中化2027年校园招聘正式启动 - QQ News",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLckg4ZHJzR1h2LW1fd2hxTWE2YnZvY2xjRWl2c0x6aklwYkF6THpuUHRQeHg0Y1MzaDZ0R3I5SVkwMjF2WkhBX0RTNUJ1NnNQXzJYQ3dR?oc=5",
+          "snippet": "",
+          "published_at": null
+        },
+        {
+          "title": "雄安有岗！中国中化2027年度校园招聘正在进行中 - 凤凰网",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1HcWxmc2hGZ2FuajF1eDBhN0FRaVhrQjVEWllqeExaNjdSaHhvdkkydmg4R2REUmF5MnpfX0NBdEZEc2swb3NtV1ZGN0Y?oc=5",
+          "snippet": "",
+          "published_at": null
+        }
+      ],
+      "last_found": "2026-12-20"
+    },
+    {
       "name": "山东恒信集团有限公司",
       "hits": [
         {
@@ -9003,82 +9535,6 @@
           "snippet": "2026-10-26 西安银行2027年度校园招聘启事 2026-04-23 西安银行总行资产管理部相关岗位招聘公告 2026-03-12 西安银行总行科技部、数据管理部相关岗位招聘公告 2021-03-30",
           "published_at": null,
           "discovered_via": "腾讯新闻"
-        }
-      ],
-      "last_found": "2026-12-17"
-    },
-    {
-      "name": "中国中化控股有限责任公司",
-      "hits": [
-        {
-          "title": "中国中化2027年校园招聘正式启动 - 京报网",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1BWFpIbExfOHBndzdMelBsT1Q4YklMYUZSRmFSX2d5STVldFhuV2tFMEp2ZG1RM2tUV2tVMC0tZy1reHJCVFJrck42MXY2RXlYZk9TUmlYYTZ6cnZDMEE?oc=5",
-          "snippet": "",
-          "published_at": null
-        },
-        {
-          "title": "中国中化2027年校园招聘正式启动 - 搜狐",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYnBJQTFkZzRPSTFZWHkxZG4tUTRMY1pDdjcxanNrcThVYmt0U3RRem1wbl9kRGJYVGROQ0ZJODJzV3hiNV9tMXloclNLYzVWYWZhclZNOXdwZGJHYUxNa1VkRkVEZXJiTGJ2UUlYSFhYTjRObnVCRUNPajNISGpVVzRnSHY4cTJz?oc=5",
-          "snippet": "",
-          "published_at": null
-        },
-        {
-          "title": "中国中化2027年校园招聘正式启动 - 京报网",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE95bHNNVnhOZG5Ydmo3eWg2XzREaEJwaHV6djl0WFVKTEpKaU5Cd1RiWGtBcFhtRWU1MHBhZVdYSU1lM2VHMUZFX19NMjFrSHVfSE5pWlZPcHdVZG5yUE5QY2h2Qy00cGVLMk1vdDBOeXhUQQ?oc=5",
-          "snippet": "",
-          "published_at": null
-        },
-        {
-          "title": "中国中化2027年校园招聘正式启动 - 南开大学就业网",
-          "url": "https://career.nankai.edu.cn/correcruit/content/id/119061.html",
-          "snippet": "南开大学就业信息网2027届招聘信息",
-          "published_at": null,
-          "evidence_level": "university_listing",
-          "discovered_via": "南开大学就业信息网"
-        },
-        {
-          "title": "中国中化控股有限责任公司 2027校园招聘公告-中国中化控股有限责任公司",
-          "url": "https://career.nankai.edu.cn/correcruit/content/id/118971.html",
-          "snippet": "在机械装备领域，中国中化拥有塑料机械、化工装备、橡胶机械等业务，向客户提供全生命周期服务及数字化解决方案，致力于成为世界一流的橡塑设备和化工装备整体解决方案提供商。",
-          "published_at": null,
-          "discovered_via": "牛客27届秋招日程"
-        },
-        {
-          "title": "中国中化启动2027年校园招聘 - 中国能源新闻网",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV0RQUmJrS2prQ25YRFdmSkYxWFpJMGk4TkpyME9VNzNvS0NuVFlzOXlVMm83X2k0UTZhWHBPd2FBWW5jLW5fRGJvRDJCaGxWbVFzNmp3UGpQdzJYSEtyUlRSbkRKMDhBNmgwaUFzXzM0RDFZQVpkeXUxM2N1ZmR5Ng?oc=5",
-          "snippet": "",
-          "published_at": null
-        },
-        {
-          "title": "雄安有岗！中国中化2027年度校园招聘正在进行中 - 凤凰网",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE14NlE1bXBESk5jOW1rYlpMVmI0eW9Yc0Etdk1XU0E5eW9ncEFkMk1rbDRhRVNST3pkemFoRDR5d19LUktIdW5KTQ?oc=5",
-          "snippet": "",
-          "published_at": null
-        },
-        {
-          "title": "中国中化2027年校园招聘正式启动 - QQ News",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kMTk0MFFrRmQyZGprRDBfQU90emdVb2VYaUphQURlaVVycGtZbnFZLXExN0lmdGtQUzFkUlU1UVFZSE91d1J5MllhYW54cW43VWViaDhB?oc=5",
-          "snippet": "",
-          "published_at": null
-        },
-        {
-          "title": "中国中化招聘官网",
-          "url": "https://sinochem.hotjob.cn/SU610b91ee0dcad4106ff11c21/pb/school.html?orgCode=0%2F4%2F14",
-          "snippet": "更新日期：2026-09-09 招聘项目：2027秋季校招",
-          "published_at": null,
-          "discovered_via": "BOSS直聘"
-        },
-        {
-          "title": "中国中化2027年校园招聘正式启动 - QQ News",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLckg4ZHJzR1h2LW1fd2hxTWE2YnZvY2xjRWl2c0x6aklwYkF6THpuUHRQeHg0Y1MzaDZ0R3I5SVkwMjF2WkhBX0RTNUJ1NnNQXzJYQ3dR?oc=5",
-          "snippet": "",
-          "published_at": null
-        },
-        {
-          "title": "雄安有岗！中国中化2027年度校园招聘正在进行中 - 凤凰网",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1HcWxmc2hGZ2FuajF1eDBhN0FRaVhrQjVEWllqeExaNjdSaHhvdkkydmg4R2REUmF5MnpfX0NBdEZEc2swb3NtV1ZGN0Y?oc=5",
-          "snippet": "",
-          "published_at": null
         }
       ],
       "last_found": "2026-12-17"
