@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-23T08:11:03.902916+00:00",
+  "scanned_at": "2026-12-23T19:48:46.187449+00:00",
   "companies_total": 657,
   "registered_sources": 41,
   "search_methods": [
@@ -9,23 +9,137 @@
   ],
   "searches_attempted": 657,
   "searches_succeeded": 657,
-  "companies_with_new_hits": 52,
+  "companies_with_new_hits": 44,
   "companies_with_any_leads": 224,
   "note": "搜索成功指至少一个搜索服务返回结果，未必找到招聘公告；未发现不代表未开启。",
   "searches_failed": 0,
   "provider_requests_attempted": 1971,
-  "provider_requests_failed": 24,
+  "provider_requests_failed": 64,
   "partial_provider_errors": [
     {
-      "name": "中国国际工程咨询有限公司",
+      "name": "中国海洋石油集团有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "国家电网有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "中国电信集团有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "中国铝业集团有限公司",
       "errors": [
         "HTTP Error 429: Too Many Requests"
       ]
     },
     {
+      "name": "中国中化控股有限责任公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "华润（集团）有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "中国广核集团有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
       "name": "国家开发银行",
       "errors": [
-        "HTTP Error 429: Too Many Requests"
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "中国农业发展银行",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "招商银行股份有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "上海浦东发展银行股份有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "浙商银行股份有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "渤海银行股份有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "阿里巴巴 (中国)有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "腾讯控股有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "浙江荣盛控股集团有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "浙江吉利控股集团有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "美的集团股份有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "小米通讯技术有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "青山控股集团有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "立讯精密工业股份有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
       ]
     },
     {
@@ -41,103 +155,199 @@
       ]
     },
     {
-      "name": "东方希望集团有限公司",
+      "name": "珠海格力电器股份有限公司",
       "errors": [
-        "HTTP Error 429: Too Many Requests"
-      ]
-    },
-    {
-      "name": "弘润石化 (潍坊)有限责任公司",
-      "errors": [
-        "HTTP Error 429: Too Many Requests"
+        "HTTP Error 503: Service Unavailable"
       ]
     },
     {
       "name": "宁波金田投资控股有限公司",
       "errors": [
-        "HTTP Error 429: Too Many Requests"
+        "HTTP Error 503: Service Unavailable"
       ]
     },
     {
-      "name": "富冶集团有限公司",
+      "name": "百度公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "网易 (杭州)网络有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "理想汽车",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "远景能源有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "阳光保险集团股份有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "山东太阳控股集团有限公司",
       "errors": [
         "HTTP Error 429: Too Many Requests"
       ]
     },
     {
-      "name": "江苏新长江实业集团有限公司",
+      "name": "禾丰食品股份有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "山东海科控股有限公司",
       "errors": [
         "HTTP Error 429: Too Many Requests"
       ]
     },
     {
-      "name": "中天科技集团有限公司",
+      "name": "金风科技股份有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "华勤橡胶工业集团有限公司",
       "errors": [
         "HTTP Error 429: Too Many Requests"
       ]
     },
     {
-      "name": "山东创新金属科技有限公司",
+      "name": "深圳传音控股股份有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "金发科技股份有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "河南双汇投资发展股份有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "广东领益智造股份有限公司",
       "errors": [
         "HTTP Error 429: Too Many Requests"
       ]
     },
     {
-      "name": "均胜集团有限公司",
+      "name": "瑞幸咖啡 (中国)有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "福耀玻璃工业集团股份有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "骆驼集团股份有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "苏州东山精密制造股份有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "齐鲁制药集团有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "山东能链控股有限公司",
       "errors": [
         "HTTP Error 429: Too Many Requests"
       ]
     },
     {
-      "name": "中通快递股份有限公司",
+      "name": "宁波博洋控股集团有限公司",
       "errors": [
         "HTTP Error 429: Too Many Requests"
       ]
     },
     {
-      "name": "河北新武安钢铁集团烘熔钢铁有限公司",
+      "name": "浙江大华技术股份有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "科大讯飞股份有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "利群集团股份有限公司",
       "errors": [
         "HTTP Error 429: Too Many Requests"
       ]
     },
     {
-      "name": "深圳市铜锣湾商业发展有限公司",
+      "name": "江苏银行股份有限公司",
       "errors": [
-        "HTTP Error 429: Too Many Requests"
+        "HTTP Error 503: Service Unavailable"
       ]
     },
     {
-      "name": "上海均瑶 (集团)有限公司",
+      "name": "南京银行股份有限公司",
       "errors": [
-        "HTTP Error 429: Too Many Requests"
+        "HTTP Error 503: Service Unavailable"
       ]
     },
     {
-      "name": "南通建工集团股份有限公司",
+      "name": "宁波银行股份有限公司",
       "errors": [
-        "HTTP Error 429: Too Many Requests"
+        "HTTP Error 503: Service Unavailable"
       ]
     },
     {
-      "name": "法尔胜泓昇集团有限公司",
+      "name": "成都银行股份有限公司",
       "errors": [
-        "HTTP Error 429: Too Many Requests"
+        "HTTP Error 503: Service Unavailable"
       ]
     },
     {
-      "name": "永兴特种材料科技股份有限公司",
+      "name": "长沙银行股份有限公司",
       "errors": [
-        "HTTP Error 429: Too Many Requests"
-      ]
-    },
-    {
-      "name": "中国万向控股有限公司",
-      "errors": [
-        "HTTP Error 429: Too Many Requests"
+        "HTTP Error 503: Service Unavailable"
       ]
     },
     {
       "name": "重庆银行股份有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "西安银行股份有限公司",
       "errors": [
         "HTTP Error 503: Service Unavailable"
       ]
@@ -149,15 +359,45 @@
       ]
     },
     {
-      "name": "广州银行股份有限公司",
+      "name": "齐鲁银行股份有限公司",
       "errors": [
-        "HTTP Error 429: Too Many Requests"
+        "HTTP Error 503: Service Unavailable"
       ]
     },
     {
-      "name": "广西北部湾银行股份有限公司",
+      "name": "苏州银行股份有限公司",
       "errors": [
-        "HTTP Error 429: Too Many Requests"
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "哈尔滨银行股份有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "湖北银行股份有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "汉口银行股份有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "温州银行股份有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
+    },
+    {
+      "name": "桂林银行股份有限公司",
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
       ]
     }
   ],
@@ -273,7 +513,7 @@
           "discovered_via": "中国石油大学公开招聘档案"
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "中国电信集团有限公司",
@@ -547,7 +787,7 @@
           "discovered_via": "华中科技大学公开招聘档案"
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "中国联合网络通信集团有限公司",
@@ -713,7 +953,7 @@
           "published_at": null
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "中国银行股份有限公司",
@@ -989,7 +1229,7 @@
           "published_at": null
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "中国移动通信集团有限公司",
@@ -1428,7 +1668,7 @@
           "evidence_level": "aggregate_nearby_text"
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "中国电子科技集团有限公司",
@@ -1623,7 +1863,7 @@
           "published_at": null
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "中国民生银行股份有限公司",
@@ -1735,7 +1975,7 @@
           "published_at": null
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "中国铁道建筑集团有限公司",
@@ -1787,7 +2027,7 @@
           "evidence_level": "aggregate_nearby_text"
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "立讯精密工业股份有限公司",
@@ -1809,7 +2049,7 @@
           "evidence_level": "aggregate_nearby_text"
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "青岛银行股份有限公司",
@@ -1875,7 +2115,7 @@
           "discovered_via": "牛客27届秋招日程"
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "东风汽车集团有限公司",
@@ -1957,7 +2197,7 @@
           "published_at": null
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "歌尔股份有限公司",
@@ -2001,7 +2241,7 @@
           "published_at": "2026-10-20"
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "华友控股集团有限公司",
@@ -2027,7 +2267,7 @@
           "discovered_via": "新增品牌映射后的档案回访"
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "天津银行股份有限公司",
@@ -2125,7 +2365,7 @@
           "published_at": null
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "九州通医药集团股份有限公司",
@@ -2147,7 +2387,7 @@
           "discovered_via": "广州大学公开招聘档案"
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "厦门银行股份有限公司",
@@ -2193,7 +2433,7 @@
           "discovered_via": "华中科技大学公开招聘档案"
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "中国五矿集团有限公司",
@@ -2223,7 +2463,7 @@
           "discovered_via": "中国石油大学公开招聘档案"
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "中国石油天然气集团有限公司",
@@ -2311,7 +2551,7 @@
           "evidence_level": "aggregate_nearby_text"
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "华为投资控股有限公司",
@@ -2396,7 +2636,7 @@
           "discovered_via": "中国石油大学公开招聘档案"
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "中国建筑集团有限公司",
@@ -2584,7 +2824,7 @@
           "discovered_via": "南开大学公开招聘档案"
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "齐鲁制药集团有限公司",
@@ -2614,7 +2854,7 @@
           "discovered_via": "华中科技大学公开招聘档案"
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "江西双胞胎控股有限公司",
@@ -2642,7 +2882,7 @@
           "discovered_via": "华中科技大学公开招聘档案"
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "中国航天科技集团有限公司",
@@ -2654,7 +2894,7 @@
           "published_at": null
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "中国航空器材集团有限公司",
@@ -2688,7 +2928,7 @@
           "evidence_level": "aggregate_nearby_text"
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "中国黄金集团有限公司",
@@ -2700,7 +2940,7 @@
           "published_at": null
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "中国进出口银行",
@@ -2811,7 +3051,7 @@
           "discovered_via": "新浪财经"
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "蚂蚁科技集团股份有限公司",
@@ -2860,7 +3100,7 @@
           "published_at": null
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "中国煤炭地质总局",
@@ -2978,9 +3218,15 @@
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1peElRRUhPTzB5SmZVZXBQNHFLcFRxZ3hxelFYVXdTaEVMSE5CVjJvNlpTcks2TmR2WER6VW40T0FreUZWMnkwLWJHZlg?oc=5",
           "snippet": "",
           "published_at": null
+        },
+        {
+          "title": "中国煤炭地质总局2027年校园招聘 - QQ News",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBESnV0TFJpSUJzWFFOc3huNTBtT3liaGhacEd4bFlrNFFiTEprX0Y2QlF0QkV2MTlzMzlFZV9SWW1ZdTg3T2NtSjVHY01GempjSFFlZkRB?oc=5",
+          "snippet": "",
+          "published_at": null
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "新兴际华集团有限公司",
@@ -3006,88 +3252,7 @@
           "published_at": null
         }
       ],
-      "last_found": "2026-12-23"
-    },
-    {
-      "name": "中国储备粮管理集团有限公司",
-      "hits": [
-        {
-          "title": "中国储备粮管理集团有限公司2027年度校园招聘公告",
-          "url": "https://aiqicha.baidu.com/details/ugknowledge?id=0f27d674fb4607099e4e65aec53ec3cd",
-          "snippet": "企业性质不同： 中储粮（中国储备粮管理集团有限公司）是国务院直接管理的国有重要骨干央企，核心使命是“守住大国粮仓、保障粮食安全”； 中粮集团（中粮集团有限公司）是多元化中央企业，业务涵盖食品、粮油、地产等多个领域 。",
-          "published_at": "2026-10-10"
-        },
-        {
-          "title": "【招聘】中国储备粮管理集团有限公司2027年度校园招聘 - 潮新闻客户端",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE83RER6MnBpVWkteFNSNTJHdDRrTTdhQzdXcFlwVkJLLVg0QU4zX1JseXBLbFFUOXpQNFdSbHJ4aTJsNUwzMU52WGlOV3g3ZFE2em94U29QUzdFbjdBaWZUY3JtTE84eUFMbHo4X3Z5c1JRUWs?oc=5",
-          "snippet": "",
-          "published_at": null
-        },
-        {
-          "title": "2027年中国储备粮管理集团有限公司校园招聘公告_山东中公教育网",
-          "url": "https://sd.offcn.com/html/2026/10/601558.html",
-          "snippet": "中国储备粮管理集团有限公司是经国务院批准组建的涉及国家粮食安全和国民经济命脉的公益类国有大型骨干企业，实行集团-分 (子)公司-直属库三级架构。目前下设24家分公司、11家二级专业子公司和1家控股公司，人员、机构和业务覆盖全国31个省、自治区、直辖市。1招聘对象本...",
-          "published_at": "2026-10-31"
-        },
-        {
-          "title": "雄安有岗！中国储备粮管理集团有限公司2027年度校园招聘开启 - 新浪网",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM1VfaE80UFlzZnpSYTBxYXAzQl83YXV1eXV3d3pna25QcUtKNmpvNW82SDA5bG5mU1BDWVJWdUFmbV9SMDU5R0JfY0VVa2JZMzNUcndnYnBtalZPQV9fcHJIUFdOYkV0TGtvOHhrRUFHaWN5S2tHWXdVRGFaVzB3bDkyZUVvNWRlVnBCWEN1MHhPaS1Dam1QZA?oc=5",
-          "snippet": "",
-          "published_at": null
-        },
-        {
-          "title": "中国储备粮管理集团招聘平台 - sinograin2027.iguopin.com",
-          "url": "https://sinograin2027.iguopin.com/notice",
-          "snippet": "中国储备粮管理集团有限公司 2027年度校园招聘公告 中国储备粮管理集团有限公司是经国务院批准组建的涉及国家粮食安全和国民经济命脉的公益类国有大型骨干企业，实行集团-分（子）公司-直属库“三级架构”。",
-          "published_at": null,
-          "discovered_via": "国家电网人才招聘"
-        },
-        {
-          "title": "【招聘】中国储备粮管理集团有限公司2027年度校园招聘 - 新浪财经",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcDZKSkg0VThiNWtoTE1xTnF6bndYQWJMNDZoNlpubVBnbnZmdDBZTTd3YkdSbVQ5YVdSVjZrajlaWFl1ZERWel9OS0F4N1J0MlliM3ZCQ0VKcU9TMHhacXEybHMxQ3F2SmdEazNJUEc2UERNOXpfUkl3cFFxb1VINUJEQkdVN0U?oc=5",
-          "snippet": "",
-          "published_at": null
-        },
-        {
-          "title": "雄安有岗！中国储备粮管理集团有限公司2027年度校园招聘开启 - 新浪财经",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SNkxRY1o0aGNiS0NmYnNfRExZTTdfUnJvTXN6V0pRNDlYUEVDcG1OQWJUbm9CNXd0Z0V3TnJtM21lNzB5S2x1d3Q5SGRPbmFiSm0wamZIUEJBR2pCeFdMcVpJSEJfMGVGaHRIY3pYX2VKbE9FTEE?oc=5",
-          "snippet": "",
-          "published_at": null
-        },
-        {
-          "title": "中储粮2027校招公告及报名入口https://sinograin2027.iguopin.com",
-          "url": "https://sa.offcn.com/html/2026/10/403121.html",
-          "snippet": "《2027年中国储备粮管理集团校园招聘公告》已发布，招聘官网：https://sinograin2027.iguopin.com。报名时间：2026年10月30日至2026年11 ...",
-          "published_at": null,
-          "discovered_via": "国家电网人才招聘"
-        },
-        {
-          "title": "浙江国企招聘-中国储备粮管理集团有限公司2027年度校园招聘公告",
-          "url": "https://zj.offcn.com/html/2026/11/499318.html",
-          "snippet": "中国储备粮管理集团有限公司是经国务院批准组建的涉及国家粮食安全和国民经济命脉的公益类国有大型骨干企业，实行集团-分（子）公司-直属库三级架构。目前下设24家分公司、11家二级专业子公司和1家控股公司，人员、机构和业务覆盖全国31个省、自治区、直辖市。一、招聘对象本次招聘面向 ...",
-          "published_at": null,
-          "discovered_via": "国家电网人才招聘"
-        },
-        {
-          "title": "中国储备粮管理集团有限公司2027年度校园招聘 - 凤凰网",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE92aW1Gb2YxR0tvYVg2Mkc0NkxFMHZjWHJIMkNVWjlpMzRMdGxreGxpMXZTRzNnWDVQYW0wMHdTVUFJd3dyS3hRbGZkX2k?oc=5",
-          "snippet": "",
-          "published_at": null
-        },
-        {
-          "title": "【招聘】中国储备粮管理集团有限公司2027年度校园招聘 - 凤凰网",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1mSTluaTdhU09zbHJlSVZURWRLaEptQy1SWHJrMDF4RGtjalZ0ejQzYVJtWnFjdW1jQWxoaUFXNFd5bXJacDM5T25MSm8?oc=5",
-          "snippet": "",
-          "published_at": null
-        },
-        {
-          "title": "中国储备粮管理集团有限公司2027年度校园招聘公告 - 中安在线",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTS1d1OXNlcXd5dVlVcUdBNWduVVdVMmY2WGlQNDA1ZWFjZjZPLXVmVXVHbV9SVkotQjBVbF9kWnEtSXZDSHNWOHZDZzJ6enY4WkRZS0FzU2tOd2JOQXZackFn?oc=5",
-          "snippet": "",
-          "published_at": null
-        }
-      ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "北京三快在线科技有限公司 (美团)",
@@ -3137,7 +3302,7 @@
           "evidence_level": "aggregate_nearby_text"
         },
         {
-          "title": "美团启动2027届校园招聘 新增十余种AI原生岗位 - 东方财富网",
+          "title": "美团启动2027届校园招聘 新增十余种AI原生岗位 - 东方财富",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GY0phdXJVUGIyeFFrSXNkYVJnWlgwdXRYREhQRXJHQTdEZExXZWlpeHNISkxSRDBidTZuZVFoNEdaWFZ3LU5mNWNvLTU5eFJ0clpGa1RDVkRUbU1MVWRxOA?oc=5",
           "snippet": "",
           "published_at": null
@@ -3183,7 +3348,7 @@
           "published_at": null
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "北京快手科技有限公司",
@@ -3245,7 +3410,7 @@
           "published_at": null
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "中国第一汽车集团有限公司",
@@ -3336,7 +3501,7 @@
           "published_at": null
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "中国光大银行股份有限公司",
@@ -3792,7 +3957,7 @@
           "published_at": null
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "中国中煤能源集团有限公司",
@@ -3930,7 +4095,7 @@
           "discovered_via": "微信公众号文章索引"
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "中国航天科工集团有限公司",
@@ -4040,7 +4205,7 @@
           "published_at": null
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "中国电气装备集团有限公司",
@@ -4124,7 +4289,7 @@
           "evidence_level": "aggregate_nearby_text"
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "中国大唐集团有限公司",
@@ -4233,7 +4398,7 @@
           "published_at": null
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "中国铁路工程集团有限公司",
@@ -4266,7 +4431,7 @@
           "published_at": null
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "中国石油化工集团有限公司",
@@ -4548,7 +4713,7 @@
           "evidence_level": "aggregate_nearby_text"
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "中国华能集团有限公司",
@@ -4578,7 +4743,7 @@
           "url": "https://zhaopin.chng.com.cn/h5/",
           "snippet": "最新公告 查看更多 中国华能2027届校园招聘（秋招）报名已截止，谢谢关注 管培生 中国华能集团有限公司总部 招聘日期：2026-10-31 ~ 2026-12-31 查看详情 中国华能2027届校园招聘（秋招）报名已截止，谢谢关注 在京单位 中国华能集团有限公司总部 招聘日期：2026-10 ...",
           "published_at": null,
-          "discovered_via": "中国石油大学就业网"
+          "discovered_via": "国务院国资委招聘"
         },
         {
           "title": "中国华能2027年校园招聘正式启动 - chng.com.cn",
@@ -4653,7 +4818,7 @@
           "published_at": "2026-12-05"
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "中国华电集团有限公司",
@@ -4776,7 +4941,7 @@
           "discovered_via": "上观新闻"
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "中国建设银行股份有限公司",
@@ -4980,7 +5145,7 @@
           "published_at": null
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "中国远洋海运集团有限公司",
@@ -5051,7 +5216,7 @@
           "discovered_via": "上海国资委国企招聘"
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "中国长江三峡集团有限公司",
@@ -5164,7 +5329,7 @@
           "discovered_via": "中国石油大学公开招聘档案"
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "交通银行股份有限公司",
@@ -5324,7 +5489,7 @@
           "published_at": null
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "国家电力投资集团有限公司",
@@ -5365,9 +5530,9 @@
         {
           "title": "国家电投2027校园招聘简历投递入口:https://spic2027.iguopin.com_中公网校",
           "url": "https://www.eoffcn.com/kszx/detail/2206503.html",
-          "snippet": "国家电投2027届校园招聘岗位表及投递简历入口：https://spic2027.iguopin.com。 国家电力投资有限公司 (简称国家电投)是中央直接管理的特大型国有重要骨干企业，肩负国家能源安全的重要使命。 招聘对象国内外高校2027届全日制应届毕业生 (含两年择业期内未...",
+          "snippet": "国家电投2027届校园招聘岗位表及投递简历入口：https://spic2027.iguopin.com。 国家电力投资有限公司 (简称“国家电投”)是中央直接管理的特大型国有重要骨干企业，肩负国家能源安全的重要使命。 招聘对象. 国内外高校2027届全日制应届毕业生. (含两年择业期内未落实工作单位的高校毕业生) 招聘专业需求. 理工类专业 (包括但不限于) 电气类、核工程类、机械类、储能类、电子信息类、学与工程类、环境工程类、能源动力类、自动化类、新能源类、计算机类、仪器类、材料类、化工类. 人文社科类 (包括但不限于) 财务类、金融类、法学类. 在",
           "published_at": null,
-          "discovered_via": "国聘"
+          "discovered_via": "上海国资委国企招聘"
         },
         {
           "title": "国家电力投资集团有限公司2027年应届毕业生招聘",
@@ -5455,72 +5620,7 @@
           "published_at": null
         }
       ],
-      "last_found": "2026-12-23"
-    },
-    {
-      "name": "华润（集团）有限公司",
-      "hits": [
-        {
-          "title": "华润2027校园招聘官网：https://runjob.crc.com.cn/ - 高顿央国企招聘",
-          "url": "https://www.gwy.com/gqzp/410238.html",
-          "snippet": "华润集团为国务院直管央企，业务覆盖大消费、综合能源、城市运营、大健康、产业金融、科技新兴六大板块，每年分秋招、春招两批开展全国校园招聘。 华润2027校园招聘官网便是https://runjob.crc.com.cn/，唯一的报名入口，关于报名条件已经备好，一起看看吧。",
-          "published_at": null,
-          "discovered_via": "猎聘"
-        },
-        {
-          "title": "华润置地2027届校园招聘简章",
-          "url": "https://job.hust.edu.cn/zpinfo1/2446915.htm",
-          "snippet": "待正文核验，不凭列表确认启动",
-          "published_at": null,
-          "evidence_level": "article_discovery",
-          "discovered_via": "华中科技大学公开招聘档案"
-        },
-        {
-          "title": "华润置地2027届校园招聘简章",
-          "url": "https://job.hust.edu.cn/zpinfo1/2431921.htm",
-          "snippet": "待正文核验，不凭列表确认启动",
-          "published_at": null,
-          "evidence_level": "article_discovery",
-          "discovered_via": "华中科技大学公开招聘档案"
-        },
-        {
-          "title": "华润万象商业2027届秋季校招招聘简章 华润万象生活（股份代号：01209.HK）作为世界500强企业华润集团旗下战略业务单元华润置地的成员公司，是中国领... 2026/09/03 864",
-          "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SVUXSVS",
-          "snippet": "待正文核验，不凭列表确认启动",
-          "published_at": null,
-          "evidence_level": "article_discovery",
-          "discovered_via": "广州大学公开招聘档案"
-        },
-        {
-          "title": "华润（集团）有限公司 2027届秋招｜招聘信息汇总",
-          "url": "https://www.yingjiesheng.com/",
-          "snippet": "邮箱全国请选择热门城市北京上海广州深圳南京武汉成都天津杭州苏州济南大连重庆青岛福州厦门西安更多中电见习工程师计划中国信保2027校招主推企业华润电力27届校园招聘中际旭创全球校园招聘海澜集团2027校园招聘渤海银行股份有限公司新城控股集团股份有限公司红星美凯龙家居集团股份有限公司朗致集团人才招募汇丰银行管培生计划科思创中国2027校园招聘华夏银行2",
-          "published_at": null,
-          "discovered_via": "2027届招聘聚合页",
-          "evidence_level": "aggregate_nearby_text"
-        },
-        {
-          "title": "华润置地2027届校园招聘简章-华润置地控股有限公司",
-          "url": "https://career.nankai.edu.cn/correcruit/content/id/118029.html",
-          "snippet": "华润置地有限公司（简称：华润置地，股票代码：01109.HK）是华润（集团）有限公司城市建设运营板块的旗舰业务单元，于 1994 年改组成立，1996 年在香港联合交易所上市，2010 年被纳入香港恒生指数成份股，是国务院国资委确立的国有企业公司治理示范企业。",
-          "published_at": "2026-12-02"
-        },
-        {
-          "title": "华润集团2027届校园招聘简章",
-          "url": "https://job.hust.edu.cn/zpinfo1/2464160.htm",
-          "snippet": "待正文核验，不凭列表确认启动",
-          "published_at": null,
-          "evidence_level": "article_discovery",
-          "discovered_via": "华中科技大学公开招聘档案"
-        },
-        {
-          "title": "华润集团2027届校园招聘正式启动 - QQ News",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HOV90MzAyNFVNSnUyVDNBUUo0eDF5dTR1R0JZTmRkT0NRbzlyd254WDFFbnNtYmM1dDNPNFJMeDFxTUFPSHhfYUdGbDlnSFhxdHNIb3Vn?oc=5",
-          "snippet": "",
-          "published_at": null
-        }
-      ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "中国核工业集团有限公司",
@@ -5579,7 +5679,7 @@
           "published_at": null
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "中国有研科技集团有限公司",
@@ -5597,7 +5697,7 @@
           "published_at": null
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "中国航空工业集团有限公司",
@@ -5662,7 +5762,7 @@
           "published_at": null
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "中国诚通控股集团有限公司",
@@ -5696,7 +5796,7 @@
           "discovered_via": "中国石油大学公开招聘档案"
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "四川银行股份有限公司",
@@ -5726,103 +5826,451 @@
           "published_at": null
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
-      "name": "中国农业发展集团有限公司",
+      "name": "宁德时代新能源科技股份有限公司",
       "hits": [
         {
-          "title": "中国农业发展银行2027年度校园招聘公告 - 南开大学就业网",
-          "url": "https://career.nankai.edu.cn/correcruit/content/id/119483.html",
+          "title": "张江高等研究院举办宁德时代校园招聘专场宣讲会暨2027届毕业生就业启动大会 - 上海交通大学 新闻网",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FX0hydTFoQW5uSG92Vkx1MVBlQ3VnWWF5VENFdFQ5YjlTdGNsejdhLWdYWnlRcmRBYWV3eDJ3aEpkZGpJdko2NGRLcFVidVBRbVU3aUpXVm5YejAxanhB?oc=5",
+          "snippet": "",
+          "published_at": null
+        },
+        {
+          "title": "【宁德时代子公司】苏州时代新安27届校招",
+          "url": "https://job.hust.edu.cn/zpinfo1/2432382.htm",
+          "snippet": "待正文核验，不凭列表确认启动",
+          "published_at": null,
+          "evidence_level": "article_discovery",
+          "discovered_via": "华中科技大学公开招聘档案"
+        },
+        {
+          "title": "宁德时代2027届全球校园招聘正式启动 ——让时代，因我不同",
+          "url": "https://job.hust.edu.cn/zpinfo1/2407371.htm",
+          "snippet": "待正文核验，不凭列表确认启动",
+          "published_at": null,
+          "evidence_level": "article_discovery",
+          "discovered_via": "华中科技大学公开招聘档案"
+        },
+        {
+          "title": "宁德时代新能源科技股份有限公司 2027届秋招｜招聘信息汇总",
+          "url": "https://www.mianlingai.com/jobs/",
+          "snippet": "10日10月11日登录后投递长江存储半导体大厂博士后异构集成芯片系统热管理方向j14815武汉校园招聘校招10月10日10月11日登录后投递宁德时代世界500强规划和发展分析师蕉城区未公布校招10月8日10月11日登录后投递蔚来新势力车企校招-安全体验研发工程师安全感与交互安全上海2027届校园招聘-正式批校招10月8日10月11日登录后投递得物独",
+          "published_at": null,
+          "discovered_via": "2027届招聘聚合页",
+          "evidence_level": "aggregate_nearby_text"
+        },
+        {
+          "title": "宁德时代新能源科技股份有限公司 2027届秋招｜招聘信息汇总",
+          "url": "https://www.gankinterview.cn/campus",
+          "snippet": "械/自动化方向、行政/人力/财经、校级优秀干部上海济南济宁马来西亚27届秋招27届2026-11-30招满即止公告链接前往投递加入投递进展表宁德时代-研发类&计算机与ai类专场民企能源/化工高级通用人工智能算法研发工程师大模型方向、高级模型数据研发工程师、ai基础设施工程师、ai新能源场景应用研发工程师、材料工程开发工程师、光伏量产组件工艺工程师、",
+          "published_at": null,
+          "discovered_via": "2027届招聘聚合页",
+          "evidence_level": "aggregate_nearby_text"
+        },
+        {
+          "title": "宁德时代2027届专业技术人才校园招聘正式启动！ - QQ News",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBOcXNKM293bThPS3kzdVJ5QklabGd3RmJCQ3hoWHNvWWxtSmI5SVZ0cXpwN1lzQnpnb3l4ZDZFN2V3NUY4Tk1LMGhlX1dqZzVzdTEzeHhn?oc=5",
+          "snippet": "",
+          "published_at": null
+        }
+      ],
+      "last_found": "2026-12-24"
+    },
+    {
+      "name": "比亚迪股份有限公司",
+      "hits": [
+        {
+          "title": "比亚迪启动2027届校园招聘：业务板块包括汽车动力总成、半导体等，工作地点境内有深圳、西安、上海、长沙等，境外有越南、泰国等 - 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOUQ0VXlBakVpMDNINnBHdGRCVXFxTngyOXJLcTBFZmY2ZE11MjE2ZXBCcEpwVlJUUzd4RW8tX2hsQjR3dzRVTHpEUGZZQTQ3YjU2NDJZLXprVmVjRWhmUk1pYjJDYk9zYXNVbk5DRGtQZkhhd2FsZkV2d1l0S2lMbWQ2Q2M?oc=5",
+          "snippet": "",
+          "published_at": null
+        },
+        {
+          "title": "寻找爱“迪”生——比亚迪2027届秋季校园招聘简章",
+          "url": "https://job.hust.edu.cn/zpinfo1/2407378.htm",
+          "snippet": "待正文核验，不凭列表确认启动",
+          "published_at": null,
+          "evidence_level": "article_discovery",
+          "discovered_via": "华中科技大学公开招聘档案"
+        },
+        {
+          "title": "「武汉校招」比亚迪2027届全球校园招聘！ - 有驾",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1zd2NRZnNXcEpZd3d5OExNRzRrV3V2czAxQjJrc01xQjJWLU1zcVplZklXTUZuOFp5czE5TVR1d2JVclg0WEYwQWlZcHZZNTVpOGZGUUxyaVAxMV9yaWJKQ192TQ?oc=5",
+          "snippet": "",
+          "published_at": null
+        },
+        {
+          "title": "比亚迪集团在我校举行2027届毕业生秋招宣讲会 - 中国农业大学新闻网",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5tdlFoLU9jaTBJYkdJWkpsUkxNUmlySjRKZVkxZ1RpS1pyRzdEMVpIZWwzV3BnSEFTQzF4LUgxOU1CRWJ4UF8tTGdhSE40SDUtNHlLVVRIeDYzN2pJellMUnBBSFVTbnZiN3QtWllrMU9wQ1k?oc=5",
+          "snippet": "",
+          "published_at": null
+        },
+        {
+          "title": "比亚迪启动2027届校园招聘：业务板块包括汽车动力总成、半导体等，工作地点境内有深圳、西安、上海、长沙等，境外有越南、泰国等 - 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBubnB0QUx6V2FvajFGZ0U1WXVDRlZuRjgzVzZtV2U5YW94eUNTQm9jUFNoNHByM3k2LVV6andQVVNZNmM5R2FUN3BLMTcxMUI1ZlV4eTVmUWI1cDZ3cTJoTEVWY2RDTmFadmhCSThQUWtGZ0hpdFE?oc=5",
+          "snippet": "",
+          "published_at": null
+        },
+        {
+          "title": "比亚迪股份有限公司 2027届秋招｜招聘信息汇总",
+          "url": "https://www.gankinterview.cn/campus",
+          "snippet": "类、职能类、采购/供应链/质量类、国际业务类杭州、上海、重庆、嘉兴27届秋招27届2026-11-16招满即止公告链接前往投递加入投递进展表比亚迪-商用车研究院专场民企汽车/智能驾驶机械类电气类材料类自动化类力学类计算机类设计学类统计学类深圳杭州淮安27届秋招27届2026-11-16招满即止公告链接前往投递加入投递进展表比亚迪-汽车售后团队专场民",
+          "published_at": null,
+          "discovered_via": "2027届招聘聚合页",
+          "evidence_level": "aggregate_nearby_text"
+        },
+        {
+          "title": "「武汉校招」比亚迪2027届全球校园招聘！ - 有驾",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1TVkhWQjUtZXh0eGJIbTZKUlpydWdQbjFQRThSWFBKalFCRmJiRUhnN2p3Ny1ZUnJGbXpER01YVHQ5blBlRzlIV2lYVzRfbGpaaHRQdWU2eldLLVMw?oc=5",
+          "snippet": "",
+          "published_at": null
+        },
+        {
+          "title": "比亚迪启动2027届校园招聘：业务板块包括汽车动力总成、半导体等，工作地点境内有深圳、西安、上海、长沙等，境外有越南、泰国等 - 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TMmtFbklNc19KOVVCVkNHM2EwTGRpcW5zQlM5THFBWWU4R2IxQjJPY3VWbG1sSVJhRDJISlVwVmxvV3loaGp5SFJHSy05VnZfM1d2RUxtVmNvY044REFWelRQYjNTRnJiV2d2YjF3RTZwendoWWc?oc=5",
+          "snippet": "",
+          "published_at": null
+        },
+        {
+          "title": "校招 | 比亚迪2027届全球校园招聘启动 - 新浪网",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1CSUNydU9nWXJPODQycTFTanpXTkNOYVpDSnViOHlDZExOVnI2RVRoN2lYYlpKZ2pyZllwM2RHN1UzTnlwTWUyTG42LU5SR0tRZFZrNWJCVGtLdE5TblNRNnoxNkpFQ21aUVBYd0dfaWVJZw?oc=5",
+          "snippet": "",
+          "published_at": null
+        },
+        {
+          "title": "校招 | 比亚迪2027届全球校园招聘启动 - 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wZ1FnbFNRSjQwaDUyc2hCLTNSNUJjX3NVSTlkR0hWNllBRzFWOF9mZmRsQVMzT0NwdUxsUVpITUlfVFJpLTFWdXo3NGtBN1o1LWxlTHgtbkR4ajBEZ2I2LVRTR0JqM1NUNl9uREhqNWIyRWtlWHc?oc=5",
+          "snippet": "",
+          "published_at": null
+        },
+        {
+          "title": "比亚迪2027届全球校园招聘 智能电子集成制造团队专场（含内推码） - 财富号",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtRFZhX0ZnR2VpbDVYc3hyNm5vUV9oa2xVV2pvajJCM3VjQ3hMUU1BOHZJbGtCdW94Z3MtdFgyWXo5T0FYamhTdmQzQXlRTlEwUVN6SDlHaVljR1pZc0g1RW1RTEpIUkoyY19J?oc=5",
+          "snippet": "",
+          "published_at": null
+        }
+      ],
+      "last_found": "2026-12-24"
+    },
+    {
+      "name": "西安银行股份有限公司",
+      "hits": [
+        {
+          "title": "西安银行2027年度校园招聘启事",
+          "url": "https://career.nankai.edu.cn/correcruit/content/id/120177.html",
+          "snippet": "待正文核验，不凭列表确认启动",
+          "published_at": null,
+          "evidence_level": "article_discovery",
+          "discovered_via": "南开大学公开招聘档案"
+        },
+        {
+          "title": "西安银行2027年度校园招聘",
+          "url": "https://job.hust.edu.cn/zpinfo1/2463176.htm",
+          "snippet": "待正文核验，不凭列表确认启动",
+          "published_at": null,
+          "evidence_level": "article_discovery",
+          "discovered_via": "华中科技大学公开招聘档案"
+        },
+        {
+          "title": "西安银行股份有限公司 2027届秋招｜招聘信息汇总",
+          "url": "https://www.51job.com/",
+          "snippet": "告广告广告广告广告广告广告广告专场推荐添加求职意向，职位推荐更精准名企急招1/9广告屹唐半导体2027届校园招聘广告南德2027校园招聘广告西安银行股份有限公司广告郑州商品交易所集团2026年度秋季招聘广告宝武智维2027届校园招聘广告妙可蓝多2027校园招聘广告维达2027届校园招聘广告申能股份2027届校园招聘广告天津市康养集团招聘主推企业1/",
+          "published_at": null,
+          "discovered_via": "2027届招聘聚合页",
+          "evidence_level": "aggregate_nearby_text"
+        },
+        {
+          "title": "西安银行股份有限公司 2027届秋招｜招聘信息汇总",
+          "url": "https://www.offerstar.cn/recruitment",
+          "snippet": "27届校园招聘正式启动！2027届11-04newai管培生,新媒体管培生,营销管培生,电商运营管培生杭州郑州+1消费/品牌校招尽快投递投递西安银行西安银行2027年度校园招聘启事2027届11-04new总行管培生、业务培训生、市场营销类职位公司、零售、普惠、运营支持类职位劳务派遣制铜川宝鸡+8银行/金融校招尽快投递投递苏文电能苏文电能2027届",
+          "published_at": null,
+          "discovered_via": "2027届招聘聚合页",
+          "evidence_level": "aggregate_nearby_text"
+        },
+        {
+          "title": "西安银行2027校园招聘来了 - 凤凰网",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE56cDV3MW5LZWk1eVVmV2VueDNxSXg1OFQyQzBGcUVEbTN0TlpiLU9oU0tiMlpuVkZXNUNmN1VVYmxSU3Q5aEVMRVpqSGk?oc=5",
+          "snippet": "",
+          "published_at": null
+        },
+        {
+          "title": "西安银行2027校园招聘",
+          "url": "https://campus.51job.com/xacbank2027",
+          "snippet": "帮助您顺利踏入西安银行的大门，与众多西安银行精英们开启一段崭新的职业生涯。",
+          "published_at": null,
+          "discovered_via": "牛客校招日程"
+        },
+        {
+          "title": "西安银行招聘外网",
+          "url": "https://job.xacbank.com:8001/",
+          "snippet": "2026-10-26 西安银行2027年度校园招聘启事 2026-04-23 西安银行总行资产管理部相关岗位招聘公告 2026-03-12 西安银行总行科技部、数据管理部相关岗位招聘公告 2021-03-30",
+          "published_at": null,
+          "discovered_via": "腾讯新闻"
+        }
+      ],
+      "last_found": "2026-12-24"
+    },
+    {
+      "name": "中国船舶集团有限公司",
+      "hits": [
+        {
+          "title": "中国船舶第719研究所2027届校园招聘简章 - 南开大学就业网",
+          "url": "https://career.nankai.edu.cn/correcruit/content/id/119225.html",
           "snippet": "南开大学就业信息网2027届招聘信息",
           "published_at": null,
           "evidence_level": "university_listing",
           "discovered_via": "南开大学就业信息网"
         },
         {
-          "title": "中国农业发展银行2027届秋招公告解读：11月初笔试考什么",
-          "url": "https://www.yhks.cn/y.php/a/16687",
-          "snippet": "中国农业发展银行2027届秋招公告解读：11月初笔试考什么",
+          "title": "中国船舶第719研究所2027届校园招聘",
+          "url": "https://job.hust.edu.cn/zpinfo1/2446710.htm",
+          "snippet": "待正文核验，不凭列表确认启动",
           "published_at": null,
-          "discovered_via": "招聘平台文章链接",
-          "evidence_level": "article_link"
+          "evidence_level": "article_discovery",
+          "discovered_via": "华中科技大学公开招聘档案"
         },
         {
-          "title": "中国农业发展集团有限公司2027年校园招聘公告-国企-国央企正式-国家级机构-2026-中国农业发展集团有限公司-粉笔资讯",
-          "url": "https://www.fenbi.com/page/exam-information-detail/470110984233984",
-          "snippet": "中国农业发展集团有限公司（简称中国农发集团）成立于2004年，是国务院国资委直接管理的大型综合性中央农业企业，现拥有成员企业300余家，其中上市公司3家（中牧股份600195.SH、农发种业600313.SH、中水渔业000798.SZ）。",
+          "title": "中国船舶集团有限公司综合技术经济研究院 2027年校园招聘",
+          "url": "https://job.hust.edu.cn/zpinfo1/2432058.htm",
+          "snippet": "待正文核验，不凭列表确认启动",
+          "published_at": null,
+          "evidence_level": "article_discovery",
+          "discovered_via": "华中科技大学公开招聘档案"
+        },
+        {
+          "title": "中国船舶第七一六研究所 2027届秋季校园招聘",
+          "url": "https://job.hust.edu.cn/zpinfo1/2431931.htm",
+          "snippet": "待正文核验，不凭列表确认启动",
+          "published_at": null,
+          "evidence_level": "article_discovery",
+          "discovered_via": "华中科技大学公开招聘档案"
+        },
+        {
+          "title": "中国船舶集团有限公司第七〇九研究所 2027年校园招聘",
+          "url": "https://job.hust.edu.cn/zpinfo1/2413652.htm",
+          "snippet": "待正文核验，不凭列表确认启动",
+          "published_at": null,
+          "evidence_level": "article_discovery",
+          "discovered_via": "华中科技大学公开招聘档案"
+        },
+        {
+          "title": "中船集团广船国际2027届校园招聘",
+          "url": "https://job.hust.edu.cn/zpinfo1/2411635.htm",
+          "snippet": "待正文核验，不凭列表确认启动",
+          "published_at": null,
+          "evidence_level": "article_discovery",
+          "discovered_via": "华中科技大学公开招聘档案"
+        },
+        {
+          "title": "中国船舶集团有限公司第七二二研究所2027届校园招聘简章",
+          "url": "https://job.hust.edu.cn/zpinfo1/2410486.htm",
+          "snippet": "待正文核验，不凭列表确认启动",
+          "published_at": null,
+          "evidence_level": "article_discovery",
+          "discovered_via": "华中科技大学公开招聘档案"
+        },
+        {
+          "title": "中国船舶集团有限公司2027届校园招聘",
+          "url": "https://cssc.zhaopin.com/",
+          "snippet": "智联校园招聘xiaoyuan.zhaopin.com为应届大学毕业生及在校生提供最新校园招聘信息，实习信息以及校园宣讲会信息等.为企业提供一站式专业人力资源服务,包括网络招聘,报纸招聘,校园招聘,猎头服务,招聘外包,企业培训以及人才测评等.",
+          "published_at": "2026-12-22"
+        },
+        {
+          "title": "中国船舶集团有限公司2027届校园招聘 - zhaopin.com",
+          "url": "https://cssc.zhaopin.com/job/index.html",
+          "snippet": "智联校园招聘xiaoyuan.zhaopin.com为应届大学毕业生及在校生提供最新校园招聘信息，实习信息以及校园宣讲会信息等.为企业提供一站式专业人力资源服务,包括网络招聘,报纸招聘,校园招聘,猎头服务,招聘外包,企业培训以及人才测评等.",
           "published_at": null,
           "discovered_via": "智联招聘"
         },
         {
-          "title": "中国农业发展集团有限公司2027届校园招聘公告：150个岗位、14家二级企业、专业需求与应聘流程_HI简历",
-          "url": "https://hicv.cn/xiaozhao/china-agri-development-2027-campus-beijing-20035-602d3b",
-          "snippet": "中国农业发展集团有限公司（中国农发集团）是国务院国资委直接管理的大型综合性中央农业企业，2027届校园招聘设置150个岗位，覆盖14家二级企业、130+子分公司，岗位类别包括经营管理类、科技类、技能类、党建类，流程为注册报名、资格审查、笔试、面试 ...",
-          "published_at": "2026-11-10"
-        },
-        {
-          "title": "中国农业发展集团有限公司2027届校园招聘公告",
-          "url": "https://m.jingjia.org/index.php?m=index&c=index&a=show&id=548684",
-          "snippet": "中国农业发展集团有限公司 (简称中国农发集团)成立于2004年，是国务院国资委直接管理的大型综合性中央农业企业，现拥有成员企业300余家，其中上市公司3家 (中牧股份600195.SH、农发种业600313.SH、中水渔业000798.SZ)。主营业务涉及农业、渔业、畜牧业、农机、农产品贸易等领域，在世界30多个国家 ...",
-          "published_at": "2026-11-09"
-        },
-        {
-          "title": "农发集团2027届校园招录计划发布！央企岗位，应届生别错过 正在准备秋招的同学们，又一家优质央企开启校园招录，中国农业发展集团2027届校招 ...",
-          "url": "https://www.toutiao.com/w/1877089443512332/",
-          "snippet": "央企岗位，应届生别错过 正在准备秋招的同学们，又一家优质央企开启校园招录，中国农业发展集团2027届校招计划正式出炉，面向2027届应届毕业生开放大量岗位，涵盖多个专业大类，福利体系完善，是秋招里值得重点投递的优质机会。",
+          "title": "中国船舶武汉船用机械有限责任公司2027届校园招聘",
+          "url": "https://job.hust.edu.cn/zpinfo1/2454479.htm",
+          "snippet": "待正文核验，不凭列表确认启动",
           "published_at": null,
-          "discovered_via": "智联招聘"
+          "evidence_level": "article_discovery",
+          "discovered_via": "华中科技大学公开招聘档案"
         },
         {
-          "title": "中国农业发展集团有限公司 2027届秋招｜招聘信息汇总",
+          "title": "中国船舶集团有限公司2027届校园招聘 - zhaopin.com",
+          "url": "https://cssc.zhaopin.com/company/index.html",
+          "snippet": "中船集团是我国海军武器装备科研、设计、生产、试验、保障的主体力量，拥有我国最大最强的船舶设计建造能力，能够设计建造符合世界上任何一家船级社规范、满足国际通用技术标准和安全公约要求、适航于全球任意航区的船舶海工装备。",
+          "published_at": null,
+          "discovered_via": "牛客2027秋招专题"
+        }
+      ],
+      "last_found": "2026-12-24"
+    },
+    {
+      "name": "中国资源循环集团有限公司",
+      "hits": [
+        {
+          "title": "中国资源循环集团2027届校园招聘 - 搜狐网",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOenZNc2JvZDBwMWJ2SE8yTUtycDRpNUIxaXpFczNNejZaeFE0UXV4R1U5aXBFUjFzODVSQ2ZtVm9YMkJXVDZxRUZTR1JWMXllLTBGczloRnNOVEwyUW1Ob2xiMEFVbGZRNTJtSnRuQnVkNmRPWVNLOWJXaWtObzlLbFRRV19SSjJyMHZYWQ?oc=5",
+          "snippet": "",
+          "published_at": null
+        },
+        {
+          "title": "中国资源循环集团2027届校园招聘简章",
+          "url": "https://job.hust.edu.cn/zpinfo1/2465748.htm",
+          "snippet": "待正文核验，不凭列表确认启动",
+          "published_at": null,
+          "evidence_level": "article_discovery",
+          "discovered_via": "华中科技大学公开招聘档案"
+        },
+        {
+          "title": "中国资源循环集团2027届校园招聘简章",
+          "url": "https://career.nankai.edu.cn/correcruit/content/id/120420.html",
+          "snippet": "待正文核验，不凭列表确认启动",
+          "published_at": null,
+          "evidence_level": "article_discovery",
+          "discovered_via": "南开大学公开招聘档案"
+        },
+        {
+          "title": "中国资源循环集团有限公司2027届校园招聘 - crrg.com.cn",
+          "url": "https://www.crrg.com.cn/crrg/2026-10/09/article_2026100915381717503.html",
+          "snippet": "地址：天津市滨海新区中新天津生态城中新大道7号 邮编：300480 资环网群 网站地图 联系我们 © 中国资源循环集团有限公司版权所有 津ICP备2025030565号-2 扫码关注公众号",
+          "published_at": null,
+          "discovered_via": "国家电网人才招聘"
+        },
+        {
+          "title": "中国资源循环集团2027届校园招聘-前程无忧51job",
+          "url": "https://campus.51job.com/crrg2027",
+          "snippet": "中国资源循环集团2027届校园招聘，前程无忧为您提供最新招聘职位，校园招聘信息，面试技巧等。 帮助您顺利踏入公司名称的大门，开启一段崭新的职业生涯。",
+          "published_at": null,
+          "discovered_via": "上海国资委国企招聘"
+        },
+        {
+          "title": "中国资源循环集团2027届校园招聘",
+          "url": "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=574208838",
+          "snippet": "中国资源循环集团有限公司（简称：中国资环）是党中央着眼健全绿色低碳循环发展经济体系、全面推进美丽中国建设而决策组建的中央企业。 就组建中国资环，习近平总书记专门作出重要指示，为中国资环乃至资源循环行业注入强大发展动力。",
+          "published_at": null,
+          "discovered_via": "前程无忧"
+        }
+      ],
+      "last_found": "2026-12-24"
+    },
+    {
+      "name": "中国冶金地质总局",
+      "hits": [
+        {
+          "title": "招聘信息 - cmgb.com.cn",
+          "url": "https://www.cmgb.com.cn/cmgb/84783/85056/index.html",
+          "snippet": "招聘信息 中国冶金地质总局2027届校园招聘公告 2026-09-25 中国冶金地质总局在京单位拟接收2026年度应届毕业生情况的公示 2026-09-15 伊犁正元矿业有限责任公司塔吾尔别克金矿社会招聘公告 2026-08-24 正元地理信息集团股份有限公司校园招聘简章 2026-05-26",
+          "published_at": null,
+          "discovered_via": "上海国资委国企招聘"
+        },
+        {
+          "title": "中国冶金地质总局2027届校园招聘公告 - cmgb.com.cn",
+          "url": "https://www.cmgb.com.cn/content/2026/09-25/7509048960149884928.html",
+          "snippet": "媒体网站 行业网站 关注我们 协同办公系统 | 总局电子邮件 隐私声明 | 联系我们 | 阳光信访 | 拖欠民营企业账款线索反映 | 打击假冒国企行为线索反映 版权所有：中国冶金地质总局 京ICP备07002137号 京公网安备110401000016号 地址：北京市朝阳区姚家园路105号2座",
+          "published_at": null,
+          "discovered_via": "Offer多多秋招汇总"
+        },
+        {
+          "title": "中国冶金地质总局2027届校园招聘公告 - 腾讯新闻",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8ydndEN3pXRGxlZi1rX0ZhNnI4TWJPd2hhZHR3Tm5RRy1UX3M5VllKVDVZWjdMaG9LaDlBNFhmZ3YxQXpndEIyU3lsTVZzNkwwTXE0d1Nn?oc=5",
+          "snippet": "",
+          "published_at": null
+        },
+        {
+          "title": "中国冶金地质总局2027届校园招聘报名入口：cmgb.iguopin.com",
+          "url": "https://www.gaodun.com/jr/1798871.html",
+          "snippet": "中国冶金地质总局作为隶属国务院国资委的中央管理地质勘查单位，成立于1952年，是肩负资源保障使命的公益性央企，主要从事固体矿产地质勘查、研究、开发、服务及超硬材料、机械装备制造。",
+          "published_at": null,
+          "discovered_via": "Offer前线"
+        },
+        {
+          "title": "中国冶金地质总局2027届校园招聘报名入口：https://cmgb.iguopin.com/",
+          "url": "https://www.gaodun.com/jr/1801434.html",
+          "snippet": "二、中国冶金地质总局2027届校园招聘专业要求 地质勘查类（核心紧缺专业）：地质学、资源勘查工程、地球化学、地球物理学、水文与水资源工程、矿物学、矿床学等，主要用于矿产资源勘查、基础地质调查岗位，本科、硕士均有需求。",
+          "published_at": null,
+          "discovered_via": "Offer前线"
+        },
+        {
+          "title": "信息公开 - cmgb.com.cn",
+          "url": "https://www.cmgb.com.cn/category/xxgk.html",
+          "snippet": "公告公示 中国冶金地质总局青海地质勘查院转让位于新疆和静县乌兰赛尔金矿勘探探矿权 2026-10-16 中国冶金地质总局2027届校园招聘公告 2026-09-25 正元地理信息集团股份有限公司校园招聘简章 2026-05-26 中国冶金地质总局山东局（国冶山东局集团有限公司）与中国冶金地质总局昆明地质勘查院（国冶 ...",
+          "published_at": null,
+          "discovered_via": "前程无忧"
+        }
+      ],
+      "last_found": "2026-12-24"
+    },
+    {
+      "name": "中国安能建设集团有限公司",
+      "hits": [
+        {
+          "title": "中国安能集团2027最新招聘：入口+招聘岗位+报名条件",
+          "url": "https://www.gwy.com/gqzp/410026.html",
+          "snippet": "2027届毕业生求职季已自2026年暑期逐步铺开，中国安能集团作为国务院国资委直管、以自然灾害应急救援和工程建设为主责主业的央企，其2027最新招聘以校园实习生、直属子公司校招与工程局社会岗为多维载体。结合2026年5—7月官方及权威渠道动态，理清官网入口、在招项目与岗位条件，能帮助求职 ...",
+          "published_at": null,
+          "discovered_via": "中国石油大学就业网"
+        },
+        {
+          "title": "【校招】中国安能三局2027年校园招聘",
+          "url": "https://eb3.china-an.cn/sylm/rlzy/rczp/art/2026/art_0f29e7e3f597418691b1d1b7bb8527ad.html",
+          "snippet": "中国安能三局总部位于成都，在武汉、重庆、成都、西藏、新疆、西安等地设分子公司及自然灾害工程救援基地，主营应急救援服务、应急产业相关的产品及服务、基础设施建设、生态环境治理，承担工程项目投资建设运营和自然灾害抢险救援双重职能使命。 公司先后参与三峡工程、青藏铁路、西气东输、南水北调等跨世纪工程任务，圆满完成汶川抗震救灾、甘肃舟曲泥石流抢险、河南抗洪抢险、京津冀抗洪抢险等100余次重大抢险救援任务，多次荣获中国建筑工程鲁班奖、中国土木工程詹天佑奖等奖项，被评为“全国抗震救灾英雄集体”“国家级应急救援专业力量建设先进单位”等荣誉称号。",
+          "published_at": null,
+          "discovered_via": "国务院国资委招聘"
+        },
+        {
+          "title": "中国安能三局2027年校园招聘启动！武汉有岗 - 凤凰网",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9qRHpqQmgxNmM2dmUtWVE3WENMZ2VBdm1PQmFQTnR1OHlRTmxvYVplck9IRFA1d29VMm9McWxaM04zY3hlc1E1NXNoRW4?oc=5",
+          "snippet": "",
+          "published_at": null
+        },
+        {
+          "title": "中国安能三局2027年校园招聘启动！武汉有岗 - 凤凰网",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9jYWlXRmZfQmpDSWtONXMxNWlaTjZoWHJwY1dHLWFrVTc1aTFHMGtsUTJPdFl2dTRIYnBjbEtmdjZteDZ1NnI0Sg?oc=5",
+          "snippet": "",
+          "published_at": null
+        },
+        {
+          "title": "中国安能建设集团有限公司 2027届秋招｜招聘信息汇总",
           "url": "https://www.offerstar.cn/recruitment",
-          "snippet": "查类、安全环保类、法学审计类、文秘宣传类、行政保密类、财务金融类、贸易营销类、工程管理类、电子信息类全国国企校招尽快投递投递中国农业发展集团中国农业发展集团有限公司2027届校园招聘公告2027届11-03new管培生，作物分子育种研究岗，全基因组选择研究岗，大豆育种助理，销售，营销代表，科研助理，生产人员，技术研发员，智能化工程师，操作工，技术人",
+          "snippet": "尽快投递投递桃溪集团桃溪集团2027届校园招聘正式启动2027届10-29new新媒体类，运营类，销售类，职能类长沙电商跨境校招尽快投递投递中国安能集团第二工程局有限公司中国安能集团第二工程局有限公司2027年度校园招聘公告2027届10-29new项目工程技术岗,项目合同经营岗,项目安全管理岗,项目物资装备管理岗,项目财务管理岗,项目综合管理岗,",
           "published_at": null,
           "discovered_via": "2027届招聘聚合页",
           "evidence_level": "aggregate_nearby_text"
         },
         {
-          "title": "中国农业发展集团有限公司2027年校园招聘公告-国企-国央企正式-国家级机构-2026-中国农业发展集团有限公司-粉笔资讯",
-          "url": "https://www.fenbi.com/page/fenxiaozhaokaodetail/15/1480/470110984233984",
-          "snippet": "中国农业发展集团有限公司（简称中国农发集团）成立于2004年，是国务院国资委直接管理的大型综合性中央农业企业，现拥有成员企业300余家，其中上市公司3家（中牧股份600195.SH、农发种业600313.SH、中水渔业000798.SZ）。",
-          "published_at": "2026-11-02"
-        },
-        {
-          "title": "中国农业发展集团有限公司2027届校园招聘公告",
-          "url": "https://www.cnadc.com.cn/tzgg/20261029/40559.html",
-          "snippet": "中国政府网 国资委 农业农村部 人民网 中国农发集团采购供应链管理平台 联系电话：010-88067008 传真：010-88067017 监事会电话：88067509 邮箱：webmaster@cnadc.com.cn 地址：北京市西城区西单民丰胡同31号中水大厦 中国农业发展集团有限公司 版权所有 | 京ICP备11031804号-1",
+          "title": "人才招聘 - china-an.cn",
+          "url": "https://www.china-an.cn/rlzy/rczp/index.html",
+          "snippet": "央企offer来了！ 中国安能三局2027年校园招聘公告.",
           "published_at": null,
-          "discovered_via": "秋招网"
-        },
-        {
-          "title": "中国农业发展集团有限公司-通知公告",
-          "url": "https://en.cahic.com/tzgg/",
-          "snippet": "中国农业发展集团有限公司2027届校园招聘公告 2026-10-29 中国农业发展集团有限公司2026年度拟接收毕业生情况公示 2026-09-15 中国农业发展集团有限公司公开招聘公告 2026-08-20 中国农业发展集团有限公司关于发布2026年揭榜挂帅项目榜单的公告 2026-08-07",
-          "published_at": null,
-          "discovered_via": "新浪财经"
-        },
-        {
-          "title": "中国农业发展集团有限公司2027届校园招聘公告 - news.qq.com",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xcXdRZ19vdm04RDBqVDBBeElCbVlzdHBVYkFZaDR5U3ZaSXBIRjhfSW9xdVFnY2M2d2ZNQzkyaGR2aFFmeFBXWmU0eVVZTHl6NURCLVdR?oc=5",
-          "snippet": "",
-          "published_at": null
-        },
-        {
-          "title": "中国农业发展集团有限公司2027届校园招聘公告 - 中国农业发展集团有限公司",
-          "url": "https://en.cahic.com/tzgg/20261029/40559.html",
-          "snippet": "中国政府网 国资委 农业农村部 人民网 中国农发集团采购供应链管理平台 联系电话：010-88067008 传真：010-88067017 监事会电话：88067509 邮箱：webmaster@cnadc.com.cn 地址：北京市西城区西单民丰胡同31号中水大厦 中国农业发展集团有限公司 版权所有 | 京ICP备11031804号-1",
-          "published_at": null,
-          "discovered_via": "牛客27届秋招日程"
-        },
-        {
-          "title": "中国农业发展集团有限公司2027届校园招聘公告 - 中国农业发展集团有限公司",
-          "url": "https://cnadc.com.cn/tzgg/20261029/40559.html",
-          "snippet": "中国政府网 国资委 农业农村部 人民网 中国农发集团采购供应链管理平台 联系电话：010-88067008 传真：010-88067017 监事会电话：88067509 邮箱：webmaster@cnadc.com.cn 地址：北京市西城区西单民丰胡同31号中水大厦 中国农业发展集团有限公司 版权所有 | 京ICP备11031804号-1",
-          "published_at": null,
-          "discovered_via": "牛客27届秋招日程"
+          "discovered_via": "国务院国资委招聘"
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
+    },
+    {
+      "name": "中国国新控股有限责任公司",
+      "hits": [
+        {
+          "title": "中国国新控股有限责任公司2027届校园招聘 - 南开大学就业网",
+          "url": "https://career.nankai.edu.cn/correcruit/content/id/119561.html",
+          "snippet": "南开大学就业信息网2027届招聘信息",
+          "published_at": null,
+          "evidence_level": "university_listing",
+          "discovered_via": "南开大学就业信息网"
+        },
+        {
+          "title": "中国国新控股有限责任公司2027届校园招聘",
+          "url": "https://aeo.uibe.edu.cn/front/zph.jspa?tid=2094608036093018114",
+          "snippet": "“十五五”时期，中国国新锚定高质量发展主题，落实党中央、国务院决策部署，按照国务院国资委工作要求，坚定不移做强做优做大国有企业和国有资本，围绕“两个大局”、服务“国之大者”，谋划实施“1156”发展战略，探索完善“人才+科技+资本+文化”四 ...",
+          "published_at": "2026-11-23"
+        },
+        {
+          "title": "中国国新控股有限责任公司2027年校园招聘",
+          "url": "https://www.job.sjtu.edu.cn/career/xjhxx/view/245201778130423808",
+          "snippet": "中国国新控股有限责任公司（简称中国国新）成立于2010年12月，是国务院国资委监管的中央企业之一。 2016年初，公司被国务院国有企业改革领导小组确定为国有资本运营公司试点；2022年12月，正式由国有资本运营公司试点转入持续深化改革阶段。 面向未来，中国国新致力于打造成为具有全球视野的一流的综合性国有资本运营平台。...",
+          "published_at": null,
+          "discovered_via": "OfferStar校招信息"
+        }
+      ],
+      "last_found": "2026-12-24"
     },
     {
       "name": "腾讯控股有限公司",
@@ -6050,7 +6498,7 @@
           "published_at": null
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "网易 (杭州)网络有限公司",
@@ -6134,7 +6582,7 @@
           "evidence_level": "aggregate_nearby_text"
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "京东集团",
@@ -6210,77 +6658,7 @@
           "evidence_level": "aggregate_nearby_text"
         }
       ],
-      "last_found": "2026-12-23"
-    },
-    {
-      "name": "顺丰控股股份有限公司",
-      "hits": [
-        {
-          "title": "顺丰科技有限公司2027届秋季校园招聘全面启动 - 南开大学就业网",
-          "url": "https://career.nankai.edu.cn/correcruit/content/id/119482.html",
-          "snippet": "南开大学就业信息网2027届招聘信息",
-          "published_at": null,
-          "evidence_level": "university_listing",
-          "discovered_via": "南开大学就业信息网"
-        },
-        {
-          "title": "一起奔赴“晖”光四射的未来——顺新晖2027届校园招聘 一起奔赴“晖”光四射的未来——顺新晖2027届校园招聘一、公司简介顺新晖是中国领先的冷链及供应链公司，是顺丰控股冷... 2026/09/07 711",
-          "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SXUXSVW",
-          "snippet": "待正文核验，不凭列表确认启动",
-          "published_at": null,
-          "evidence_level": "article_discovery",
-          "discovered_via": "广州大学公开招聘档案"
-        },
-        {
-          "title": "顺丰控股股份有限公司 2027届秋招｜招聘信息汇总",
-          "url": "https://mnowpick.nowcoder.com/m/school/schedule",
-          "snippet": "题库专项练习公司真题笔试公司真题面试在线编程面试面试经验ai模拟面试简历求职学习基础学习课实战项目课求职辅导课专栏&文章竞赛招银网络华为蚂蚁顺丰建信金科恒生电子工银科技工银建信荣耀招银网络搜索猜你想搜招银网络华为蚂蚁顺丰建信金科恒生电子工银科技工银建信荣耀校招日程联想携程27届秋招保融科技巨人网络我要招人发布职位发布职位、邀约牛人更多企业解决方案a",
-          "published_at": null,
-          "discovered_via": "2027届招聘聚合页",
-          "evidence_level": "aggregate_nearby_text"
-        },
-        {
-          "title": "顺丰集团2027届秋招启动！",
-          "url": "https://career.cup.edu.cn/campus/view/id/460731",
-          "snippet": "待正文核验，不凭列表确认启动",
-          "published_at": null,
-          "evidence_level": "article_discovery",
-          "discovered_via": "中国石油大学公开招聘档案"
-        },
-        {
-          "title": "顺丰集团2027届秋招启动！长沙易招招网络科技有限公司",
-          "url": "https://career.cup.edu.cn/job/view/id/622957",
-          "snippet": "待正文核验，不凭列表确认启动",
-          "published_at": null,
-          "evidence_level": "article_discovery",
-          "discovered_via": "中国石油大学公开招聘档案"
-        },
-        {
-          "title": "顺丰控股股份有限公司 2027届秋招｜招聘信息汇总",
-          "url": "https://www.mianlingai.com/jobs/",
-          "snippet": "0月19日10月24日登录后投递贝壳知名互联网研发工程师成都2027届秋招j72947成都校园招聘校招10月22日10月24日登录后投递江西顺丰速运有限公司世界500强国际运营管理储备南昌未公布校招10月23日10月24日登录后投递深圳虾皮信息科技知名互联网实习aigc策略产品实习生-bj北京未公布实习10月21日10月24日登录后投递德州仪器世界",
-          "published_at": null,
-          "discovered_via": "2027届招聘聚合页",
-          "evidence_level": "aggregate_nearby_text"
-        },
-        {
-          "title": "顺丰控股股份有限公司 2027届秋招｜招聘信息汇总",
-          "url": "https://www.offerstar.cn/recruitment",
-          "snippet": "集团兰石集团2027届校园招聘公告2027届10-28new产品研发设计,产品设计,产品工艺,产品订货上海青岛+7国企制造业校招尽快投递投递顺丰顺丰集团2027届fmp财务管培生项目启动2027届10-28newfmp财务管培生全国物流/供应链校招尽快投递投递厦门欧斯拓科技有限公司厦钨欧斯拓2027校园招聘行程2027届10-28new研发储干材料",
-          "published_at": null,
-          "discovered_via": "2027届招聘聚合页",
-          "evidence_level": "aggregate_nearby_text"
-        },
-        {
-          "title": "顺丰控股股份有限公司 2027届秋招｜招聘信息汇总",
-          "url": "https://www.gankinterview.cn/campus",
-          "snippet": "事管理、航海技术、国际贸易、物流管理、英语、海商法、国际经济法青岛27届秋招27届2026-11-23招满即止公告链接前往投递加入投递进展表顺丰集团-imt国际管培生计划民企交通/物流imt国际管培生计划：至少需具备英语、德语、法语、阿拉伯语、俄语、哈萨克语、西班牙语、匈牙利语、意大利语、泰语、越南语、马来语、日语、韩语等其中一种语言能力。深圳27",
-          "published_at": null,
-          "discovered_via": "2027届招聘聚合页",
-          "evidence_level": "aggregate_nearby_text"
-        }
-      ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "携程集团有限公司",
@@ -6348,7 +6726,7 @@
           "evidence_level": "aggregate_nearby_text"
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "国家电网有限公司",
@@ -6436,7 +6814,7 @@
           "evidence_level": "aggregate_nearby_text"
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "国轩高科股份有限公司",
@@ -6482,7 +6860,7 @@
           "discovered_via": "南开大学公开招聘档案"
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "中国保利集团有限公司",
@@ -6560,7 +6938,7 @@
           "discovered_via": "南开大学公开招聘档案"
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "远景能源有限公司",
@@ -6620,7 +6998,7 @@
           "evidence_level": "aggregate_nearby_text"
         }
       ],
-      "last_found": "2026-12-23"
+      "last_found": "2026-12-24"
     },
     {
       "name": "中国电力建设集团有限公司",
@@ -6746,54 +7124,316 @@
           "evidence_level": "aggregate_nearby_text"
         }
       ],
+      "last_found": "2026-12-24"
+    },
+    {
+      "name": "中国储备粮管理集团有限公司",
+      "hits": [
+        {
+          "title": "中国储备粮管理集团有限公司2027年度校园招聘公告",
+          "url": "https://aiqicha.baidu.com/details/ugknowledge?id=0f27d674fb4607099e4e65aec53ec3cd",
+          "snippet": "企业性质不同： 中储粮（中国储备粮管理集团有限公司）是国务院直接管理的国有重要骨干央企，核心使命是“守住大国粮仓、保障粮食安全”； 中粮集团（中粮集团有限公司）是多元化中央企业，业务涵盖食品、粮油、地产等多个领域 。",
+          "published_at": "2026-10-10"
+        },
+        {
+          "title": "【招聘】中国储备粮管理集团有限公司2027年度校园招聘 - 潮新闻客户端",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE83RER6MnBpVWkteFNSNTJHdDRrTTdhQzdXcFlwVkJLLVg0QU4zX1JseXBLbFFUOXpQNFdSbHJ4aTJsNUwzMU52WGlOV3g3ZFE2em94U29QUzdFbjdBaWZUY3JtTE84eUFMbHo4X3Z5c1JRUWs?oc=5",
+          "snippet": "",
+          "published_at": null
+        },
+        {
+          "title": "2027年中国储备粮管理集团有限公司校园招聘公告_山东中公教育网",
+          "url": "https://sd.offcn.com/html/2026/10/601558.html",
+          "snippet": "中国储备粮管理集团有限公司是经国务院批准组建的涉及国家粮食安全和国民经济命脉的公益类国有大型骨干企业，实行集团-分 (子)公司-直属库三级架构。目前下设24家分公司、11家二级专业子公司和1家控股公司，人员、机构和业务覆盖全国31个省、自治区、直辖市。1招聘对象本...",
+          "published_at": "2026-10-31"
+        },
+        {
+          "title": "雄安有岗！中国储备粮管理集团有限公司2027年度校园招聘开启 - 新浪网",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM1VfaE80UFlzZnpSYTBxYXAzQl83YXV1eXV3d3pna25QcUtKNmpvNW82SDA5bG5mU1BDWVJWdUFmbV9SMDU5R0JfY0VVa2JZMzNUcndnYnBtalZPQV9fcHJIUFdOYkV0TGtvOHhrRUFHaWN5S2tHWXdVRGFaVzB3bDkyZUVvNWRlVnBCWEN1MHhPaS1Dam1QZA?oc=5",
+          "snippet": "",
+          "published_at": null
+        },
+        {
+          "title": "中国储备粮管理集团招聘平台 - sinograin2027.iguopin.com",
+          "url": "https://sinograin2027.iguopin.com/notice",
+          "snippet": "中国储备粮管理集团有限公司 2027年度校园招聘公告 中国储备粮管理集团有限公司是经国务院批准组建的涉及国家粮食安全和国民经济命脉的公益类国有大型骨干企业，实行集团-分（子）公司-直属库“三级架构”。",
+          "published_at": null,
+          "discovered_via": "国家电网人才招聘"
+        },
+        {
+          "title": "【招聘】中国储备粮管理集团有限公司2027年度校园招聘 - 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcDZKSkg0VThiNWtoTE1xTnF6bndYQWJMNDZoNlpubVBnbnZmdDBZTTd3YkdSbVQ5YVdSVjZrajlaWFl1ZERWel9OS0F4N1J0MlliM3ZCQ0VKcU9TMHhacXEybHMxQ3F2SmdEazNJUEc2UERNOXpfUkl3cFFxb1VINUJEQkdVN0U?oc=5",
+          "snippet": "",
+          "published_at": null
+        },
+        {
+          "title": "雄安有岗！中国储备粮管理集团有限公司2027年度校园招聘开启 - 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SNkxRY1o0aGNiS0NmYnNfRExZTTdfUnJvTXN6V0pRNDlYUEVDcG1OQWJUbm9CNXd0Z0V3TnJtM21lNzB5S2x1d3Q5SGRPbmFiSm0wamZIUEJBR2pCeFdMcVpJSEJfMGVGaHRIY3pYX2VKbE9FTEE?oc=5",
+          "snippet": "",
+          "published_at": null
+        },
+        {
+          "title": "中储粮2027校招公告及报名入口https://sinograin2027.iguopin.com",
+          "url": "https://sa.offcn.com/html/2026/10/403121.html",
+          "snippet": "《2027年中国储备粮管理集团校园招聘公告》已发布，招聘官网：https://sinograin2027.iguopin.com。报名时间：2026年10月30日至2026年11 ...",
+          "published_at": null,
+          "discovered_via": "国家电网人才招聘"
+        },
+        {
+          "title": "浙江国企招聘-中国储备粮管理集团有限公司2027年度校园招聘公告",
+          "url": "https://zj.offcn.com/html/2026/11/499318.html",
+          "snippet": "中国储备粮管理集团有限公司是经国务院批准组建的涉及国家粮食安全和国民经济命脉的公益类国有大型骨干企业，实行集团-分（子）公司-直属库三级架构。目前下设24家分公司、11家二级专业子公司和1家控股公司，人员、机构和业务覆盖全国31个省、自治区、直辖市。一、招聘对象本次招聘面向 ...",
+          "published_at": null,
+          "discovered_via": "国家电网人才招聘"
+        },
+        {
+          "title": "中国储备粮管理集团有限公司2027年度校园招聘 - 凤凰网",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE92aW1Gb2YxR0tvYVg2Mkc0NkxFMHZjWHJIMkNVWjlpMzRMdGxreGxpMXZTRzNnWDVQYW0wMHdTVUFJd3dyS3hRbGZkX2k?oc=5",
+          "snippet": "",
+          "published_at": null
+        },
+        {
+          "title": "【招聘】中国储备粮管理集团有限公司2027年度校园招聘 - 凤凰网",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1mSTluaTdhU09zbHJlSVZURWRLaEptQy1SWHJrMDF4RGtjalZ0ejQzYVJtWnFjdW1jQWxoaUFXNFd5bXJacDM5T25MSm8?oc=5",
+          "snippet": "",
+          "published_at": null
+        },
+        {
+          "title": "中国储备粮管理集团有限公司2027年度校园招聘公告 - 中安在线",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTS1d1OXNlcXd5dVlVcUdBNWduVVdVMmY2WGlQNDA1ZWFjZjZPLXVmVXVHbV9SVkotQjBVbF9kWnEtSXZDSHNWOHZDZzJ6enY4WkRZS0FzU2tOd2JOQXZackFn?oc=5",
+          "snippet": "",
+          "published_at": null
+        }
+      ],
       "last_found": "2026-12-23"
     },
     {
-      "name": "宁德时代新能源科技股份有限公司",
+      "name": "华润（集团）有限公司",
       "hits": [
         {
-          "title": "张江高等研究院举办宁德时代校园招聘专场宣讲会暨2027届毕业生就业启动大会 - 上海交通大学 新闻网",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FX0hydTFoQW5uSG92Vkx1MVBlQ3VnWWF5VENFdFQ5YjlTdGNsejdhLWdYWnlRcmRBYWV3eDJ3aEpkZGpJdko2NGRLcFVidVBRbVU3aUpXVm5YejAxanhB?oc=5",
+          "title": "华润2027校园招聘官网：https://runjob.crc.com.cn/ - 高顿央国企招聘",
+          "url": "https://www.gwy.com/gqzp/410238.html",
+          "snippet": "华润集团为国务院直管央企，业务覆盖大消费、综合能源、城市运营、大健康、产业金融、科技新兴六大板块，每年分秋招、春招两批开展全国校园招聘。 华润2027校园招聘官网便是https://runjob.crc.com.cn/，唯一的报名入口，关于报名条件已经备好，一起看看吧。",
+          "published_at": null,
+          "discovered_via": "猎聘"
+        },
+        {
+          "title": "华润置地2027届校园招聘简章",
+          "url": "https://job.hust.edu.cn/zpinfo1/2446915.htm",
+          "snippet": "待正文核验，不凭列表确认启动",
+          "published_at": null,
+          "evidence_level": "article_discovery",
+          "discovered_via": "华中科技大学公开招聘档案"
+        },
+        {
+          "title": "华润置地2027届校园招聘简章",
+          "url": "https://job.hust.edu.cn/zpinfo1/2431921.htm",
+          "snippet": "待正文核验，不凭列表确认启动",
+          "published_at": null,
+          "evidence_level": "article_discovery",
+          "discovered_via": "华中科技大学公开招聘档案"
+        },
+        {
+          "title": "华润万象商业2027届秋季校招招聘简章 华润万象生活（股份代号：01209.HK）作为世界500强企业华润集团旗下战略业务单元华润置地的成员公司，是中国领... 2026/09/03 864",
+          "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SVUXSVS",
+          "snippet": "待正文核验，不凭列表确认启动",
+          "published_at": null,
+          "evidence_level": "article_discovery",
+          "discovered_via": "广州大学公开招聘档案"
+        },
+        {
+          "title": "华润（集团）有限公司 2027届秋招｜招聘信息汇总",
+          "url": "https://www.yingjiesheng.com/",
+          "snippet": "邮箱全国请选择热门城市北京上海广州深圳南京武汉成都天津杭州苏州济南大连重庆青岛福州厦门西安更多中电见习工程师计划中国信保2027校招主推企业华润电力27届校园招聘中际旭创全球校园招聘海澜集团2027校园招聘渤海银行股份有限公司新城控股集团股份有限公司红星美凯龙家居集团股份有限公司朗致集团人才招募汇丰银行管培生计划科思创中国2027校园招聘华夏银行2",
+          "published_at": null,
+          "discovered_via": "2027届招聘聚合页",
+          "evidence_level": "aggregate_nearby_text"
+        },
+        {
+          "title": "华润置地2027届校园招聘简章-华润置地控股有限公司",
+          "url": "https://career.nankai.edu.cn/correcruit/content/id/118029.html",
+          "snippet": "华润置地有限公司（简称：华润置地，股票代码：01109.HK）是华润（集团）有限公司城市建设运营板块的旗舰业务单元，于 1994 年改组成立，1996 年在香港联合交易所上市，2010 年被纳入香港恒生指数成份股，是国务院国资委确立的国有企业公司治理示范企业。",
+          "published_at": "2026-12-02"
+        },
+        {
+          "title": "华润集团2027届校园招聘简章",
+          "url": "https://job.hust.edu.cn/zpinfo1/2464160.htm",
+          "snippet": "待正文核验，不凭列表确认启动",
+          "published_at": null,
+          "evidence_level": "article_discovery",
+          "discovered_via": "华中科技大学公开招聘档案"
+        },
+        {
+          "title": "华润集团2027届校园招聘正式启动 - QQ News",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HOV90MzAyNFVNSnUyVDNBUUo0eDF5dTR1R0JZTmRkT0NRbzlyd254WDFFbnNtYmM1dDNPNFJMeDFxTUFPSHhfYUdGbDlnSFhxdHNIb3Vn?oc=5",
+          "snippet": "",
+          "published_at": null
+        }
+      ],
+      "last_found": "2026-12-23"
+    },
+    {
+      "name": "中国农业发展集团有限公司",
+      "hits": [
+        {
+          "title": "中国农业发展银行2027年度校园招聘公告 - 南开大学就业网",
+          "url": "https://career.nankai.edu.cn/correcruit/content/id/119483.html",
+          "snippet": "南开大学就业信息网2027届招聘信息",
+          "published_at": null,
+          "evidence_level": "university_listing",
+          "discovered_via": "南开大学就业信息网"
+        },
+        {
+          "title": "中国农业发展银行2027届秋招公告解读：11月初笔试考什么",
+          "url": "https://www.yhks.cn/y.php/a/16687",
+          "snippet": "中国农业发展银行2027届秋招公告解读：11月初笔试考什么",
+          "published_at": null,
+          "discovered_via": "招聘平台文章链接",
+          "evidence_level": "article_link"
+        },
+        {
+          "title": "中国农业发展集团有限公司2027年校园招聘公告-国企-国央企正式-国家级机构-2026-中国农业发展集团有限公司-粉笔资讯",
+          "url": "https://www.fenbi.com/page/exam-information-detail/470110984233984",
+          "snippet": "中国农业发展集团有限公司（简称中国农发集团）成立于2004年，是国务院国资委直接管理的大型综合性中央农业企业，现拥有成员企业300余家，其中上市公司3家（中牧股份600195.SH、农发种业600313.SH、中水渔业000798.SZ）。",
+          "published_at": null,
+          "discovered_via": "智联招聘"
+        },
+        {
+          "title": "中国农业发展集团有限公司2027届校园招聘公告：150个岗位、14家二级企业、专业需求与应聘流程_HI简历",
+          "url": "https://hicv.cn/xiaozhao/china-agri-development-2027-campus-beijing-20035-602d3b",
+          "snippet": "中国农业发展集团有限公司（中国农发集团）是国务院国资委直接管理的大型综合性中央农业企业，2027届校园招聘设置150个岗位，覆盖14家二级企业、130+子分公司，岗位类别包括经营管理类、科技类、技能类、党建类，流程为注册报名、资格审查、笔试、面试 ...",
+          "published_at": "2026-11-10"
+        },
+        {
+          "title": "中国农业发展集团有限公司2027届校园招聘公告",
+          "url": "https://m.jingjia.org/index.php?m=index&c=index&a=show&id=548684",
+          "snippet": "中国农业发展集团有限公司 (简称中国农发集团)成立于2004年，是国务院国资委直接管理的大型综合性中央农业企业，现拥有成员企业300余家，其中上市公司3家 (中牧股份600195.SH、农发种业600313.SH、中水渔业000798.SZ)。主营业务涉及农业、渔业、畜牧业、农机、农产品贸易等领域，在世界30多个国家 ...",
+          "published_at": "2026-11-09"
+        },
+        {
+          "title": "农发集团2027届校园招录计划发布！央企岗位，应届生别错过 正在准备秋招的同学们，又一家优质央企开启校园招录，中国农业发展集团2027届校招 ...",
+          "url": "https://www.toutiao.com/w/1877089443512332/",
+          "snippet": "央企岗位，应届生别错过 正在准备秋招的同学们，又一家优质央企开启校园招录，中国农业发展集团2027届校招计划正式出炉，面向2027届应届毕业生开放大量岗位，涵盖多个专业大类，福利体系完善，是秋招里值得重点投递的优质机会。",
+          "published_at": null,
+          "discovered_via": "智联招聘"
+        },
+        {
+          "title": "中国农业发展集团有限公司 2027届秋招｜招聘信息汇总",
+          "url": "https://www.offerstar.cn/recruitment",
+          "snippet": "查类、安全环保类、法学审计类、文秘宣传类、行政保密类、财务金融类、贸易营销类、工程管理类、电子信息类全国国企校招尽快投递投递中国农业发展集团中国农业发展集团有限公司2027届校园招聘公告2027届11-03new管培生，作物分子育种研究岗，全基因组选择研究岗，大豆育种助理，销售，营销代表，科研助理，生产人员，技术研发员，智能化工程师，操作工，技术人",
+          "published_at": null,
+          "discovered_via": "2027届招聘聚合页",
+          "evidence_level": "aggregate_nearby_text"
+        },
+        {
+          "title": "中国农业发展集团有限公司2027年校园招聘公告-国企-国央企正式-国家级机构-2026-中国农业发展集团有限公司-粉笔资讯",
+          "url": "https://www.fenbi.com/page/fenxiaozhaokaodetail/15/1480/470110984233984",
+          "snippet": "中国农业发展集团有限公司（简称中国农发集团）成立于2004年，是国务院国资委直接管理的大型综合性中央农业企业，现拥有成员企业300余家，其中上市公司3家（中牧股份600195.SH、农发种业600313.SH、中水渔业000798.SZ）。",
+          "published_at": "2026-11-02"
+        },
+        {
+          "title": "中国农业发展集团有限公司2027届校园招聘公告",
+          "url": "https://www.cnadc.com.cn/tzgg/20261029/40559.html",
+          "snippet": "中国政府网 国资委 农业农村部 人民网 中国农发集团采购供应链管理平台 联系电话：010-88067008 传真：010-88067017 监事会电话：88067509 邮箱：webmaster@cnadc.com.cn 地址：北京市西城区西单民丰胡同31号中水大厦 中国农业发展集团有限公司 版权所有 | 京ICP备11031804号-1",
+          "published_at": null,
+          "discovered_via": "秋招网"
+        },
+        {
+          "title": "中国农业发展集团有限公司-通知公告",
+          "url": "https://en.cahic.com/tzgg/",
+          "snippet": "中国农业发展集团有限公司2027届校园招聘公告 2026-10-29 中国农业发展集团有限公司2026年度拟接收毕业生情况公示 2026-09-15 中国农业发展集团有限公司公开招聘公告 2026-08-20 中国农业发展集团有限公司关于发布2026年揭榜挂帅项目榜单的公告 2026-08-07",
+          "published_at": null,
+          "discovered_via": "新浪财经"
+        },
+        {
+          "title": "中国农业发展集团有限公司2027届校园招聘公告 - news.qq.com",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xcXdRZ19vdm04RDBqVDBBeElCbVlzdHBVYkFZaDR5U3ZaSXBIRjhfSW9xdVFnY2M2d2ZNQzkyaGR2aFFmeFBXWmU0eVVZTHl6NURCLVdR?oc=5",
           "snippet": "",
           "published_at": null
         },
         {
-          "title": "【宁德时代子公司】苏州时代新安27届校招",
-          "url": "https://job.hust.edu.cn/zpinfo1/2432382.htm",
+          "title": "中国农业发展集团有限公司2027届校园招聘公告 - 中国农业发展集团有限公司",
+          "url": "https://en.cahic.com/tzgg/20261029/40559.html",
+          "snippet": "中国政府网 国资委 农业农村部 人民网 中国农发集团采购供应链管理平台 联系电话：010-88067008 传真：010-88067017 监事会电话：88067509 邮箱：webmaster@cnadc.com.cn 地址：北京市西城区西单民丰胡同31号中水大厦 中国农业发展集团有限公司 版权所有 | 京ICP备11031804号-1",
+          "published_at": null,
+          "discovered_via": "牛客27届秋招日程"
+        },
+        {
+          "title": "中国农业发展集团有限公司2027届校园招聘公告 - 中国农业发展集团有限公司",
+          "url": "https://cnadc.com.cn/tzgg/20261029/40559.html",
+          "snippet": "中国政府网 国资委 农业农村部 人民网 中国农发集团采购供应链管理平台 联系电话：010-88067008 传真：010-88067017 监事会电话：88067509 邮箱：webmaster@cnadc.com.cn 地址：北京市西城区西单民丰胡同31号中水大厦 中国农业发展集团有限公司 版权所有 | 京ICP备11031804号-1",
+          "published_at": null,
+          "discovered_via": "牛客27届秋招日程"
+        }
+      ],
+      "last_found": "2026-12-23"
+    },
+    {
+      "name": "顺丰控股股份有限公司",
+      "hits": [
+        {
+          "title": "顺丰科技有限公司2027届秋季校园招聘全面启动 - 南开大学就业网",
+          "url": "https://career.nankai.edu.cn/correcruit/content/id/119482.html",
+          "snippet": "南开大学就业信息网2027届招聘信息",
+          "published_at": null,
+          "evidence_level": "university_listing",
+          "discovered_via": "南开大学就业信息网"
+        },
+        {
+          "title": "一起奔赴“晖”光四射的未来——顺新晖2027届校园招聘 一起奔赴“晖”光四射的未来——顺新晖2027届校园招聘一、公司简介顺新晖是中国领先的冷链及供应链公司，是顺丰控股冷... 2026/09/07 711",
+          "url": "https://jy.gzhu.edu.cn/web/Index/jobs-brief-detail?id=SXUXSVW",
           "snippet": "待正文核验，不凭列表确认启动",
           "published_at": null,
           "evidence_level": "article_discovery",
-          "discovered_via": "华中科技大学公开招聘档案"
+          "discovered_via": "广州大学公开招聘档案"
         },
         {
-          "title": "宁德时代2027届全球校园招聘正式启动 ——让时代，因我不同",
-          "url": "https://job.hust.edu.cn/zpinfo1/2407371.htm",
+          "title": "顺丰控股股份有限公司 2027届秋招｜招聘信息汇总",
+          "url": "https://mnowpick.nowcoder.com/m/school/schedule",
+          "snippet": "题库专项练习公司真题笔试公司真题面试在线编程面试面试经验ai模拟面试简历求职学习基础学习课实战项目课求职辅导课专栏&文章竞赛招银网络华为蚂蚁顺丰建信金科恒生电子工银科技工银建信荣耀招银网络搜索猜你想搜招银网络华为蚂蚁顺丰建信金科恒生电子工银科技工银建信荣耀校招日程联想携程27届秋招保融科技巨人网络我要招人发布职位发布职位、邀约牛人更多企业解决方案a",
+          "published_at": null,
+          "discovered_via": "2027届招聘聚合页",
+          "evidence_level": "aggregate_nearby_text"
+        },
+        {
+          "title": "顺丰集团2027届秋招启动！",
+          "url": "https://career.cup.edu.cn/campus/view/id/460731",
           "snippet": "待正文核验，不凭列表确认启动",
           "published_at": null,
           "evidence_level": "article_discovery",
-          "discovered_via": "华中科技大学公开招聘档案"
+          "discovered_via": "中国石油大学公开招聘档案"
         },
         {
-          "title": "宁德时代新能源科技股份有限公司 2027届秋招｜招聘信息汇总",
+          "title": "顺丰集团2027届秋招启动！长沙易招招网络科技有限公司",
+          "url": "https://career.cup.edu.cn/job/view/id/622957",
+          "snippet": "待正文核验，不凭列表确认启动",
+          "published_at": null,
+          "evidence_level": "article_discovery",
+          "discovered_via": "中国石油大学公开招聘档案"
+        },
+        {
+          "title": "顺丰控股股份有限公司 2027届秋招｜招聘信息汇总",
           "url": "https://www.mianlingai.com/jobs/",
-          "snippet": "10日10月11日登录后投递长江存储半导体大厂博士后异构集成芯片系统热管理方向j14815武汉校园招聘校招10月10日10月11日登录后投递宁德时代世界500强规划和发展分析师蕉城区未公布校招10月8日10月11日登录后投递蔚来新势力车企校招-安全体验研发工程师安全感与交互安全上海2027届校园招聘-正式批校招10月8日10月11日登录后投递得物独",
+          "snippet": "0月19日10月24日登录后投递贝壳知名互联网研发工程师成都2027届秋招j72947成都校园招聘校招10月22日10月24日登录后投递江西顺丰速运有限公司世界500强国际运营管理储备南昌未公布校招10月23日10月24日登录后投递深圳虾皮信息科技知名互联网实习aigc策略产品实习生-bj北京未公布实习10月21日10月24日登录后投递德州仪器世界",
           "published_at": null,
           "discovered_via": "2027届招聘聚合页",
           "evidence_level": "aggregate_nearby_text"
         },
         {
-          "title": "宁德时代新能源科技股份有限公司 2027届秋招｜招聘信息汇总",
+          "title": "顺丰控股股份有限公司 2027届秋招｜招聘信息汇总",
+          "url": "https://www.offerstar.cn/recruitment",
+          "snippet": "集团兰石集团2027届校园招聘公告2027届10-28new产品研发设计,产品设计,产品工艺,产品订货上海青岛+7国企制造业校招尽快投递投递顺丰顺丰集团2027届fmp财务管培生项目启动2027届10-28newfmp财务管培生全国物流/供应链校招尽快投递投递厦门欧斯拓科技有限公司厦钨欧斯拓2027校园招聘行程2027届10-28new研发储干材料",
+          "published_at": null,
+          "discovered_via": "2027届招聘聚合页",
+          "evidence_level": "aggregate_nearby_text"
+        },
+        {
+          "title": "顺丰控股股份有限公司 2027届秋招｜招聘信息汇总",
           "url": "https://www.gankinterview.cn/campus",
-          "snippet": "械/自动化方向、行政/人力/财经、校级优秀干部上海济南济宁马来西亚27届秋招27届2026-11-30招满即止公告链接前往投递加入投递进展表宁德时代-研发类&计算机与ai类专场民企能源/化工高级通用人工智能算法研发工程师大模型方向、高级模型数据研发工程师、ai基础设施工程师、ai新能源场景应用研发工程师、材料工程开发工程师、光伏量产组件工艺工程师、",
+          "snippet": "事管理、航海技术、国际贸易、物流管理、英语、海商法、国际经济法青岛27届秋招27届2026-11-23招满即止公告链接前往投递加入投递进展表顺丰集团-imt国际管培生计划民企交通/物流imt国际管培生计划：至少需具备英语、德语、法语、阿拉伯语、俄语、哈萨克语、西班牙语、匈牙利语、意大利语、泰语、越南语、马来语、日语、韩语等其中一种语言能力。深圳27",
           "published_at": null,
           "discovered_via": "2027届招聘聚合页",
           "evidence_level": "aggregate_nearby_text"
-        },
-        {
-          "title": "宁德时代2027届专业技术人才校园招聘正式启动！ - QQ News",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBOcXNKM293bThPS3kzdVJ5QklabGd3RmJCQ3hoWHNvWWxtSmI5SVZ0cXpwN1lzQnpnb3l4ZDZFN2V3NUY4Tk1LMGhlX1dqZzVzdTEzeHhn?oc=5",
-          "snippet": "",
-          "published_at": null
         }
       ],
       "last_found": "2026-12-23"
@@ -7380,82 +8020,6 @@
         {
           "title": "吉利控股集团2027届毕业生秋招宣讲会在我校举行 - 中国农业大学新闻网",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBZcUJLWWsyQ1dYMk0zZXVNZXBUaHQ4eVVpTmtCamtDd0JTUVRDdU4tbkEySnVSMnhhYVBHX1EzYVlYQ1NQN2xkaXI2eHlqRW5QSTc5RFRtQjZuUWlPRmdPOUNJbGdyaVB4Q3A2dV8xZEs4TWM?oc=5",
-          "snippet": "",
-          "published_at": null
-        }
-      ],
-      "last_found": "2026-12-23"
-    },
-    {
-      "name": "比亚迪股份有限公司",
-      "hits": [
-        {
-          "title": "比亚迪启动2027届校园招聘：业务板块包括汽车动力总成、半导体等，工作地点境内有深圳、西安、上海、长沙等，境外有越南、泰国等 - 新浪财经",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOUQ0VXlBakVpMDNINnBHdGRCVXFxTngyOXJLcTBFZmY2ZE11MjE2ZXBCcEpwVlJUUzd4RW8tX2hsQjR3dzRVTHpEUGZZQTQ3YjU2NDJZLXprVmVjRWhmUk1pYjJDYk9zYXNVbk5DRGtQZkhhd2FsZkV2d1l0S2lMbWQ2Q2M?oc=5",
-          "snippet": "",
-          "published_at": null
-        },
-        {
-          "title": "寻找爱“迪”生——比亚迪2027届秋季校园招聘简章",
-          "url": "https://job.hust.edu.cn/zpinfo1/2407378.htm",
-          "snippet": "待正文核验，不凭列表确认启动",
-          "published_at": null,
-          "evidence_level": "article_discovery",
-          "discovered_via": "华中科技大学公开招聘档案"
-        },
-        {
-          "title": "「武汉校招」比亚迪2027届全球校园招聘！ - 有驾",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1zd2NRZnNXcEpZd3d5OExNRzRrV3V2czAxQjJrc01xQjJWLU1zcVplZklXTUZuOFp5czE5TVR1d2JVclg0WEYwQWlZcHZZNTVpOGZGUUxyaVAxMV9yaWJKQ192TQ?oc=5",
-          "snippet": "",
-          "published_at": null
-        },
-        {
-          "title": "比亚迪集团在我校举行2027届毕业生秋招宣讲会 - 中国农业大学新闻网",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5tdlFoLU9jaTBJYkdJWkpsUkxNUmlySjRKZVkxZ1RpS1pyRzdEMVpIZWwzV3BnSEFTQzF4LUgxOU1CRWJ4UF8tTGdhSE40SDUtNHlLVVRIeDYzN2pJellMUnBBSFVTbnZiN3QtWllrMU9wQ1k?oc=5",
-          "snippet": "",
-          "published_at": null
-        },
-        {
-          "title": "比亚迪启动2027届校园招聘：业务板块包括汽车动力总成、半导体等，工作地点境内有深圳、西安、上海、长沙等，境外有越南、泰国等 - 新浪财经",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBubnB0QUx6V2FvajFGZ0U1WXVDRlZuRjgzVzZtV2U5YW94eUNTQm9jUFNoNHByM3k2LVV6andQVVNZNmM5R2FUN3BLMTcxMUI1ZlV4eTVmUWI1cDZ3cTJoTEVWY2RDTmFadmhCSThQUWtGZ0hpdFE?oc=5",
-          "snippet": "",
-          "published_at": null
-        },
-        {
-          "title": "比亚迪股份有限公司 2027届秋招｜招聘信息汇总",
-          "url": "https://www.gankinterview.cn/campus",
-          "snippet": "类、职能类、采购/供应链/质量类、国际业务类杭州、上海、重庆、嘉兴27届秋招27届2026-11-16招满即止公告链接前往投递加入投递进展表比亚迪-商用车研究院专场民企汽车/智能驾驶机械类电气类材料类自动化类力学类计算机类设计学类统计学类深圳杭州淮安27届秋招27届2026-11-16招满即止公告链接前往投递加入投递进展表比亚迪-汽车售后团队专场民",
-          "published_at": null,
-          "discovered_via": "2027届招聘聚合页",
-          "evidence_level": "aggregate_nearby_text"
-        },
-        {
-          "title": "「武汉校招」比亚迪2027届全球校园招聘！ - 有驾",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1TVkhWQjUtZXh0eGJIbTZKUlpydWdQbjFQRThSWFBKalFCRmJiRUhnN2p3Ny1ZUnJGbXpER01YVHQ5blBlRzlIV2lYVzRfbGpaaHRQdWU2eldLLVMw?oc=5",
-          "snippet": "",
-          "published_at": null
-        },
-        {
-          "title": "比亚迪启动2027届校园招聘：业务板块包括汽车动力总成、半导体等，工作地点境内有深圳、西安、上海、长沙等，境外有越南、泰国等 - 新浪财经",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TMmtFbklNc19KOVVCVkNHM2EwTGRpcW5zQlM5THFBWWU4R2IxQjJPY3VWbG1sSVJhRDJISlVwVmxvV3loaGp5SFJHSy05VnZfM1d2RUxtVmNvY044REFWelRQYjNTRnJiV2d2YjF3RTZwendoWWc?oc=5",
-          "snippet": "",
-          "published_at": null
-        },
-        {
-          "title": "校招 | 比亚迪2027届全球校园招聘启动 - 新浪网",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1CSUNydU9nWXJPODQycTFTanpXTkNOYVpDSnViOHlDZExOVnI2RVRoN2lYYlpKZ2pyZllwM2RHN1UzTnlwTWUyTG42LU5SR0tRZFZrNWJCVGtLdE5TblNRNnoxNkpFQ21aUVBYd0dfaWVJZw?oc=5",
-          "snippet": "",
-          "published_at": null
-        },
-        {
-          "title": "校招 | 比亚迪2027届全球校园招聘启动 - 新浪财经",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wZ1FnbFNRSjQwaDUyc2hCLTNSNUJjX3NVSTlkR0hWNllBRzFWOF9mZmRsQVMzT0NwdUxsUVpITUlfVFJpLTFWdXo3NGtBN1o1LWxlTHgtbkR4ajBEZ2I2LVRTR0JqM1NUNl9uREhqNWIyRWtlWHc?oc=5",
-          "snippet": "",
-          "published_at": null
-        },
-        {
-          "title": "比亚迪2027届全球校园招聘 智能电子集成制造团队专场（含内推码） - 财富号",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtRFZhX0ZnR2VpbDVYc3hyNm5vUV9oa2xVV2pvajJCM3VjQ3hMUU1BOHZJbGtCdW94Z3MtdFgyWXo5T0FYamhTdmQzQXlRTlEwUVN6SDlHaVljR1pZc0g1RW1RTEpIUkoyY19J?oc=5",
           "snippet": "",
           "published_at": null
         }
@@ -9093,64 +9657,6 @@
       "last_found": "2026-12-21"
     },
     {
-      "name": "西安银行股份有限公司",
-      "hits": [
-        {
-          "title": "西安银行2027年度校园招聘启事",
-          "url": "https://career.nankai.edu.cn/correcruit/content/id/120177.html",
-          "snippet": "待正文核验，不凭列表确认启动",
-          "published_at": null,
-          "evidence_level": "article_discovery",
-          "discovered_via": "南开大学公开招聘档案"
-        },
-        {
-          "title": "西安银行2027年度校园招聘",
-          "url": "https://job.hust.edu.cn/zpinfo1/2463176.htm",
-          "snippet": "待正文核验，不凭列表确认启动",
-          "published_at": null,
-          "evidence_level": "article_discovery",
-          "discovered_via": "华中科技大学公开招聘档案"
-        },
-        {
-          "title": "西安银行股份有限公司 2027届秋招｜招聘信息汇总",
-          "url": "https://www.51job.com/",
-          "snippet": "告广告广告广告广告广告广告广告专场推荐添加求职意向，职位推荐更精准名企急招1/9广告屹唐半导体2027届校园招聘广告南德2027校园招聘广告西安银行股份有限公司广告郑州商品交易所集团2026年度秋季招聘广告宝武智维2027届校园招聘广告妙可蓝多2027校园招聘广告维达2027届校园招聘广告申能股份2027届校园招聘广告天津市康养集团招聘主推企业1/",
-          "published_at": null,
-          "discovered_via": "2027届招聘聚合页",
-          "evidence_level": "aggregate_nearby_text"
-        },
-        {
-          "title": "西安银行股份有限公司 2027届秋招｜招聘信息汇总",
-          "url": "https://www.offerstar.cn/recruitment",
-          "snippet": "27届校园招聘正式启动！2027届11-04newai管培生,新媒体管培生,营销管培生,电商运营管培生杭州郑州+1消费/品牌校招尽快投递投递西安银行西安银行2027年度校园招聘启事2027届11-04new总行管培生、业务培训生、市场营销类职位公司、零售、普惠、运营支持类职位劳务派遣制铜川宝鸡+8银行/金融校招尽快投递投递苏文电能苏文电能2027届",
-          "published_at": null,
-          "discovered_via": "2027届招聘聚合页",
-          "evidence_level": "aggregate_nearby_text"
-        },
-        {
-          "title": "西安银行2027校园招聘来了 - 凤凰网",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE56cDV3MW5LZWk1eVVmV2VueDNxSXg1OFQyQzBGcUVEbTN0TlpiLU9oU0tiMlpuVkZXNUNmN1VVYmxSU3Q5aEVMRVpqSGk?oc=5",
-          "snippet": "",
-          "published_at": null
-        },
-        {
-          "title": "西安银行2027校园招聘",
-          "url": "https://campus.51job.com/xacbank2027",
-          "snippet": "西安银行招聘 前程无忧官方网站，提供最新 西安银行招聘职位，校园招聘信息， 西安银行面试技巧等。 帮助您顺利踏入西安银行的大门，与众多西安银行精英们开启一段崭新的职业生涯。",
-          "published_at": null,
-          "discovered_via": "腾讯新闻"
-        },
-        {
-          "title": "西安银行招聘外网",
-          "url": "https://job.xacbank.com:8001/",
-          "snippet": "2026-10-26 西安银行2027年度校园招聘启事 2026-04-23 西安银行总行资产管理部相关岗位招聘公告 2026-03-12 西安银行总行科技部、数据管理部相关岗位招聘公告 2021-03-30",
-          "published_at": null,
-          "discovered_via": "腾讯新闻"
-        }
-      ],
-      "last_found": "2026-12-21"
-    },
-    {
       "name": "三一集团有限公司",
       "hits": [
         {
@@ -9454,96 +9960,6 @@
           "url": "https://ceec.iguopin.com/",
           "snippet": "提供国聘融媒体发展中心的招聘信息和服务。",
           "published_at": "2026-11-26"
-        }
-      ],
-      "last_found": "2026-12-21"
-    },
-    {
-      "name": "中国船舶集团有限公司",
-      "hits": [
-        {
-          "title": "中国船舶第719研究所2027届校园招聘简章 - 南开大学就业网",
-          "url": "https://career.nankai.edu.cn/correcruit/content/id/119225.html",
-          "snippet": "南开大学就业信息网2027届招聘信息",
-          "published_at": null,
-          "evidence_level": "university_listing",
-          "discovered_via": "南开大学就业信息网"
-        },
-        {
-          "title": "中国船舶第719研究所2027届校园招聘",
-          "url": "https://job.hust.edu.cn/zpinfo1/2446710.htm",
-          "snippet": "待正文核验，不凭列表确认启动",
-          "published_at": null,
-          "evidence_level": "article_discovery",
-          "discovered_via": "华中科技大学公开招聘档案"
-        },
-        {
-          "title": "中国船舶集团有限公司综合技术经济研究院 2027年校园招聘",
-          "url": "https://job.hust.edu.cn/zpinfo1/2432058.htm",
-          "snippet": "待正文核验，不凭列表确认启动",
-          "published_at": null,
-          "evidence_level": "article_discovery",
-          "discovered_via": "华中科技大学公开招聘档案"
-        },
-        {
-          "title": "中国船舶第七一六研究所 2027届秋季校园招聘",
-          "url": "https://job.hust.edu.cn/zpinfo1/2431931.htm",
-          "snippet": "待正文核验，不凭列表确认启动",
-          "published_at": null,
-          "evidence_level": "article_discovery",
-          "discovered_via": "华中科技大学公开招聘档案"
-        },
-        {
-          "title": "中国船舶集团有限公司第七〇九研究所 2027年校园招聘",
-          "url": "https://job.hust.edu.cn/zpinfo1/2413652.htm",
-          "snippet": "待正文核验，不凭列表确认启动",
-          "published_at": null,
-          "evidence_level": "article_discovery",
-          "discovered_via": "华中科技大学公开招聘档案"
-        },
-        {
-          "title": "中船集团广船国际2027届校园招聘",
-          "url": "https://job.hust.edu.cn/zpinfo1/2411635.htm",
-          "snippet": "待正文核验，不凭列表确认启动",
-          "published_at": null,
-          "evidence_level": "article_discovery",
-          "discovered_via": "华中科技大学公开招聘档案"
-        },
-        {
-          "title": "中国船舶集团有限公司第七二二研究所2027届校园招聘简章",
-          "url": "https://job.hust.edu.cn/zpinfo1/2410486.htm",
-          "snippet": "待正文核验，不凭列表确认启动",
-          "published_at": null,
-          "evidence_level": "article_discovery",
-          "discovered_via": "华中科技大学公开招聘档案"
-        },
-        {
-          "title": "中国船舶集团有限公司2027届校园招聘",
-          "url": "https://cssc.zhaopin.com/",
-          "snippet": "智联校园招聘xiaoyuan.zhaopin.com为应届大学毕业生及在校生提供最新校园招聘信息，实习信息以及校园宣讲会信息等.为企业提供一站式专业人力资源服务,包括网络招聘,报纸招聘,校园招聘,猎头服务,招聘外包,企业培训以及人才测评等.",
-          "published_at": "2026-12-14"
-        },
-        {
-          "title": "中国船舶集团有限公司2027届校园招聘 - zhaopin.com",
-          "url": "https://cssc.zhaopin.com/job/index.html",
-          "snippet": "智联校园招聘xiaoyuan.zhaopin.com为应届大学毕业生及在校生提供最新校园招聘信息，实习信息以及校园宣讲会信息等.为企业提供一站式专业人力资源服务,包括网络招聘,报纸招聘,校园招聘,猎头服务,招聘外包,企业培训以及人才测评等.",
-          "published_at": null,
-          "discovered_via": "智联招聘"
-        },
-        {
-          "title": "中国船舶武汉船用机械有限责任公司2027届校园招聘",
-          "url": "https://job.hust.edu.cn/zpinfo1/2454479.htm",
-          "snippet": "待正文核验，不凭列表确认启动",
-          "published_at": null,
-          "evidence_level": "article_discovery",
-          "discovered_via": "华中科技大学公开招聘档案"
-        },
-        {
-          "title": "中国船舶集团有限公司2027届校园招聘 - zhaopin.com",
-          "url": "https://cssc.zhaopin.com/company/index.html",
-          "snippet": "中船集团是我国海军武器装备科研、设计、生产、试验、保障的主体力量，拥有我国最大最强的船舶设计建造能力，能够设计建造符合世界上任何一家船级社规范、满足国际通用技术标准和安全公约要求、适航于全球任意航区的船舶海工装备。",
-          "published_at": null,
-          "discovered_via": "牛客2027秋招专题"
         }
       ],
       "last_found": "2026-12-21"
@@ -10238,55 +10654,6 @@
           "published_at": null,
           "discovered_via": "2027届招聘聚合页",
           "evidence_level": "aggregate_nearby_text"
-        }
-      ],
-      "last_found": "2026-12-21"
-    },
-    {
-      "name": "中国资源循环集团有限公司",
-      "hits": [
-        {
-          "title": "中国资源循环集团2027届校园招聘 - 搜狐网",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOenZNc2JvZDBwMWJ2SE8yTUtycDRpNUIxaXpFczNNejZaeFE0UXV4R1U5aXBFUjFzODVSQ2ZtVm9YMkJXVDZxRUZTR1JWMXllLTBGczloRnNOVEwyUW1Ob2xiMEFVbGZRNTJtSnRuQnVkNmRPWVNLOWJXaWtObzlLbFRRV19SSjJyMHZYWQ?oc=5",
-          "snippet": "",
-          "published_at": null
-        },
-        {
-          "title": "中国资源循环集团2027届校园招聘简章",
-          "url": "https://job.hust.edu.cn/zpinfo1/2465748.htm",
-          "snippet": "待正文核验，不凭列表确认启动",
-          "published_at": null,
-          "evidence_level": "article_discovery",
-          "discovered_via": "华中科技大学公开招聘档案"
-        },
-        {
-          "title": "中国资源循环集团2027届校园招聘简章",
-          "url": "https://career.nankai.edu.cn/correcruit/content/id/120420.html",
-          "snippet": "待正文核验，不凭列表确认启动",
-          "published_at": null,
-          "evidence_level": "article_discovery",
-          "discovered_via": "南开大学公开招聘档案"
-        },
-        {
-          "title": "中国资源循环集团有限公司2027届校园招聘 - crrg.com.cn",
-          "url": "https://www.crrg.com.cn/crrg/2026-10/09/article_2026100915381717503.html",
-          "snippet": "地址：天津市滨海新区中新天津生态城中新大道7号 邮编：300480 资环网群 网站地图 联系我们 © 中国资源循环集团有限公司版权所有 津ICP备2025030565号-2 扫码关注公众号",
-          "published_at": null,
-          "discovered_via": "国家电网人才招聘"
-        },
-        {
-          "title": "中国资源循环集团2027届校园招聘-前程无忧51job",
-          "url": "https://campus.51job.com/crrg2027",
-          "snippet": "中国资源循环集团2027届校园招聘，前程无忧为您提供最新招聘职位，校园招聘信息，面试技巧等。帮助您顺利踏入公司名称的大门，开启一段崭新的职业生涯。",
-          "published_at": null,
-          "discovered_via": "秋招网"
-        },
-        {
-          "title": "中国资源循环集团2027届校园招聘",
-          "url": "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=574208838",
-          "snippet": "中国资源循环集团有限公司（简称：中国资环）是党中央着眼健全绿色低碳循环发展经济体系、全面推进美丽中国建设而决策组建的中央企业。 就组建中国资环，习近平总书记专门作出重要指示，为中国资环乃至资源循环行业注入强大发展动力。",
-          "published_at": null,
-          "discovered_via": "前程无忧"
         }
       ],
       "last_found": "2026-12-21"
@@ -11894,53 +12261,6 @@
       "last_found": "2026-12-21"
     },
     {
-      "name": "中国冶金地质总局",
-      "hits": [
-        {
-          "title": "招聘信息 - cmgb.com.cn",
-          "url": "https://www.cmgb.com.cn/cmgb/84783/85056/index.html",
-          "snippet": "招聘信息 中国冶金地质总局2027届校园招聘公告 2026-09-25 中国冶金地质总局在京单位拟接收2026年度应届毕业生情况的公示 2026-09-15 伊犁正元矿业有限责任公司塔吾尔别克金矿社会招聘公告 2026-08-24 正元地理信息集团股份有限公司校园招聘简章 2026-05-26",
-          "published_at": null,
-          "discovered_via": "上海国资委国企招聘"
-        },
-        {
-          "title": "中国冶金地质总局2027届校园招聘公告 - cmgb.com.cn",
-          "url": "https://www.cmgb.com.cn/content/2026/09-25/7509048960149884928.html",
-          "snippet": "媒体网站 行业网站 关注我们 协同办公系统 | 总局电子邮件 隐私声明 | 联系我们 | 阳光信访 | 拖欠民营企业账款线索反映 | 打击假冒国企行为线索反映 版权所有：中国冶金地质总局 京ICP备07002137号 京公网安备110401000016号 地址：北京市朝阳区姚家园路105号2座",
-          "published_at": null,
-          "discovered_via": "上海国资委国企招聘"
-        },
-        {
-          "title": "中国冶金地质总局2027届校园招聘公告 - 腾讯新闻",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8ydndEN3pXRGxlZi1rX0ZhNnI4TWJPd2hhZHR3Tm5RRy1UX3M5VllKVDVZWjdMaG9LaDlBNFhmZ3YxQXpndEIyU3lsTVZzNkwwTXE0d1Nn?oc=5",
-          "snippet": "",
-          "published_at": null
-        },
-        {
-          "title": "中国冶金地质总局2027届校园招聘报名入口：cmgb.iguopin.com",
-          "url": "https://www.gaodun.com/jr/1798871.html",
-          "snippet": "中国冶金地质总局作为隶属国务院国资委的中央管理地质勘查单位，成立于1952年，是肩负资源保障使命的公益性央企，主要从事固体矿产地质勘查、研究、开发、服务及超硬材料、机械装备制造。",
-          "published_at": null,
-          "discovered_via": "Offer前线"
-        },
-        {
-          "title": "中国冶金地质总局2027届校园招聘报名入口：https://cmgb.iguopin.com/",
-          "url": "https://www.gaodun.com/jr/1801434.html",
-          "snippet": "二、中国冶金地质总局2027届校园招聘专业要求 地质勘查类（核心紧缺专业）：地质学、资源勘查工程、地球化学、地球物理学、水文与水资源工程、矿物学、矿床学等，主要用于矿产资源勘查、基础地质调查岗位，本科、硕士均有需求。",
-          "published_at": null,
-          "discovered_via": "Offer前线"
-        },
-        {
-          "title": "信息公开 - cmgb.com.cn",
-          "url": "https://www.cmgb.com.cn/category/xxgk.html",
-          "snippet": "公告公示 中国冶金地质总局青海地质勘查院转让位于新疆和静县乌兰赛尔金矿勘探探矿权 2026-10-16 中国冶金地质总局2027届校园招聘公告 2026-09-25 正元地理信息集团股份有限公司校园招聘简章 2026-05-26 中国冶金地质总局山东局（国冶山东局集团有限公司）与中国冶金地质总局昆明地质勘查院（国冶 ...",
-          "published_at": null,
-          "discovered_via": "前程无忧"
-        }
-      ],
-      "last_found": "2026-12-20"
-    },
-    {
       "name": "零跑汽车有限公司",
       "hits": [
         {
@@ -12204,53 +12524,6 @@
         }
       ],
       "last_found": "2026-12-16"
-    },
-    {
-      "name": "中国安能建设集团有限公司",
-      "hits": [
-        {
-          "title": "中国安能集团2027最新招聘：入口+招聘岗位+报名条件",
-          "url": "https://www.gwy.com/gqzp/410026.html",
-          "snippet": "2027届毕业生求职季已自2026年暑期逐步铺开，中国安能集团作为国务院国资委直管、以自然灾害应急救援和工程建设为主责主业的央企，其2027最新招聘以校园实习生、直属子公司校招与工程局社会岗为多维载体。结合2026年5—7月官方及权威渠道动态，理清官网入口、在招项目与岗位条件，能帮助求职 ...",
-          "published_at": null,
-          "discovered_via": "中国石油大学就业网"
-        },
-        {
-          "title": "【校招】中国安能三局2027年校园招聘",
-          "url": "https://eb3.china-an.cn/sylm/rlzy/rczp/art/2026/art_0f29e7e3f597418691b1d1b7bb8527ad.html",
-          "snippet": "中国安能集团第三工程局有限公司（简称“中国安能三局”），是2018年经党中央、国务院批准，由武警水电部队整体转隶组建的中国安能建设集团有限公司的全资子公司，主要担负国家重大自然灾害工程救援和重点工程建设任务，系集团二级骨干企业、国家高新 ...",
-          "published_at": null,
-          "discovered_via": "新浪财经"
-        },
-        {
-          "title": "中国安能三局2027年校园招聘启动！武汉有岗 - 凤凰网",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9qRHpqQmgxNmM2dmUtWVE3WENMZ2VBdm1PQmFQTnR1OHlRTmxvYVplck9IRFA1d29VMm9McWxaM04zY3hlc1E1NXNoRW4?oc=5",
-          "snippet": "",
-          "published_at": null
-        },
-        {
-          "title": "中国安能三局2027年校园招聘启动！武汉有岗 - 凤凰网",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9jYWlXRmZfQmpDSWtONXMxNWlaTjZoWHJwY1dHLWFrVTc1aTFHMGtsUTJPdFl2dTRIYnBjbEtmdjZteDZ1NnI0Sg?oc=5",
-          "snippet": "",
-          "published_at": null
-        },
-        {
-          "title": "中国安能建设集团有限公司 2027届秋招｜招聘信息汇总",
-          "url": "https://www.offerstar.cn/recruitment",
-          "snippet": "尽快投递投递桃溪集团桃溪集团2027届校园招聘正式启动2027届10-29new新媒体类，运营类，销售类，职能类长沙电商跨境校招尽快投递投递中国安能集团第二工程局有限公司中国安能集团第二工程局有限公司2027年度校园招聘公告2027届10-29new项目工程技术岗,项目合同经营岗,项目安全管理岗,项目物资装备管理岗,项目财务管理岗,项目综合管理岗,",
-          "published_at": null,
-          "discovered_via": "2027届招聘聚合页",
-          "evidence_level": "aggregate_nearby_text"
-        },
-        {
-          "title": "人才招聘 - china-an.cn",
-          "url": "https://www.china-an.cn/rlzy/rczp/index.html",
-          "snippet": "中国安能集团第二工程局有限公司厦门分公司2026年度第二批应急技能岗招聘公告 12 2026-11 中国安能集团总部审计部审计岗位公开招聘公告 12 2026-11 中国安能集团总部纪委工作机构负责人岗位公开招聘公告 16 2026-10 央企offer来了！ 中国安能三局2027年校园招聘公告 ...",
-          "published_at": null,
-          "discovered_via": "新浪财经"
-        }
-      ],
-      "last_found": "2026-12-13"
     },
     {
       "name": "日照银行股份有限公司",
@@ -12658,33 +12931,6 @@
         }
       ],
       "last_found": "2026-11-25"
-    },
-    {
-      "name": "中国国新控股有限责任公司",
-      "hits": [
-        {
-          "title": "中国国新控股有限责任公司2027届校园招聘 - 南开大学就业网",
-          "url": "https://career.nankai.edu.cn/correcruit/content/id/119561.html",
-          "snippet": "南开大学就业信息网2027届招聘信息",
-          "published_at": null,
-          "evidence_level": "university_listing",
-          "discovered_via": "南开大学就业信息网"
-        },
-        {
-          "title": "中国国新控股有限责任公司2027届校园招聘",
-          "url": "https://aeo.uibe.edu.cn/front/zph.jspa?tid=2094608036093018114",
-          "snippet": "“十五五”时期，中国国新锚定高质量发展主题，落实党中央、国务院决策部署，按照国务院国资委工作要求，坚定不移做强做优做大国有企业和国有资本，围绕“两个大局”、服务“国之大者”，谋划实施“1156”发展战略，探索完善“人才+科技+资本+文化”四 ...",
-          "published_at": "2026-11-23"
-        },
-        {
-          "title": "中国国新控股有限责任公司2027年校园招聘",
-          "url": "https://www.job.sjtu.edu.cn/career/xjhxx/view/245201778130423808",
-          "snippet": "围绕服务国家战略、发挥运营功能，中国国新重点招聘战新产业相关的理工类专业（涵盖机械制造、集成电路、生物技术、计算机、人工智能、电子信息等专业）以及经济、金融、财务、法律、党建、管理等相关专业。 （具体专业需求详见中国国新校园招聘网站）",
-          "published_at": null,
-          "discovered_via": "猎聘"
-        }
-      ],
-      "last_found": "2026-11-24"
     },
     {
       "name": "中天钢铁集团有限公司",
@@ -13734,7 +13980,7 @@
     },
     {
       "site": "https://mnowpick.nowcoder.com/m/school/schedule",
-      "matched": 4
+      "matched": 1
     },
     {
       "site": "https://www2.iguopin.com/",
@@ -13773,7 +14019,7 @@
       "matched": 0
     }
   ],
-  "university_scan_at": "2026-12-23",
-  "university_pages_ok": 50,
+  "university_scan_at": "2026-12-24",
+  "university_pages_ok": 49,
   "university_new_hits": 0
 }
